@@ -1,0 +1,1004 @@
+{
+  "meta": {
+    "domain": "chaseinjurylaw.com",
+    "url": "https://www.chaseinjurylaw.com/",
+    "audit_date": "2026-12-10",
+    "pages_crawled": 18,
+    "html_pages": 15,
+    "sitemap_urls": 106,
+    "data_sources": [
+      "sitemap.xml (106 URLs, parsed)",
+      "robots.txt",
+      "HTTP header inspection via public httpheaders API",
+      "head/JSON-LD/canonical/robots extraction via microlink data rules (10 URLs)",
+      "rendered text extraction of 15 URLs (homepage, /home, /about, /contact, /where-we-help, /workers-comp-faq, /pompano-beach-workers-comp-lawyer, /naples-workers-comp-lawyer, /naples-workers-compensation-lawyer, /back-injuries, /blog/what-to-do-after-a-work-injury-in-florida, /thankyou, /landing-page, /chase-injury-law, /florida-workers-compensation-attorney)",
+      "web_search SERP retrieval (brand, category, local queries)",
+      "The Florida Bar member directory (member 124426)",
+      "Justia and Yelp business listings",
+      "claude-seo v2.7.1 sitemap/technical/schema/GEO/SXO frameworks"
+    ],
+    "unavailable": [
+      "Google PageSpeed Insights / Lighthouse (API unreachable from audit environment) — Core Web Vitals NOT measured",
+      "CrUX field data (no API credentials, and the origin is likely below the CrUX traffic threshold)",
+      "Google Search Console and GA4 (no credentials supplied)",
+      "Backlink index (Ahrefs/Moz/Semrush/Common Crawl) — no credentials, not retrieved",
+      "Google Business Profile status (not visible from this environment)",
+      "Full 106-URL HTML crawl (egress is restricted to an allow-list in this environment; a bounded 18-URL sample was rendered through a read-only proxy instead)"
+    ]
+  },
+  "summary": {
+    "health_score": 59,
+    "business_type": "Local service / professional practice — single-attorney Florida workers' compensation law firm (statewide SAB-style practice, physical office in Pompano Beach, FL)",
+    "top_findings": [
+      "Structured data is a single WebSite node: no LegalService, Person, FAQPage, BreadcrumbList or Article anywhere on the site (schema score 18/100)",
+      "The website publishes no address and no credentials while the Florida Bar, Justia and Yelp publish a consistent NAP (2335 E Atlantic Blvd Ste 200, Pompano Beach FL 33062; 954-688-4858; bar #124426) — the firm's strongest trust assets are off-site only",
+      "Two live, self-canonical, sitemap-listed pages target the same Naples query (cannibalisation), and three separate URLs share the H1 'Hurt at work?'",
+      "Title/H1 discipline is inconsistent across 47 city pages and 24 injury pages — injury titles omit 'workers comp' and 'Florida' entirely (e.g. 'Back Injuries — Chase Injury Law')",
+      "/contact meta description names the wrong entity ('Chase Injury Group'), and /thankyou and /landing-page are indexable and in the sitemap"
+    ],
+    "quick_wins": [
+      "Add LegalService + Person + FAQPage JSON-LD (content already exists on the page; fixes/ has the files)",
+      "Publish the verified NAP and credentials block on /about and /contact",
+      "noindex /thankyou and /landing-page, drop /home from the sitemap, 301 the duplicate Naples page",
+      "Rewrite 24 injury-page titles and H1s to '{Injury} Workers' Comp Claim in Florida'",
+      "Fix the /contact description ('Chase Injury Group') and the homepage description (258 chars → 146)",
+      "Add the 15 missing city links to /where-we-help to remove orphan risk"
+    ]
+  },
+  "categories": [
+    {
+      "name": "Technical SEO",
+      "score": 68,
+      "weight": 22,
+      "what_works": [
+        "http → https and non-www → www both 301 cleanly; no duplicate host cluster",
+        "Self-referencing canonicals on all 10 sampled URLs",
+        "Real 404 status on unknown URLs (not a soft-404)",
+        "robots.txt blocks /search, /api/, /config and parameterised views, and declares the sitemap",
+        "HSTS enabled (max-age 15552000), X-Content-Type-Options: nosniff present",
+        "gzip HTML + Squarespace CDN image transforms"
+      ],
+      "findings": [
+        {
+          "title": "Sitemap is an unreviewed template dump (106 URLs, 103 marked changefreq=daily)",
+          "severity": "High",
+          "description": "sitemap.xml lists 106 URLs; 103 are changefreq=daily and 102 priority=0.75. It includes /home (canonical points to /, identical title/H1/description), plus /thankyou and /landing-page, both of which return 200 with no meta robots and are therefore indexable.",
+          "recommendation": "Exclude /home, /thankyou and /landing-page from the sitemap; add noindex to /thankyou and /landing-page; stop relying on changefreq/priority (Google ignores both).",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "Fetch sitemap.xml and confirm /home, /thankyou and /landing-page are absent; fetch those URLs and confirm <meta name=\"robots\" content=\"noindex\">."
+        },
+        {
+          "title": "Two indexable pages compete for the same Naples query",
+          "severity": "High",
+          "description": "/naples-workers-comp-lawyer ('Hurt at Work, Naples? — Chase Injury Law' / H1 'Injured at Work in Naples?') and /naples-workers-compensation-lawyer ('Hurt at Work, Naples? Get Help Now!' / H1 'Injured at Work in Naples, Florida?') are both 200, both self-canonical, both in the sitemap, and neither links to the other.",
+          "recommendation": "Merge unique Collier County copy into /naples-workers-comp-lawyer and 301 the -compensation- URL into it via Squarespace URL redirects.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "curl -I https://www.chaseinjurylaw.com/naples-workers-compensation-lawyer returns 301 to /naples-workers-comp-lawyer, and the old URL is gone from sitemap.xml."
+        },
+        {
+          "title": "15 of 47 city pages are missing from the /where-we-help hub",
+          "severity": "Medium",
+          "description": "The hub links 32 cities in four regional groups. /deerfield-beach-, /davie-, /plantation-, /weston-, /pembroke-pines-, /miramar-, /hallandale-beach-, /dania-beach-, /aventura-, /delray-beach-, /boynton-beach-, /sunrise-fl-, /broward-county- and /bonita-springs- (plus the duplicate Naples page) are reachable only through sibling 'nearby cities' modules, creating orphan risk on a small site.",
+          "recommendation": "Add the missing cities to /where-we-help, or split it into four regional hubs (South, Central, North/Panhandle, Gulf) that are linked from the main hub.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "Crawl /where-we-help and count distinct city links — should be 46 after the Naples merge."
+        },
+        {
+          "title": "No breadcrumbs anywhere (visual or markup)",
+          "severity": "Medium",
+          "description": "No visible breadcrumb trail and no BreadcrumbList on any sampled page, including 24 injury pages and 47 city pages that sit two levels below the homepage.",
+          "recommendation": "Add visible breadcrumbs (Home > Where We Help > City) and BreadcrumbList JSON-LD; fixes/04-breadcrumb-schema.jsonld is a template.",
+          "effort": "Medium",
+          "surface": "Codebase/CMS",
+          "verify_check": "Rich Results Test on a city page shows a valid BreadcrumbList with 3 positions."
+        },
+        {
+          "title": "Security headers incomplete; X-Frame-Options duplicated",
+          "severity": "Low",
+          "description": "Missing Content-Security-Policy, Referrer-Policy and Permissions-Policy. The homepage response carries 'X-Frame-Options: SAMEORIGIN, SAMEORIGIN' — a duplicated value some browsers reject.",
+          "recommendation": "Add Referrer-Policy and Permissions-Policy via a Cloudflare proxy or plan-level header settings; report the duplicated X-Frame-Options to Squarespace support.",
+          "effort": "Medium",
+          "surface": "Hosting/DNS",
+          "verify_check": "Re-run a header check and confirm a single X-Frame-Options value plus Referrer-Policy and Permissions-Policy."
+        }
+      ]
+    },
+    {
+      "name": "Content Quality",
+      "score": 72,
+      "weight": 23,
+      "what_works": [
+        "Problem guides cite real Florida Statutes (§440.09, §440.13, §440.20, §440.192, §440.205) and link to flsenate.gov and myfloridacfo.com",
+        "'Written & Reviewed By Michelle Chase, Esq.' with 'Last reviewed September 2026' on the problem guides",
+        "Unusually strong attorney bio on /about (Merchant Marine officer → FIU Law → Florida prosecutor → claimant-side practice)",
+        "Florida Bar-compliant disclaimers on reviews, results and case outcomes",
+        "A genuinely deep 20+ question FAQ page"
+      ],
+      "findings": [
+        {
+          "title": "Website omits the firm's verifiable credentials and NAP",
+          "severity": "High",
+          "description": "The Florida Bar directory lists Michelle Lynn Chase, member 124426, admitted 2016-09-26, FIU College of Law, Broward County, Workers' Compensation Law section, office 2335 E Atlantic Blvd Ste 200, Pompano Beach FL 33062-5244, phone 954-688-4858. None of this appears on the website: no bar number, no admission year, no law school, no address. The homepage footer is hidden (hideFooter=true).",
+          "recommendation": "Add an 'Attorney credentials' block to /about and a NAP block with map to /contact; mark both up as Person and LegalService.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "View-source /about shows bar number 124426 and 'Member in Good Standing'; Rich Results Test shows a valid Person node with sameAs to floridabar.org."
+        },
+        {
+          "title": "Brand name contradiction: 'Chase Injury Group' in the /contact meta description",
+          "severity": "High",
+          "description": "The live meta description for /contact reads 'Get personalized legal support at Chase Injury Group. Contact us today for expert assistance with your injury case and legal needs.' Every other surface (site, Florida Bar, Justia, Yelp) says Chase Injury Law.",
+          "recommendation": "Correct the /contact SEO description and audit every page's SEO description field for the same leftover boilerplate.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "Fetch /contact and confirm the description no longer contains 'Chase Injury Group'."
+        },
+        {
+          "title": "Blog is three posts, two of them template artefacts",
+          "severity": "High",
+          "description": "Only 3 posts exist: one clean guide ('What to Do After a Work Injury in Florida'), one with a placeholder slug (/blog/blog-post-title-two-…), and one whose slug and title are still 'blog-post-title-three'. No categories, no Article schema, and the byline links to /blog?author=… which robots.txt disallows.",
+          "recommendation": "Rename or unpublish the placeholder post, 301 the second post to a descriptive slug, create a real author page, and publish twice monthly from the existing FAQ inventory.",
+          "effort": "Medium",
+          "surface": "Codebase/CMS",
+          "verify_check": "sitemap.xml contains no 'blog-post-title' slugs and the byline resolves to an indexable author page."
+        },
+        {
+          "title": "Thin, sales-led acquisition pages are indexable",
+          "severity": "Medium",
+          "description": "/thankyou (~90 words, description written as an acquisition pitch), /landing-page (title 'Work Comp Call Now — Chase Injury Law'), and /contact (~120 words with no address, hours, map or process explanation) are all 200 and in the sitemap.",
+          "recommendation": "Noindex /thankyou and /landing-page; rebuild /contact as a location + process page.",
+          "effort": "Medium",
+          "surface": "Codebase/CMS",
+          "verify_check": "Meta robots noindex confirmed on both pages; /contact contains a street address, hours and a map embed."
+        },
+        {
+          "title": "No proof layer: no case results, awards, memberships or review growth",
+          "severity": "Medium",
+          "description": "The site asserts 'Millions recovered' (with a compliant footnote) but publishes no anonymised results, no verdicts, no memberships, no media. Off-site there are only 2 Yelp reviews (5.0); Google review volume was not verifiable in this environment.",
+          "recommendation": "Publish an anonymised results page and a memberships/awards block; ask every closed client for a Google review and add a review request to the intake workflow.",
+          "effort": "High",
+          "surface": "Off-Site Accounts",
+          "verify_check": "Google Business Profile review count increases month over month; the site has a /results page with disclaimers."
+        }
+      ]
+    },
+    {
+      "name": "On-Page SEO",
+      "score": 62,
+      "weight": 20,
+      "what_works": [
+        "Money-page titles are often well-formed (Pompano Beach, Florida attorney page, where-we-help)",
+        "Unique meta descriptions on every sampled page; exactly one H1 per page",
+        "Strong conversion architecture: phone, SMS and form on every page with the no-fee promise",
+        "City pages contain genuinely local detail (Atlantic Blvd, Federal Hwy, marine trades; NCH, Fifth Avenue South)"
+      ],
+      "findings": [
+        {
+          "title": "Homepage meta description is 258 characters (truncated at ~160)",
+          "severity": "High",
+          "description": "The homepage description runs 258 characters, so roughly the last 100 characters — including the differentiator and implied CTA — never render in a SERP.",
+          "recommendation": "Replace with the 146-character version in fixes/06-titles-and-descriptions.csv.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "Description field is 140-160 characters and ends with a complete sentence and CTA."
+        },
+        {
+          "title": "Three competing title templates across 47 city pages",
+          "severity": "High",
+          "description": "Pompano Beach uses 'Pompano Beach Workers' Compensation Attorney — Chase Injury Law' (keyword present); the Naples pages use 'Hurt at Work, Naples? — Chase Injury Law' and 'Hurt at Work, Naples? Get Help Now!' (no keyword at all). The site was evidently rebuilt mid-stream and both generations are live.",
+          "recommendation": "One formula for all cities: '{City} Workers' Comp Lawyer | Chase Injury Law' (≤60 chars).",
+          "effort": "Medium",
+          "surface": "Codebase/CMS",
+          "verify_check": "Sample 10 city pages; every title contains the city name and 'workers' comp' or 'workers' compensation'."
+        },
+        {
+          "title": "24 injury pages have no keyword in the title and an atmospheric H1",
+          "severity": "High",
+          "description": "/back-injuries title = 'Back Injuries — Chase Injury Law' (33 chars, no 'workers comp', no 'Florida', no 'attorney'); H1 = 'A back injury can change your day. It shouldn't leave you without a plan.' The same pattern appears across the injury family.",
+          "recommendation": "Title: '{Injury} Workers' Comp Claim in Florida — Chase Injury Law'; H1: '{Injury} from a Work Injury in Florida', keeping the poetic line as a deck.",
+          "effort": "Medium",
+          "surface": "Codebase/CMS",
+          "verify_check": "All 24 injury URLs have a title containing 'workers' comp' plus 'Florida'."
+        },
+        {
+          "title": "Duplicate H1 'Hurt at work?' on three URLs, one of them brand-duplicated in the title",
+          "severity": "High",
+          "description": "/, /chase-injury-law and /florida-workers-compensation-attorney share the H1 'Hurt at work?'. /chase-injury-law and /contact also repeat the brand twice in the title ('Chase Injury Law | … — Chase Injury Law').",
+          "recommendation": "Give each page a unique, intent-bearing H1 and remove the manual brand from titles where Squarespace appends the site title.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "No two URLs share an H1; no title contains the brand twice."
+        },
+        {
+          "title": "Internal linking leaves two silos that never meet",
+          "severity": "High",
+          "description": "City pages link to nearby cities and /contact only; injury pages link only to /injuries-we-handled and /contact; problem guides link to each other; the single blog post links to nothing commercial. No city page links to an injury page or a problem guide.",
+          "recommendation": "Add a 'Common injuries we see in {City}' module to city pages, a 'Where we handle {injury} claims' module to injury pages, and a 'Dealing with this now?' guide rail sitewide.",
+          "effort": "Medium",
+          "surface": "Codebase/CMS",
+          "verify_check": "Every city page has ≥4 contextual links to injury pages and ≥2 to problem guides."
+        },
+        {
+          "title": "Tag-level defects: trailing space, double space, http og:image",
+          "severity": "Low",
+          "description": "Homepage title ends with a trailing space; /workers-comp-faq title contains a double space before the em dash; the og:image is served over http:// on a site that 301s http to https.",
+          "recommendation": "Strip whitespace from titles and serve the OG image over https at 1200x630.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "Title strings match exactly with no leading/trailing/double spaces; og:image URL starts with https://."
+        }
+      ]
+    },
+    {
+      "name": "Schema / Structured Data",
+      "score": 18,
+      "weight": 10,
+      "what_works": [
+        "A WebSite node exists and is valid enough to parse",
+        "The site's FAQ, problem-guide and city content already contains the raw material for FAQPage, Service, Article and FAQ markup"
+      ],
+      "findings": [
+        {
+          "title": "Only one JSON-LD node exists sitewide (WebSite), and it is defective",
+          "severity": "Critical",
+          "description": "All 10 sampled pages carry the same single node: {@context: http://schema.org, @type: WebSite, url without trailing slash, name, description: \"\", protocol-relative image}. There is no LegalService, Organization, Person, Service, FAQPage, BreadcrumbList, Article or VideoObject anywhere.",
+          "recommendation": "Deploy fixes/01-legal-service-schema.jsonld sitewide in the header, fixes/05-website-schema-replacement.jsonld on the homepage, and fixes/02 on /about.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "Rich Results Test / Schema Markup Validator shows LegalService + WebSite + Person with 0 errors and no warnings about missing address or logo."
+        },
+        {
+          "title": "No FAQPage markup on pages that are entirely FAQs",
+          "severity": "High",
+          "description": "/workers-comp-faq holds 20+ Q&As; /back-injuries has 5; city pages have 4-7 each; /where-we-help has 3. None are marked up, so assistants and SERP features cannot extract them reliably.",
+          "recommendation": "Deploy fixes/03-faqpage-schema.jsonld on /workers-comp-faq and mirror the pattern per city/injury page.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "Schema validator returns a valid FAQPage with every question matching visible on-page text."
+        },
+        {
+          "title": "No local-business entity data despite a published, verifiable NAP",
+          "severity": "High",
+          "description": "The firm's address and phone are consistent on the Florida Bar, Justia and Yelp listings but appear nowhere in site structured data (or on the page), so Google and AI assistants have no on-site entity to reconcile.",
+          "recommendation": "Deploy LegalService with PostalAddress, telephone, areaServed and sameAs, and show the same NAP visibly on /contact.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "Schema NAP string matches the Florida Bar listing character for character."
+        },
+        {
+          "title": "No Article/BlogPosting or reviewedBy markup on the content that carries review dates",
+          "severity": "Medium",
+          "description": "The problem guides claim 'Written & Reviewed By Michelle Chase, Esq. — Last reviewed September 2026'; the blog post shows 'Feb 3' with no year. No Article, datePublished, dateModified or reviewedBy exists in markup.",
+          "recommendation": "Add Article/BlogPosting with author → Person, datePublished, dateModified and reviewedBy to the six guides and three posts.",
+          "effort": "Medium",
+          "surface": "Codebase/CMS",
+          "verify_check": "Article nodes parse with ISO-8601 dates and author @id resolving to the Person node."
+        }
+      ]
+    },
+    {
+      "name": "Performance (CWV)",
+      "score": 55,
+      "weight": 10,
+      "what_works": [
+        "gzip compression on HTML",
+        "Squarespace CDN with ?format= width transforms available for images",
+        "CDN Age headers show edge caching for static assets"
+      ],
+      "findings": [
+        {
+          "title": "Core Web Vitals were not measured in this audit — treat the score as a risk estimate",
+          "severity": "Info",
+          "description": "PageSpeed Insights and Lighthouse could not be run (API unreachable, no Chromium network path). The performance score of 55 is derived from observed weights and template behaviour only. No LCP/INP/CLS value is claimed anywhere in this report.",
+          "recommendation": "Run PSI mobile/desktop on /, /pompano-beach-workers-comp-lawyer, /back-injuries, /contact and /workers-comp-faq before and after the media fixes.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "PSI reports with real LCP/INP/CLS for the five URLs are attached to the 30-day recheck."
+        },
+        {
+          "title": "Homepage hero video plus a 2500w portrait in the LCP region",
+          "severity": "High",
+          "description": "The homepage renders a video block ('Play video') and a portrait requested at format=2500w, alongside a review carousel and a chat widget — the classic mobile LCP stack.",
+          "recommendation": "Disable the hero video below 768px, serve a poster image, request the portrait at format=1000w and rely on CDN WebP.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "Mobile PSI LCP improves and the video request no longer appears on mobile."
+        },
+        {
+          "title": "Clio Grow chat widget loads sitewide, with no cookie banner",
+          "severity": "Medium",
+          "description": "The Clio Grow intake widget is injected on every page (language switcher, intake categories), adding third-party JS, layout shift and cookies. Site settings show isCookieBannerEnabled: false.",
+          "recommendation": "Defer the widget until idle or first interaction and enable a consent banner for the intake/analytics cookies.",
+          "effort": "Medium",
+          "surface": "Codebase/CMS",
+          "verify_check": "Network waterfall shows no Clio JS before first interaction or idle; a consent banner appears for new visitors."
+        },
+        {
+          "title": "Font payload carries devanagari, vietnamese and cyrillic subsets",
+          "severity": "Low",
+          "description": "Lato, Poppins and Lora are declared with latin, latin-ext, devanagari, vietnamese and cyrillic ranges plus italic weights, for an English-only Florida site.",
+          "recommendation": "Limit to two families and the latin subsets actually used.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "Font requests in the waterfall drop to ≤4 files."
+        }
+      ]
+    },
+    {
+      "name": "AI Search Readiness",
+      "score": 45,
+      "weight": 10,
+      "what_works": [
+        "AI crawlers are not blocked: the 27-agent block in robots.txt has no rules, so those bots fall through to the permissive * group",
+        "Statutory citations and 'last reviewed' provenance make the guides highly citable",
+        "Clear Q&A inventory that AI answer engines can extract once marked up"
+      ],
+      "findings": [
+        {
+          "title": "No /llms.txt and an illegible AI-crawler block",
+          "severity": "Medium",
+          "description": "/llms.txt does not exist. robots.txt lists 27 AI user agents with no directives; under RFC 9309 they inherit nothing, so the block has no effect but reads as intent.",
+          "recommendation": "Publish the drafted /llms.txt and replace the block with explicit Allow rules (fixes/07-robots-and-llms.md).",
+          "effort": "Low",
+          "surface": "Hosting/DNS",
+          "verify_check": "https://www.chaseinjurylaw.com/llms.txt returns 200 text/plain; robots.txt has explicit Allow lines for GPTBot, ClaudeBot, PerplexityBot, Google-Extended."
+        },
+        {
+          "title": "Pages do not open with an extractable answer",
+          "severity": "High",
+          "description": "Guides open with atmosphere ('A work injury can quickly turn into a maze of adjusters, doctors…') before stating the legal answer, and the six problem guides have no answer-first summary block. Assistants extract the first 1-2 sentences.",
+          "recommendation": "Add a 40-60 word answer-first summary at the top of each guide, e.g. 'In Florida, a denied workers' comp claim can be challenged by filing a Petition for Benefits under §440.192 within two years of the injury.'",
+          "effort": "Medium",
+          "surface": "Codebase/CMS",
+          "verify_check": "Each guide's first paragraph answers the title question in ≤60 words with a statute reference."
+        },
+        {
+          "title": "No stable entity for assistants to recommend",
+          "severity": "High",
+          "description": "A retrieval query for 'workers compensation attorney Pompano Beach FL' returns Justia, Graves Law, LII, Expertise and FindLaw; the site is absent. With no on-site NAP, no LegalService schema, 2 Yelp reviews and an unverified Google profile, there is little for an assistant to ground a recommendation on.",
+          "recommendation": "Ship the LegalService + Person schema, publish NAP, and grow Google reviews; then re-test the same query set in 30 days.",
+          "effort": "Medium",
+          "surface": "Off-Site Accounts",
+          "verify_check": "The same five retrieval queries are re-run on 2027-01-09; record whether chaseinjurylaw.com appears in any result set."
+        }
+      ]
+    },
+    {
+      "name": "Images",
+      "score": 70,
+      "weight": 5,
+      "what_works": [
+        "Descriptive alt text on hero and section imagery ('Michelle Chase, Florida workers' compensation attorney')",
+        "Squarespace ?format= width parameters in use"
+      ],
+      "findings": [
+        {
+          "title": "733 KB OG image served over http",
+          "severity": "Medium",
+          "description": "og:image points to a 733 KB, 1881x836 PNG over http://static1.squarespace.com.",
+          "recommendation": "Serve the social card over https at 1200x630 and add og:image:alt.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "OG debugger fetches the image over https and reports 1200x630."
+        },
+        {
+          "title": "Possible base64-inlined image blocks in hero placements",
+          "severity": "Medium",
+          "description": "Text extraction of /about, /contact and /pompano-beach-workers-comp-lawyer reports '<Base64-Image-Removed>' where the hero portrait should be, suggesting data-URI delivery. This may be an artefact of the extraction proxy and must be confirmed in view-source before acting.",
+          "recommendation": "Check view-source for 'data:image' on those pages; if present, replace the image block with a normal asset reference.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "View-source contains no data:image URIs in the hero; Google Images indexes the portrait URL."
+        }
+      ]
+    }
+  ],
+  "keyword_opportunities": {
+    "data_source": "WebSearch",
+    "note": "SERP retrieval only. No search volume, difficulty or ranking position was measured; numeric fields are null by design. Priority reflects observed SERP composition and existing on-site authority.",
+    "items": [
+      {
+        "keyword": "pompano beach workers comp lawyer",
+        "intent": "commercial-local",
+        "target_url": "/pompano-beach-workers-comp-lawyer",
+        "current_status": "page exists, not in top organic results",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "priority": "P1"
+      },
+      {
+        "keyword": "workers compensation attorney pompano beach",
+        "intent": "commercial-local",
+        "target_url": "/pompano-beach-workers-comp-lawyer",
+        "current_status": "page exists, absent from SERP",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "priority": "P1"
+      },
+      {
+        "keyword": "florida workers comp lawyer",
+        "intent": "commercial",
+        "target_url": "/florida-workers-compensation-attorney",
+        "current_status": "page exists, H1 duplicated with homepage",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "priority": "P1"
+      },
+      {
+        "keyword": "workers comp claim denied florida",
+        "intent": "informational-commercial",
+        "target_url": "/florida-workers-comp-claim-denied",
+        "current_status": "strong guide, no schema, no answer-first block",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "priority": "P1"
+      },
+      {
+        "keyword": "workers comp checks stopped florida",
+        "intent": "informational-commercial",
+        "target_url": "/florida-workers-comp-checks-stopped",
+        "current_status": "strongest page on site per SERP retrieval (indexed, cited)",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "priority": "P1"
+      },
+      {
+        "keyword": "workers comp adjuster not responding florida",
+        "intent": "informational-commercial",
+        "target_url": "/florida-workers-comp-adjuster-not-responding",
+        "current_status": "thin SERP, genuinely winnable",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "priority": "P1"
+      },
+      {
+        "keyword": "can i be fired while on workers comp florida",
+        "intent": "informational",
+        "target_url": "no page (gap)",
+        "current_status": "covered only inside the employer-reporting guide",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "priority": "P1"
+      },
+      {
+        "keyword": "one time change of doctor florida workers comp",
+        "intent": "informational-commercial",
+        "target_url": "/one-time-change",
+        "current_status": "page exists",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "priority": "P2"
+      },
+      {
+        "keyword": "florida workers comp settlement",
+        "intent": "commercial",
+        "target_url": "/florida-work-comp-settlements",
+        "current_status": "page exists, no worked example or calculator",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "priority": "P2"
+      },
+      {
+        "keyword": "maximum medical improvement florida",
+        "intent": "informational",
+        "target_url": "no page (gap)",
+        "current_status": "mentioned inside guides only",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "priority": "P2"
+      },
+      {
+        "keyword": "average weekly wage florida workers comp",
+        "intent": "informational",
+        "target_url": "no page (gap)",
+        "current_status": "partial coverage in checks-stopped guide",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "priority": "P2"
+      },
+      {
+        "keyword": "light duty workers comp florida",
+        "intent": "informational",
+        "target_url": "no page (gap)",
+        "current_status": "scattered mentions",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "priority": "P2"
+      },
+      {
+        "keyword": "impairment rating florida workers comp",
+        "intent": "informational",
+        "target_url": "no page (gap)",
+        "current_status": "absent",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "priority": "P2"
+      },
+      {
+        "keyword": "workers comp mileage reimbursement florida",
+        "intent": "informational",
+        "target_url": "no page (gap)",
+        "current_status": "one mention",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "priority": "P2"
+      },
+      {
+        "keyword": "carpal tunnel workers comp florida",
+        "intent": "commercial",
+        "target_url": "/carpal-tunnel-syndrome",
+        "current_status": "page exists, title lacks 'workers comp'",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "priority": "P1"
+      },
+      {
+        "keyword": "herniated disc workers comp florida",
+        "intent": "commercial",
+        "target_url": "/herniated-bulging-discs",
+        "current_status": "page exists, title lacks 'workers comp'",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "priority": "P1"
+      },
+      {
+        "keyword": "knee injury workers comp florida",
+        "intent": "commercial",
+        "target_url": "/knee-injuries",
+        "current_status": "page exists, title lacks 'workers comp'",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "priority": "P1"
+      },
+      {
+        "keyword": "fort lauderdale workers comp attorney",
+        "intent": "commercial-local",
+        "target_url": "/fort-lauderdale-workers-comp-lawyer",
+        "current_status": "page exists, directory-dominated SERP",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "priority": "P2"
+      },
+      {
+        "keyword": "independent medical exam florida workers comp",
+        "intent": "informational",
+        "target_url": "no page (gap)",
+        "current_status": "absent",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "priority": "P3"
+      },
+      {
+        "keyword": "abogado de compensacion laboral florida",
+        "intent": "commercial-local",
+        "target_url": "no Spanish content (gap)",
+        "current_status": "absent despite a Broward County service area",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "priority": "P2"
+      }
+    ]
+  },
+  "paa_and_questions": {
+    "data_source": "SERP PAA | Question-mining fallback",
+    "items": [
+      {
+        "question": "How long do I have to report a work injury in Florida?",
+        "status": "answered on site",
+        "where": "/workers-comp-faq, /blog/what-to-do-after-a-work-injury-in-florida",
+        "marked_up": false
+      },
+      {
+        "question": "Can I choose my own workers' comp doctor in Florida?",
+        "status": "answered on site",
+        "where": "/workers-comp-faq",
+        "marked_up": false
+      },
+      {
+        "question": "What is a one-time change of doctor in Florida?",
+        "status": "answered on site",
+        "where": "/one-time-change, /workers-comp-faq",
+        "marked_up": false
+      },
+      {
+        "question": "What happens if my workers' comp checks stop?",
+        "status": "answered on site",
+        "where": "/florida-workers-comp-checks-stopped",
+        "marked_up": false
+      },
+      {
+        "question": "What if my adjuster stops responding?",
+        "status": "answered on site",
+        "where": "/florida-workers-comp-adjuster-not-responding",
+        "marked_up": false
+      },
+      {
+        "question": "Can I settle my Florida workers' comp case and keep future medical care?",
+        "status": "answered on site",
+        "where": "/florida-work-comp-settlements",
+        "marked_up": false
+      },
+      {
+        "question": "Is my case over if I reach maximum medical improvement but still hurt?",
+        "status": "answered on site",
+        "where": "/workers-comp-faq, /back-injuries",
+        "marked_up": false
+      },
+      {
+        "question": "Can I have a claim if I had back problems before the accident?",
+        "status": "answered on site",
+        "where": "/back-injuries",
+        "marked_up": false
+      },
+      {
+        "question": "How much do Florida workers' comp attorneys charge and who pays?",
+        "status": "NOT answered",
+        "where": "gap — statutory fee rules under §440.34 are not explained anywhere",
+        "marked_up": false
+      },
+      {
+        "question": "How is my average weekly wage calculated?",
+        "status": "NOT answered",
+        "where": "gap",
+        "marked_up": false
+      },
+      {
+        "question": "How much is my workers' comp case worth?",
+        "status": "partially answered",
+        "where": "/florida-work-comp-settlements (no worked example)",
+        "marked_up": false
+      },
+      {
+        "question": "Can I be fired for filing a workers' comp claim in Florida?",
+        "status": "partially answered",
+        "where": "/florida-employer-wont-report-work-injury (mentions §440.205)",
+        "marked_up": false
+      },
+      {
+        "question": "What is an independent medical exam (IME)?",
+        "status": "NOT answered",
+        "where": "gap",
+        "marked_up": false
+      },
+      {
+        "question": "How long does a Florida workers' comp case take?",
+        "status": "NOT answered",
+        "where": "gap",
+        "marked_up": false
+      },
+      {
+        "question": "What happens at OJCC mediation or a final hearing?",
+        "status": "NOT answered",
+        "where": "gap",
+        "marked_up": false
+      }
+    ]
+  },
+  "competitor_comparison": {
+    "selection_method": "SERP retrieval for the two highest-value local queries plus the statewide category query (2026-12-10); competitors chosen for SERP presence and business-model overlap, not by tool metrics.",
+    "competitors": [
+      {
+        "name": "Graves Law",
+        "domain": "graveslawpractice.com",
+        "type": "Direct local competitor",
+        "strengths": "Ranks for 'pompano beach workers comp lawyer'; statutory deadline table (30 days / 2 years / one-year extension); employer-specific local detail; FAQ block",
+        "weaknesses": "Fewer location pages; thinner coverage of adjuster/MMI disputes"
+      },
+      {
+        "name": "Justia / Expertise / FindLaw directories",
+        "domain": "justia.com, expertise.com, lawyers.findlaw.com",
+        "type": "Aggregator",
+        "strengths": "Own the category SERPs; Michelle Chase's Justia profile is already claimed and consistent",
+        "weaknesses": "Cannot answer substantive claim questions; no local content depth"
+      },
+      {
+        "name": "Morgan & Morgan / David Benenfeld (large FL firms)",
+        "domain": "forthepeople.com, benenfeldlaw.com",
+        "type": "Statewide brand competitor",
+        "strengths": "Domain authority, review volume, Spanish-language sites, calculators, video",
+        "weaknesses": "Generic statewide pages; little hyper-local Broward/North-Palm specificity"
+      }
+    ],
+    "dimensions": [
+      "Local SERP presence (observed)",
+      "On-site NAP and entity data",
+      "Schema coverage",
+      "Content depth on statutory questions",
+      "Review volume",
+      "Spanish-language coverage",
+      "Site architecture (pages per intent)"
+    ]
+  },
+  "content_gaps": [
+    "Maximum medical improvement (MMI) — no dedicated page despite being the pivot point of most claims",
+    "Average weekly wage, TTD/TPD calculation, statutory caps",
+    "Impairment ratings and permanent disability benefits",
+    "Independent medical exam (IME) and what happens if you refuse",
+    "Retaliation / wrongful termination under §440.205 — deserves its own page",
+    "Light duty, work restrictions and accommodated work",
+    "Mileage reimbursement and prescription benefits",
+    "Attorney fees under §440.34 — 'who pays and how much'",
+    "Case process page: Petition for Benefits → mediation → final hearing (OJCC districts)",
+    "Anonymised case results / settlements page",
+    "Spanish-language content for Broward County",
+    "Industry-injury pages: construction, nursing/healthcare, warehouse, hospitality, delivery, first responder",
+    "Practical office page: address, map, hours, parking, languages, what to bring"
+  ],
+  "ai_readiness": {
+    "summary": "Crawl access is open and the content is unusually citable, but nothing is marked up for extraction: one defective WebSite node sitewide, no FAQPage/Article/Service/LegalService, no answer-first summaries, no llms.txt, and no on-site entity data. Assistants asked about Pompano Beach workers' comp currently retrieve Justia, Graves Law, LII, Expertise and FindLaw instead of the firm.",
+    "score": 45,
+    "citability_score": 60,
+    "agentic_fraction": "1/6 (estimate, not a Lighthouse measurement)",
+    "llms_txt": "absent",
+    "crawlers": {
+      "GPTBot": "allowed (falls through to * group; no explicit rule)",
+      "ClaudeBot": "allowed (no explicit rule)",
+      "PerplexityBot": "not named in robots.txt; allowed under *",
+      "Google-Extended": "allowed (no explicit rule)",
+      "CCBot": "allowed (no explicit rule)",
+      "Applebot-Extended": "allowed (no explicit rule)",
+      "/search": "disallowed (fine)",
+      "note": "27 AI agents are listed as a group with zero directives — RFC 9309 makes the block inert; content is crawlable but the intent is illegible."
+    }
+  },
+  "assistant_visibility": {
+    "tested_date": "2026-12-10",
+    "recheck_date": "2027-01-09",
+    "method": "Search & Entity Grounding Check (WebSearch Proxy)",
+    "disclaimer": "This is retrieval-proxy evidence (web search), not a live ChatGPT/Perplexity/AI-Overviews measurement. No paid AI-visibility tool was used.",
+    "queries": [
+      {
+        "query": "\"Chase Injury Law\" Michelle Chase workers compensation Florida",
+        "site_present": true,
+        "what_surfaced": "chaseinjurylaw.com/about, Florida Bar profile #124426, Justia profile, chaseinjurylaw.com/florida-workers-comp-checks-stopped"
+      },
+      {
+        "query": "workers compensation attorney Pompano Beach FL",
+        "site_present": false,
+        "what_surfaced": "Justia, Graves Law, LII/Cornell, Expertise.com, FindLaw"
+      },
+      {
+        "query": "\"Chase Injury Law\" Pompano Beach reviews",
+        "site_present": false,
+        "what_surfaced": "Justia profile, Florida Bar profile, Yelp listing (5.0, 2 reviews)"
+      },
+      {
+        "query": "site:chaseinjurylaw.com",
+        "site_present": true,
+        "what_surfaced": "/contact, /florida-employer-wont-report-work-injury, /florida-workers-comp-adjuster-not-responding — confirms deep-page indexation"
+      },
+      {
+        "query": "florida workers comp checks stopped",
+        "site_present": true,
+        "what_surfaced": "chaseinjurylaw.com/florida-workers-comp-checks-stopped surfaced in retrieval, with the review-date snippet intact"
+      }
+    ]
+  },
+  "offsite_entity": {
+    "canonical_name": "Chase Injury Law",
+    "alternate_names": [
+      "Michelle Chase, Esq - Chase Injury Law",
+      "Chase Injury Group (incorrect — found in the /contact meta description)"
+    ],
+    "profiles": [
+      {
+        "platform": "The Florida Bar member directory",
+        "url": "https://www.floridabar.org/mybarprofile/124426",
+        "status": "verified",
+        "name": "Michelle Lynn Chase / Chase Injury Law",
+        "address": "2335 E Atlantic Blvd Ste 200, Pompano Beach, FL 33062-5244",
+        "phone": "954-688-4858",
+        "notes": "Bar 124426; admitted 2016-09-26; FIU College of Law; Broward County, circuit 17; Workers' Compensation Law section; 10-year discipline history: none"
+      },
+      {
+        "platform": "Justia",
+        "url": "https://www.justia.com/lawyers/workers-compensation/florida/pompano-beach",
+        "status": "claimed profile, consistent NAP",
+        "name": "Michelle Chase / Chase Injury Law",
+        "address": "2335 E. Atlantic Blvd Suite 200, Pompano Beach, FL 33062",
+        "phone": "(954) 688-4858"
+      },
+      {
+        "platform": "Yelp",
+        "url": "https://www.yelp.com/search?find_desc=Workers+Compensation+Attorney&find_loc=Pompano+Beach%2C+FL",
+        "status": "listing present, 5.0 from 2 reviews",
+        "name": "Michelle Chase, Esq - Chase Injury Law",
+        "address": "2335 E Atlantic Blvd",
+        "phone": "not shown in retrieval"
+      },
+      {
+        "platform": "Google Business Profile",
+        "url": "not verifiable from this environment",
+        "status": "unconfirmed",
+        "name": "",
+        "address": "",
+        "phone": "",
+        "notes": "No Maps listing surfaced in retrieval; must be verified by the firm"
+      }
+    ],
+    "fact_contradictions": [
+      "Firm name: 'Chase Injury Law' (site, Bar, Justia, Yelp) vs 'Chase Injury Group' (/contact meta description)",
+      "Address: published consistently by the Florida Bar, Justia and Yelp but absent from the website entirely",
+      "Phone: site publishes 954-688-4858 plus SMS 305-697-0594; the SMS number appears on no off-site profile"
+    ]
+  },
+  "fix_kit": {
+    "fixes_dir": "fixes/",
+    "unconfirmed_facts": [
+      "openingHours — not published anywhere; omitted from schema",
+      "priceRange — omitted (site states 'no attorney's fees unless we win', not a fee range)",
+      "Legal entity suffix 'P.A.' — unconfirmed",
+      "Google Business Profile URL for sameAs — unverified in this environment",
+      "LinkedIn / Avvo profiles — not confirmed to exist",
+      "SMS number 305-697-0594 ownership — appears on the site only",
+      "'Millions recovered' — excluded from schema as a marketing claim"
+    ],
+    "files": [
+      {
+        "filename": "fixes/01-legal-service-schema.jsonld",
+        "purpose": "LegalService JSON-LD with verified NAP, areaServed, service catalogue and sameAs"
+      },
+      {
+        "filename": "fixes/02-person-michelle-chase-schema.jsonld",
+        "purpose": "Person JSON-LD for Michelle Chase with bar number and credentials"
+      },
+      {
+        "filename": "fixes/03-faqpage-schema.jsonld",
+        "purpose": "FAQPage JSON-LD built from Q&As already visible on the site"
+      },
+      {
+        "filename": "fixes/04-breadcrumb-schema.jsonld",
+        "purpose": "BreadcrumbList template"
+      },
+      {
+        "filename": "fixes/05-website-schema-replacement.jsonld",
+        "purpose": "Corrected WebSite node"
+      },
+      {
+        "filename": "fixes/06-titles-and-descriptions.csv",
+        "purpose": "Proposed titles and descriptions for 18 URLs with character counts"
+      },
+      {
+        "filename": "fixes/07-robots-and-llms.md",
+        "purpose": "Explicit AI-crawler block and drafted /llms.txt"
+      },
+      {
+        "filename": "fixes/README.md",
+        "purpose": "Deployment map and TO CONFIRM list",
+        "has_placeholders": true
+      }
+    ]
+  },
+  "supplementary": {
+    "backlinks": {
+      "status": "not measured",
+      "reason": "No Ahrefs/Moz/Semrush/Common Crawl credentials were available and backlink indexes are not reachable from this environment.",
+      "observed_signals": [
+        "Domain/site is new: Squarespace site created April 2026; sitemap lastmod dates run 2026-06-23 to 2026-10-30",
+        "Referring-surface footprint observed in SERP retrieval: floridabar.org profile, justia.com profile, yelp.com listing — i.e. directory-level authority, no editorial links observed",
+        "No mention of the firm in press, legal directories beyond Justia, or industry publications in the queries run"
+      ],
+      "recommendation": "Build citations first (GBP, Avvo, Lawyers.com, FindLaw, Martindale, NAP-consistent), then editorial links via Florida Workers' Advocates, Broward County Bar, local news commentary, and CLE/speaking pages."
+    },
+    "sxo": {
+      "page_type_mismatch": "Settlement-value and average-weekly-wage queries are answer/tool intents; the site answers them only inside long narrative pages.",
+      "serp_features": "Category SERPs are directory- and map-pack-dominated; the site has no FAQ markup, no video markup and no GBP-verified local surface.",
+      "personas": {
+        "injured worker in immediate crisis": "4/5",
+        "worker researching rights": "4/5",
+        "worker comparing lawyers": "2/5",
+        "referral source / adjuster checking legitimacy": "2/5",
+        "Spanish-speaking worker in Broward": "0/5"
+      }
+    },
+    "visual_mobile": {
+      "status": "not captured",
+      "reason": "No headless browser available in this environment; screenshots and tap-target measurement were not performed. Do not treat mobile layout as verified."
+    }
+  },
+  "limitations": [
+    "Core Web Vitals were NOT measured (PSI/Lighthouse/CrUX unreachable). The 55/100 performance score is a risk estimate from observed page weight and third-party scripts.",
+    "No full-site crawl: 18 URLs were rendered through a read-only proxy, out of 106 sitemap URLs. Site-wide counts (e.g. 'three posts', '47 city pages') come from parsing sitemap.xml, which is authoritative for published URLs, but per-page body copy was only sampled.",
+    "Google Search Console, GA4, CrUX and Google Business Profile were not available; indexation coverage, query data and local-pack position are unverified.",
+    "Backlink metrics are not measured.",
+    "Mobile screenshots, tap-target and WCAG checks were not performed.",
+    "Keyword volumes and difficulty are not measured; the keyword table is a SERP-composition prioritisation with null metrics.",
+    "Search & Entity Grounding Check used a web-search proxy, not live AI assistants."
+  ],
+  "recheck": {
+    "target_date": "2027-01-09",
+    "checks": [
+      "Fetch sitemap.xml: /home, /thankyou and /landing-page absent; total URLs 104 after the Naples merge",
+      "curl -I /naples-workers-compensation-lawyer returns 301 to /naples-workers-comp-lawyer",
+      "View-source /about: bar number 124426 and 'Member in Good Standing' present; Person JSON-LD validates",
+      "View-source /contact: meta description no longer contains 'Chase Injury Group'; postal address and map present",
+      "Schema Markup Validator on /, /about, /workers-comp-faq, /pompano-beach-workers-comp-lawyer: 0 errors",
+      "PSI mobile on /, /pompano-beach-workers-comp-lawyer, /back-injuries, /contact: record LCP/INP/CLS",
+      "https://www.chaseinjurylaw.com/llms.txt returns 200",
+      "Sample 10 city pages: every title contains city + 'workers comp'",
+      "All 24 injury pages: title contains 'workers comp' and 'Florida'",
+      "/where-we-help links 46 distinct city URLs",
+      "Re-run the five assistant-visibility queries and record whether the site enters the Pompano Beach result set",
+      "Google Business Profile review count vs baseline (record baseline manually at the start of the cycle)"
+    ]
+  },
+  "action_plan": {
+    "phases": [
+      {
+        "name": "Phase 1: Critical Fixes",
+        "timeframe": "Week 1",
+        "items": [
+          "Deploy LegalService + Person + FAQPage JSON-LD (fixes/01-03, fixes/05)",
+          "Add NAP + credentials block to /about and /contact",
+          "Fix the /contact description ('Chase Injury Group') and the 258-character homepage description",
+          "noindex /thankyou and /landing-page; remove /home, /thankyou and /landing-page rows from the sitemap",
+          "301 /naples-workers-compensation-lawyer into /naples-workers-comp-lawyer after merging unique copy",
+          "Unpublish or rename /blog/blog-post-title-three"
+        ]
+      },
+      {
+        "name": "Phase 2: High-Impact Improvements",
+        "timeframe": "Weeks 2-3",
+        "items": [
+          "Rewrite 24 injury-page titles and H1s; standardise 47 city-page titles on one formula",
+          "Resolve the duplicate 'Hurt at work?' H1s on /, /chase-injury-law, /florida-workers-compensation-attorney",
+          "Add the 15 missing city links to /where-we-help",
+          "Add visible breadcrumbs + BreadcrumbList sitewide",
+          "Add city→injury and injury→city internal link modules",
+          "Add answer-first summaries to the six problem guides"
+        ]
+      },
+      {
+        "name": "Phase 3: Content & Authority",
+        "timeframe": "Month 2",
+        "items": [
+          "Publish the gap pages: MMI, AWW/TTD-TPD math, impairment ratings, IME, retaliation (§440.205), light duty, mileage, attorney fees, case process",
+          "Publish /llms.txt and the explicit AI-crawler robots block",
+          "Claim/verify Google Business Profile; launch a review-request workflow",
+          "Build citations: Avvo, Lawyers.com, FindLaw, Martindale, NAP-consistent across all",
+          "Start a Spanish-language section for Broward County",
+          "Add a case-results page with compliant disclaimers"
+        ]
+      },
+      {
+        "name": "Phase 4: Monitoring & Iteration",
+        "timeframe": "Ongoing",
+        "items": [
+          "Run PSI on the five priority URLs monthly and log CWV",
+          "Track GBP reviews weekly; target 10+ within 60 days",
+          "Re-run the assistant-visibility query set monthly",
+          "Publish 2 posts/month from the FAQ inventory with Article + reviewedBy markup",
+          "Monitor the 30-day recheck list in recheck.checks"
+        ]
+      }
+    ]
+  },
+  "artifacts": {
+    "findings_dir": "findings/",
+    "screenshots_dir": "screenshots/",
+    "fixes_dir": "fixes/"
+  }
+}

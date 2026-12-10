@@ -1,0 +1,12 @@
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "@id": "https://www.chaseinjurylaw.com/#website",
+  "url": "https://www.chaseinjurylaw.com/",
+  "name": "Chase Injury Law",
+  "alternateName": "ChaseInjuryLaw.com",
+  "inLanguage": "en-US",
+  "description": "Chase Injury Law represents injured workers throughout Florida in workers' compensation claims involving denied claims, delayed medical care, stopped wage checks and return-to-work disputes.",
+  "publisher": { "@id": "https://www.chaseinjurylaw.com/#legalservice" },
+  "image": "https://images.squarespace-cdn.com/content/v1/69fca55261473374e2b58047/5176fc9b-8969-441f-9f94-d0bf848a51b1/ChatGPT+Image+May+23%2C+2026%2C+01_56_41+PM.png"
+}

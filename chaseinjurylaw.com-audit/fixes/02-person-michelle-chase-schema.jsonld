@@ -1,0 +1,40 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "@id": "https://www.chaseinjurylaw.com/#michelle-chase",
+  "name": "Michelle Lynn Chase",
+  "givenName": "Michelle",
+  "familyName": "Chase",
+  "honorificSuffix": "Esq.",
+  "jobTitle": "Founder and Florida Workers' Compensation Attorney",
+  "worksFor": { "@id": "https://www.chaseinjurylaw.com/#legalservice" },
+  "url": "https://www.chaseinjurylaw.com/about",
+  "image": "https://images.squarespace-cdn.com/content/v1/69fca55261473374e2b58047/84ceb9a5-79f4-4ad0-91e9-090852b57731/michelle+chase+work+comp+lawyer+pompano.png",
+  "telephone": "+1-954-688-4858",
+  "alumniOf": {
+    "@type": "CollegeOrUniversity",
+    "name": "Florida International University College of Law"
+  },
+  "memberOf": [
+    { "@type": "Organization", "name": "The Florida Bar", "url": "https://www.floridabar.org/mybarprofile/124426" },
+    { "@type": "Organization", "name": "The Florida Bar, Workers' Compensation Law Section" }
+  ],
+  "hasCredential": {
+    "@type": "EducationalOccupationalCredential",
+    "credentialCategory": "license",
+    "name": "Member in Good Standing, The Florida Bar",
+    "identifier": "Florida Bar Number 124426",
+    "recognizedBy": { "@type": "Organization", "name": "The Florida Bar" },
+    "validFrom": "2016-09-26"
+  },
+  "knowsAbout": [
+    "Florida workers' compensation law",
+    "Florida Statutes Chapter 440",
+    "Claimant-side workers' compensation litigation",
+    "Mediation and settlement"
+  ],
+  "sameAs": [
+    "https://www.floridabar.org/mybarprofile/124426",
+    "https://www.justia.com/lawyers/workers-compensation/florida/pompano-beach"
+  ]
+}

@@ -1,0 +1,3048 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'sha256-J61vvaF7rmIbT92heCvhnUmlftOH7FNTBReZsOwc7D0='; img-src data:;">
+<title>chaseinjurylaw.com - SEO Audit Report</title>
+<style>
+  :root {
+    --bg-canvas: #f4f2ec;
+    --bg-surface: #ffffff;
+    --bg-subtle: #faf9f7;
+    --bg-header-row: #f7f6f3;
+    --bg-stripe: #fdfcfa;
+    --text-main: #1e293b;
+    --text-strong: #0f172a;
+    --text-body: #334155;
+    --text-muted: #6b7280;
+    --border-warm: #d6d3cc;
+    --border-light: #e5e7eb;
+    --brand-navy: #1e3a5f;
+    --brand-gold: #b8860b;
+    --brand-green: #2d6a4f;
+    --brand-amber: #d4740e;
+    --brand-red: #c53030;
+    --bg-highlight: #fef3c7;
+    --bg-critical: #fef2f2;
+    --bg-success: #f0fdf4;
+    --bg-high: #fdf8ef;
+    --bg-medium: #f0f4f8;
+    --code-bg: #1e293b;
+    --code-fg: #e2e8f0;
+  }
+
+  @page {
+    size: A4;
+    margin: 22mm 18mm 25mm 18mm;
+    @bottom-center {
+      content: "Page " counter(page) " of " counter(pages);
+      font-size: 9pt;
+      color: #6b7280;
+      font-family: 'DejaVu Serif', 'Times New Roman', Georgia, serif;
+    }
+    @bottom-left {
+      content: "Confidential";
+      font-size: 7.5pt;
+      color: #6b7280;
+      font-family: 'DejaVu Serif', 'Times New Roman', Georgia, serif;
+    }
+    @bottom-right {
+      content: "chaseinjurylaw.com SEO Audit Report";
+      font-size: 8pt;
+      color: #6b7280;
+      font-family: 'DejaVu Serif', 'Times New Roman', Georgia, serif;
+    }
+  }
+
+  @page cover {
+    margin: 0;
+    @bottom-left { content: none; }
+    @bottom-center { content: none; }
+    @bottom-right { content: none; }
+  }
+
+  @page :first {
+    margin: 0;
+    @bottom-left { content: none; }
+    @bottom-center { content: none; }
+    @bottom-right { content: none; }
+  }
+
+  @page toc {
+    @bottom-center {
+      content: counter(page);
+      font-size: 9pt;
+      color: #6b7280;
+    }
+  }
+
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  body {
+    font-family: 'Times New Roman', 'DejaVu Serif', Georgia, serif;
+    font-size: 10pt;
+    line-height: 1.55;
+    color: var(--text-main);
+    background: var(--bg-surface);
+  }
+
+  /* --- Title Page (Clean Editorial Executive Cover) --- */
+  .title-page {
+    background: #ffffff;
+    color: #1a1a2e;
+    text-align: left;
+    position: relative;
+    padding: 0;
+    border-top: 5mm solid #1e3a5f;
+  }
+
+  .cover-gold-rule {
+    height: 1.2mm;
+    background: #b8860b;
+    width: 100%;
+  }
+
+  .cover-inner {
+    padding: 13mm 18mm 10mm 18mm;
+  }
+
+  .cover-meta-row {
+    display: table;
+    width: 100%;
+    table-layout: fixed;
+    margin-bottom: 5mm;
+  }
+
+  .cover-meta-left {
+    display: table-cell;
+    vertical-align: middle;
+    text-align: left;
+  }
+
+  .cover-meta-right {
+    display: table-cell;
+    vertical-align: middle;
+    text-align: right;
+    font-size: 8.5pt;
+    color: #6b7280;
+  }
+
+  .title-page .badge {
+    display: inline-block;
+    background: #faf9f7;
+    border: 1px solid #d6d3cc;
+    border-radius: 14px;
+    padding: 3px 12px;
+    font-size: 8pt;
+    font-weight: bold;
+    letter-spacing: 1.4px;
+    text-transform: uppercase;
+    color: #1e3a5f;
+  }
+
+  .title-page h1 {
+    font-size: 26pt;
+    font-weight: bold;
+    margin-bottom: 2.5mm;
+    letter-spacing: -0.4px;
+    line-height: 1.15;
+    color: #1a1a2e;
+    overflow-wrap: anywhere;
+  }
+
+  .title-page .subtitle {
+    font-size: 12pt;
+    color: #4a5568;
+    margin-bottom: 3mm;
+    font-weight: 400;
+  }
+
+  .title-page .prepared-by {
+    font-size: 9.5pt;
+    color: #4a5568;
+    margin-bottom: 3.5mm;
+  }
+
+  .cover-url-row {
+    margin-bottom: 4mm;
+  }
+
+  .title-page .url {
+    display: inline-block;
+    font-size: 9.5pt;
+    color: #1e3a5f;
+    padding: 1.5mm 4mm;
+    border: 1px solid #d6d3cc;
+    border-radius: 5px;
+    background: #faf9f7;
+    overflow-wrap: anywhere;
+    margin-right: 2.5mm;
+    vertical-align: middle;
+  }
+
+  .cover-type-tag {
+    display: inline-block;
+    font-size: 8pt;
+    font-weight: bold;
+    color: #4a5568;
+    background: #f1f5f9;
+    border: 1px solid #cbd5e1;
+    border-radius: 4px;
+    padding: 1.2mm 3mm;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    vertical-align: middle;
+  }
+
+  .cover-hero {
+    display: table;
+    width: 100%;
+    table-layout: fixed;
+    margin: 4mm 0;
+    padding: 4mm 0;
+    border-top: 1px solid #e5e7eb;
+    border-bottom: 1px solid #e5e7eb;
+  }
+
+  .cover-hero-left {
+    display: table-cell;
+    width: 38%;
+    vertical-align: middle;
+    text-align: center;
+    padding-right: 3mm;
+  }
+
+  .cover-hero-right {
+    display: table-cell;
+    width: 62%;
+    vertical-align: middle;
+    padding-left: 3mm;
+  }
+
+  .cover-ring-label {
+    font-size: 8.5pt;
+    color: #4a5568;
+    margin-top: 1.5mm;
+    font-weight: bold;
+  }
+
+  .cover-status-pill {
+    display: inline-block;
+    margin-top: 1.5mm;
+    padding: 1mm 3.5mm;
+    border-radius: 12px;
+    font-size: 8pt;
+    font-weight: bold;
+    letter-spacing: 0.3px;
+  }
+
+  .cover-fallback-panel {
+    background: #faf9f7;
+    border: 1px solid #e2e8f0;
+    border-radius: 6px;
+    padding: 3.5mm 4.5mm;
+    text-align: left;
+  }
+
+  .cover-fallback-title {
+    font-size: 8pt;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+    color: #1e3a5f;
+    margin-bottom: 2.5mm;
+  }
+
+  .cover-mini-row {
+    margin-bottom: 2mm;
+    font-size: 8.5pt;
+    color: #334155;
+  }
+
+  .cover-mini-track {
+    background: #e2e8f0;
+    border-radius: 3px;
+    height: 6px;
+    width: 100%;
+    margin-top: 1mm;
+    overflow: hidden;
+  }
+
+  .cover-mini-fill {
+    height: 6px;
+    border-radius: 3px;
+  }
+
+  .cover-kpi-strip {
+    display: table;
+    width: 100%;
+    table-layout: fixed;
+    margin: 4mm 0;
+  }
+
+  .cover-kpi-cell {
+    display: table-cell;
+    vertical-align: top;
+    padding: 0 1.5mm;
+  }
+
+  .cover-kpi-cell:first-child {
+    padding-left: 0;
+  }
+
+  .cover-kpi-cell:last-child {
+    padding-right: 0;
+  }
+
+  .cover-kpi-card {
+    background: #faf9f7;
+    border: 1px solid #e2e8f0;
+    border-top: 2.5px solid #1e3a5f;
+    border-radius: 5px;
+    padding: 2.5mm 2mm;
+    text-align: center;
+  }
+
+  .cover-kpi-val {
+    font-family: 'DejaVu Sans Mono', ui-monospace, monospace;
+    font-variant-numeric: tabular-nums;
+    font-size: 13pt;
+    font-weight: bold;
+    color: #1a1a2e;
+    line-height: 1.2;
+  }
+
+  .cover-kpi-lbl {
+    font-size: 7pt;
+    color: #6b7280;
+    text-transform: uppercase;
+    letter-spacing: 0.6px;
+    margin-top: 1mm;
+  }
+
+  .cover-takeaway {
+    background: #faf9f7;
+    border: 1px solid #e2e8f0;
+    border-left: 3.5px solid #1e3a5f;
+    border-radius: 4px;
+    padding: 3.5mm 5mm;
+    margin-top: 4mm;
+    text-align: left;
+  }
+
+  .cover-takeaway-title {
+    font-size: 8pt;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #1e3a5f;
+    margin-bottom: 1.5mm;
+  }
+
+  .cover-verdict {
+    font-size: 9pt;
+    line-height: 1.42;
+    color: #334155;
+    margin-bottom: 2mm;
+  }
+
+  .cover-priority-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+
+  .cover-priority-list li {
+    font-size: 8.5pt;
+    line-height: 1.38;
+    color: #1e293b;
+    margin-bottom: 1.2mm;
+  }
+
+  .cover-priority-dot {
+    display: inline-block;
+    width: 7px;
+    height: 7px;
+    border-radius: 999px;
+    margin-right: 5px;
+    vertical-align: middle;
+  }
+
+  .cover-priority-sev {
+    display: inline-block;
+    font-size: 7pt;
+    font-weight: bold;
+    text-transform: uppercase;
+    padding: 0.5px 5px;
+    border-radius: 3px;
+    color: #ffffff;
+    margin-right: 5px;
+    vertical-align: middle;
+  }
+
+  .cover-footer {
+    display: table;
+    width: 100%;
+    margin-top: 5mm;
+    padding-top: 3mm;
+    border-top: 1px solid #d6d3cc;
+    font-size: 8pt;
+    color: #6b7280;
+  }
+
+  .cover-footer-left {
+    display: table-cell;
+    vertical-align: middle;
+    text-align: left;
+  }
+
+  .cover-footer-right {
+    display: table-cell;
+    vertical-align: middle;
+    text-align: right;
+  }
+
+  /* --- Table of Contents --- */
+  .toc-page {
+    page: toc;
+    page-break-before: always;
+  }
+
+  .toc-page h2 {
+    font-size: 18pt;
+    color: var(--brand-navy);
+    margin-bottom: 8mm;
+    padding-bottom: 3mm;
+    border-bottom: 2px solid var(--brand-navy);
+    page-break-after: avoid;
+  }
+
+  .toc-list {
+    list-style: none;
+    padding: 0;
+  }
+
+  .toc-list li {
+    padding: 1.3mm 0;
+    border-bottom: 1px solid var(--border-light);
+    overflow: hidden;
+  }
+
+  .toc-list li.toc-section {
+    font-weight: bold;
+    font-size: 10.5pt;
+    padding-top: 2.8mm;
+    color: var(--text-strong);
+  }
+
+  .toc-list li.toc-sub {
+    padding-left: 8mm;
+    font-size: 9.5pt;
+    color: var(--text-body);
+  }
+
+  .toc-list a.toc-link {
+    color: inherit;
+    text-decoration: none;
+  }
+
+  .toc-list a.toc-link:hover {
+    text-decoration: underline;
+  }
+
+  .toc-score {
+    display: inline-block;
+    float: right;
+    padding: 1px 8px;
+    border-radius: 10px;
+    font-size: 9pt;
+    font-weight: bold;
+    color: white;
+    margin-left: 3mm;
+  }
+
+  .score-good { background: #2d6a4f; }
+  .score-warn { background: #d4740e; }
+  .score-bad { background: #c53030; }
+
+  /* --- Section Styles --- */
+  div.section {
+    page-break-before: always;
+  }
+
+  div.section.section-trailing {
+    page-break-before: auto;
+  }
+
+  .section-header {
+    background: var(--bg-subtle);
+    border-left: 4px solid var(--brand-navy);
+    padding: 4mm 5.5mm;
+    margin-bottom: 4.5mm;
+    page-break-after: avoid;
+  }
+
+  .section-header-row {
+    display: table;
+    width: 100%;
+    table-layout: fixed;
+  }
+
+  .section-header-title {
+    display: table-cell;
+    vertical-align: middle;
+  }
+
+  .section-header h2 {
+    font-size: 16pt;
+    color: var(--text-strong);
+    margin-bottom: 0;
+  }
+
+  .section-header .section-score {
+    display: table-cell;
+    vertical-align: middle;
+    text-align: right;
+    width: 30mm;
+    font-size: 12pt;
+    font-weight: bold;
+    white-space: nowrap;
+  }
+
+  h3 {
+    font-size: 12pt;
+    color: var(--brand-navy);
+    margin-top: 6mm;
+    margin-bottom: 3mm;
+    padding-bottom: 1.5mm;
+    border-bottom: 1px solid var(--border-warm);
+    page-break-after: avoid;
+  }
+
+  h4 {
+    font-size: 10.5pt;
+    color: var(--text-body);
+    margin-top: 4mm;
+    margin-bottom: 2mm;
+    page-break-after: avoid;
+  }
+
+  p {
+    margin-bottom: 3mm;
+    color: var(--text-body);
+    orphans: 2;
+    widows: 2;
+  }
+
+  .highlight {
+    background: var(--bg-highlight);
+    border-left: 3px solid var(--brand-amber);
+    padding: 2.5mm 4mm;
+    margin: 3mm 0;
+    font-size: 9.5pt;
+    color: var(--text-main);
+  }
+
+  .critical-box {
+    background: var(--bg-critical);
+    border-left: 3px solid var(--brand-red);
+    padding: 2.5mm 4mm;
+    margin: 3mm 0;
+    font-size: 9.5pt;
+    color: var(--text-main);
+  }
+
+  .success-box {
+    background: var(--bg-success);
+    border-left: 3px solid var(--brand-green);
+    padding: 2.5mm 4mm;
+    margin: 3mm 0;
+    font-size: 9.5pt;
+    color: var(--text-main);
+  }
+
+  .highlight ul,
+  .highlight ol,
+  .critical-box ul,
+  .critical-box ol,
+  .success-box ul,
+  .success-box ol {
+    margin-bottom: 0;
+  }
+
+  .highlight li:last-child,
+  .critical-box li:last-child,
+  .success-box li:last-child {
+    margin-bottom: 0;
+  }
+
+  /* --- Tables --- */
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 4mm 0 6mm 0;
+    font-size: 9pt;
+  }
+
+  thead {
+    display: table-header-group;
+  }
+
+  td,
+  th {
+    orphans: 3;
+    widows: 3;
+  }
+
+  thead th {
+    background: var(--bg-header-row);
+    color: var(--text-strong);
+    font-weight: bold;
+    padding: 3mm 3.5mm;
+    text-align: left;
+    border-bottom: 2px solid var(--border-warm);
+    font-size: 8.5pt;
+    overflow-wrap: normal;
+    word-break: normal;
+  }
+
+  tbody td {
+    padding: 2.5mm 3mm;
+    border-bottom: 1px solid var(--border-light);
+    vertical-align: top;
+    overflow-wrap: break-word;
+  }
+
+  tbody tr:nth-child(even) {
+    background: var(--bg-stripe);
+  }
+
+  table.compact-table {
+    margin: 2.5mm 0 4mm 0;
+    font-size: 8.75pt;
+  }
+
+  table.compact-table thead th {
+    padding: 2.2mm 3mm;
+  }
+
+  table.compact-table tbody td {
+    padding: 1.8mm 3mm;
+  }
+
+  #sec-1 h3 {
+    margin-top: 4mm;
+    margin-bottom: 2.2mm;
+  }
+
+  #sec-1 .svg-chart-wrap {
+    padding: 2mm 3mm;
+    margin: 2mm 0;
+  }
+
+  .wb-validation-banner {
+    max-width: 960px;
+    margin: 12px auto 0 auto;
+    padding: 10px 16px;
+    border-radius: 6px;
+    background: var(--bg-highlight);
+    border: 1px solid var(--brand-amber);
+    border-left: 4px solid var(--brand-amber);
+    color: var(--text-main);
+    font-size: 13px;
+  }
+
+  .num {
+    font-family: 'DejaVu Sans Mono', ui-monospace, monospace;
+    font-variant-numeric: tabular-nums;
+    text-align: right;
+    white-space: nowrap;
+  }
+
+  .status-pass {
+    color: var(--brand-green);
+    font-weight: bold;
+  }
+
+  .status-fail {
+    color: var(--brand-red);
+    font-weight: bold;
+  }
+
+  .status-warn {
+    color: var(--brand-amber);
+    font-weight: bold;
+  }
+
+  .status-partial {
+    color: #4a5568;
+    font-weight: bold;
+  }
+
+  /* --- Charts --- */
+  .chart-container {
+    text-align: center;
+    margin: 4mm 0;
+  }
+
+  .chart-container img,
+  .chart-container svg {
+    max-width: 100%;
+    max-height: 120mm;
+    height: auto;
+  }
+
+  .svg-chart-wrap {
+    background: #ffffff;
+    color: #1e293b;
+    border: 1px solid var(--border-warm);
+    border-radius: 6px;
+    padding: 2.5mm 3.5mm;
+    margin: 3mm 0;
+  }
+
+  .svg-chart-wrap .quadrant-legend {
+    color: #334155;
+  }
+
+  .svg-chart-wrap .chart-caption {
+    color: #4b5563;
+  }
+
+  .svg-chart-wrap .quadrant-tag {
+    background: #f8fafc;
+    border-color: #cbd5e1;
+    color: #475569;
+  }
+
+  .chart-caption {
+    font-size: 8.5pt;
+    color: var(--text-muted);
+    font-style: italic;
+    margin-top: 2mm;
+    text-align: center;
+  }
+
+  .chart-half {
+    display: inline-block;
+    width: 48%;
+    vertical-align: top;
+    text-align: center;
+    margin: 2mm 0;
+  }
+
+  .chart-half img {
+    max-width: 100%;
+    height: auto;
+  }
+
+  /* --- Multi-column layouts --- */
+  .two-col {
+    display: table;
+    width: 100%;
+    table-layout: fixed;
+    margin: 3mm 0;
+  }
+
+  .two-col .col {
+    display: table-cell;
+    vertical-align: top;
+    padding: 0 2mm;
+  }
+
+  .four-col {
+    display: table;
+    width: 100%;
+    table-layout: fixed;
+    margin: 3mm 0;
+  }
+
+  .four-col .col {
+    display: table-cell;
+    vertical-align: top;
+    padding: 0 1.5mm;
+  }
+
+  /* --- Metric Cards --- */
+  .metric-card {
+    background: var(--bg-subtle);
+    border: 1px solid var(--border-warm);
+    border-radius: 6px;
+    padding: 2.5mm 3mm;
+    text-align: center;
+    margin: 2mm 0;
+  }
+
+  .metric-card .value {
+    font-size: 14pt;
+    font-weight: bold;
+    line-height: 1.2;
+  }
+
+  .metric-card .label {
+    font-size: 7.5pt;
+    color: var(--text-muted);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-top: 1mm;
+  }
+
+  /* --- Action Plan & Findings --- */
+  .action-item {
+    background: var(--bg-subtle);
+    border-radius: 4px;
+    padding: 3mm 4mm;
+    margin: 3mm 0;
+    border-left: 3px solid #cbd5e1;
+  }
+
+  .action-item.critical {
+    border-left-color: #c53030;
+    background: var(--bg-critical);
+  }
+
+  .action-item.high {
+    border-left-color: #d4740e;
+    background: var(--bg-high);
+  }
+
+  .action-item.medium {
+    border-left-color: var(--brand-navy);
+    background: var(--bg-medium);
+  }
+
+  .action-item.low {
+    border-left-color: #2d6a4f;
+    background: var(--bg-subtle);
+  }
+
+  .action-item h4 {
+    margin-top: 0;
+    margin-bottom: 1.5mm;
+    border-bottom: none;
+    padding-bottom: 0;
+  }
+
+  .action-item .effort,
+  .roadmap-phase .effort {
+    font-size: 8.5pt;
+    color: var(--text-muted);
+    float: right;
+  }
+
+  .priority-tag {
+    display: inline-block;
+    padding: 0.5mm 3mm;
+    border-radius: 3px;
+    font-size: 8pt;
+    font-weight: bold;
+    color: white;
+    margin-right: 2mm;
+    vertical-align: middle;
+  }
+
+  .priority-critical { background: #c53030; }
+  .priority-high { background: #d4740e; }
+  .priority-medium { background: var(--brand-navy); color: #ffffff; }
+  .priority-low { background: #2d6a4f; }
+
+  /* --- Fix Kit & Code Blocks --- */
+  .fix-card {
+    border: 1px solid var(--border-warm);
+    border-radius: 6px;
+    background: var(--bg-subtle);
+    padding: 3mm 4mm;
+    margin: 4mm 0;
+  }
+
+  .fix-card-header {
+    display: table;
+    width: 100%;
+    margin-bottom: 2mm;
+  }
+
+  .fix-card-title {
+    display: table-cell;
+    vertical-align: middle;
+    font-weight: bold;
+    color: var(--text-strong);
+  }
+
+  .fix-card-actions {
+    display: table-cell;
+    vertical-align: middle;
+    text-align: right;
+    white-space: nowrap;
+  }
+
+  .fix-meta {
+    font-size: 8.5pt;
+    color: var(--text-muted);
+    margin-bottom: 2mm;
+  }
+
+  .code-block {
+    background: var(--code-bg);
+    color: var(--code-fg);
+    padding: 3mm 4mm;
+    border-radius: 4px;
+    font-family: 'DejaVu Sans Mono', ui-monospace, monospace;
+    font-size: 8pt;
+    line-height: 1.6;
+    margin: 3mm 0;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    word-break: normal;
+  }
+
+  /* --- Divider --- */
+  .divider {
+    border: none;
+    border-top: 1px solid var(--border-warm);
+    margin: 5mm 0;
+  }
+
+  /* --- Roadmap --- */
+  .roadmap-phase {
+    background: var(--bg-subtle);
+    border-radius: 6px;
+    padding: 4mm 5mm;
+    margin: 4mm 0;
+    border: 1px solid var(--border-warm);
+  }
+
+  .roadmap-phase h4 {
+    margin-top: 0;
+    border-bottom: none;
+    color: var(--brand-navy);
+  }
+
+  .roadmap-phase ul {
+    margin: 2mm 0 0 5mm;
+    padding: 0;
+  }
+
+  .roadmap-phase li {
+    margin-bottom: 1.5mm;
+    font-size: 9.5pt;
+    color: var(--text-body);
+  }
+
+  /* --- Lists --- */
+  ul {
+    margin-left: 5mm;
+    margin-bottom: 3mm;
+    orphans: 2;
+    widows: 2;
+  }
+
+  ol {
+    margin-left: 6mm;
+    margin-bottom: 3mm;
+    orphans: 2;
+    widows: 2;
+  }
+
+  li {
+    margin-bottom: 1.5mm;
+  }
+
+  /* --- Quadrant Legend & Visual Proof Gallery --- */
+  .quadrant-legend {
+    list-style: none;
+    margin: 3mm 0 1mm 0;
+    padding: 0;
+    font-size: 8.5pt;
+    color: var(--text-body);
+  }
+
+  .quadrant-legend li {
+    margin-bottom: 1.2mm;
+    line-height: 1.4;
+  }
+
+  .quadrant-num {
+    display: inline-block;
+    min-width: 16px;
+    padding: 0 4px;
+    border-radius: 999px;
+    background: var(--brand-navy);
+    color: #ffffff;
+    font-size: 7.5pt;
+    font-weight: bold;
+    text-align: center;
+    margin-right: 4px;
+  }
+
+  .quadrant-tag {
+    display: inline-block;
+    padding: 0.5px 5px;
+    border-radius: 3px;
+    font-size: 7.5pt;
+    font-weight: bold;
+    background: var(--bg-subtle);
+    border: 1px solid var(--border-warm);
+    color: var(--text-muted);
+    margin-left: 4px;
+  }
+
+  .screenshot-row {
+    display: table;
+    width: 100%;
+    table-layout: fixed;
+    margin: 3mm 0;
+  }
+
+  .screenshot-cell {
+    display: table-cell;
+    width: 50%;
+    vertical-align: top;
+    padding: 0 2mm;
+  }
+
+  .screenshot-card {
+    border: 1px solid var(--border-warm);
+    border-radius: 6px;
+    background: var(--bg-subtle);
+    padding: 3mm;
+  }
+
+  .screenshot-card-head {
+    margin-bottom: 2mm;
+    font-size: 8.5pt;
+    color: var(--text-strong);
+    font-weight: bold;
+  }
+
+  .viewport-badge {
+    display: inline-block;
+    padding: 0.5mm 2.5mm;
+    border-radius: 3px;
+    font-size: 7.5pt;
+    font-weight: bold;
+    color: #ffffff;
+    margin-right: 2mm;
+    text-transform: uppercase;
+  }
+
+  .viewport-desktop { background: var(--brand-navy); color: #ffffff; }
+  .viewport-mobile { background: #2d6a4f; }
+  .viewport-tablet { background: #b8860b; }
+
+  .screenshot-img,
+  .screenshot-card img {
+    display: block;
+    width: auto;
+    max-width: 100%;
+    max-height: 76mm;
+    height: auto;
+    margin: 0 auto;
+    object-fit: contain;
+    border: 1px solid var(--border-light);
+    border-radius: 4px;
+    background: #ffffff;
+  }
+
+  .screenshot-caption {
+    font-size: 8.5pt;
+    color: var(--text-muted);
+    margin-top: 2mm;
+    font-style: italic;
+  }
+
+  /* --- Data freshness --- */
+  .data-freshness {
+    font-size: 8pt;
+    color: var(--text-muted);
+    font-style: italic;
+    margin-top: 4mm;
+    padding-top: 2mm;
+    border-top: 1px solid var(--border-warm);
+  }
+
+  /* --- Print Layout (WeasyPrint A4) --- */
+  @media print {
+    :root,
+    :root[data-theme="dark"],
+    [data-theme="dark"] {
+      --bg-canvas: #ffffff;
+      --bg-surface: #ffffff;
+      --bg-subtle: #faf9f7;
+      --bg-header-row: #f7f6f3;
+      --bg-stripe: #fdfcfa;
+      --text-main: #1e293b;
+      --text-strong: #0f172a;
+      --text-body: #334155;
+      --text-muted: #6b7280;
+      --border-warm: #d6d3cc;
+      --border-light: #e5e7eb;
+      --brand-navy: #1e3a5f;
+      --brand-gold: #b8860b;
+      --brand-green: #2d6a4f;
+      --brand-amber: #d4740e;
+      --brand-red: #c53030;
+      --bg-highlight: #fef3c7;
+      --bg-critical: #fef2f2;
+      --bg-success: #f0fdf4;
+      --bg-high: #fdf8ef;
+      --bg-medium: #f0f4f8;
+      --code-bg: #1e293b;
+      --code-fg: #e2e8f0;
+    }
+
+    .no-print,
+    .workbench-toolbar,
+    .wb-toolbar,
+    .remediation-check,
+    .copy-code-btn {
+      display: none !important;
+    }
+
+    .action-item.wb-hidden,
+    .finding-item.wb-hidden,
+    .category-block.wb-hidden,
+    .wb-hidden {
+      display: block !important;
+    }
+
+    .wb-empty-state,
+    .wb-empty-state.wb-hidden {
+      display: none !important;
+    }
+
+    .finding-item.is-resolved,
+    .action-check-item.is-resolved {
+      opacity: 1 !important;
+    }
+
+    body {
+      background: #ffffff;
+      color: #1e293b;
+    }
+
+    .report-shell {
+      max-width: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    .title-page {
+      page: cover;
+      width: 210mm;
+      min-height: 0;
+      height: auto;
+      padding: 0;
+    }
+
+    .toc-list a.toc-link::after {
+      content: "  " target-counter(attr(href), page);
+      float: right;
+      color: #6b7280;
+      font-weight: normal;
+      font-size: 9pt;
+      margin-left: 3mm;
+    }
+  }
+
+  /* --- Interactive Screen Workbench --- */
+  @media screen {
+    @media (prefers-color-scheme: dark) {
+      :root:not([data-theme="light"]) {
+        --bg-canvas: #0f172a;
+        --bg-surface: #1e293b;
+        --bg-subtle: #162032;
+        --bg-header-row: #243247;
+        --bg-stripe: #1a2638;
+        --text-main: #e2e8f0;
+        --text-strong: #f8fafc;
+        --text-body: #cbd5e1;
+        --text-muted: #94a3b8;
+        --border-warm: #334155;
+        --border-light: #2d3b50;
+        --brand-navy: #60a5fa;
+        --brand-gold: #eab308;
+        --brand-green: #4ade80;
+        --brand-amber: #fbbf24;
+        --brand-red: #f87171;
+        --bg-highlight: #3a2d13;
+        --bg-critical: #3b1a1f;
+        --bg-success: #143225;
+        --bg-high: #382817;
+        --bg-medium: #1a2c44;
+        --code-bg: #0b1120;
+        --code-fg: #e2e8f0;
+      }
+    }
+
+    :root[data-theme="dark"] {
+      --bg-canvas: #0f172a;
+      --bg-surface: #1e293b;
+      --bg-subtle: #162032;
+      --bg-header-row: #243247;
+      --bg-stripe: #1a2638;
+      --text-main: #e2e8f0;
+      --text-strong: #f8fafc;
+      --text-body: #cbd5e1;
+      --text-muted: #94a3b8;
+      --border-warm: #334155;
+      --border-light: #2d3b50;
+      --brand-navy: #60a5fa;
+      --brand-gold: #eab308;
+      --brand-green: #4ade80;
+      --brand-amber: #fbbf24;
+      --brand-red: #f87171;
+      --bg-highlight: #3a2d13;
+      --bg-critical: #3b1a1f;
+      --bg-success: #143225;
+      --bg-high: #382817;
+      --bg-medium: #1a2c44;
+      --code-bg: #0b1120;
+      --code-fg: #e2e8f0;
+    }
+
+    body {
+      background: var(--bg-canvas);
+      color: var(--text-main);
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Georgia, serif;
+      font-size: 15px;
+      line-height: 1.6;
+    }
+
+    a {
+      color: var(--brand-navy);
+    }
+
+    .wb-empty-state {
+      padding: 12px 16px;
+      border: 1px dashed var(--border-warm);
+      border-radius: 6px;
+      color: var(--text-muted);
+      background: var(--bg-subtle);
+      text-align: center;
+      margin: 12px 0;
+    }
+
+    .report-shell {
+      max-width: 960px;
+      margin: 0 auto 48px auto;
+      padding: 0 20px;
+    }
+
+    .title-page,
+    .toc-page,
+    div.section {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-warm);
+      border-radius: 10px;
+      padding: 28px 32px;
+      margin: 20px 0;
+      box-shadow: 0 2px 8px rgba(15, 23, 42, 0.06);
+    }
+
+    .title-page {
+      background: #ffffff;
+      color: #1a1a2e;
+      padding: 0;
+      border-top: 6px solid #1e3a5f;
+      overflow: hidden;
+    }
+
+    .cover-inner {
+      padding: 28px 32px 24px 32px;
+    }
+
+    .workbench-toolbar {
+      position: sticky;
+      top: 0;
+      z-index: 30;
+      background: var(--bg-surface);
+      border-bottom: 1px solid var(--border-warm);
+      padding: 10px 16px;
+      box-shadow: 0 2px 6px rgba(15, 23, 42, 0.08);
+    }
+
+    .workbench-inner {
+      max-width: 960px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .wb-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      align-items: center;
+    }
+
+    .wb-pill,
+    .wb-btn,
+    .copy-code-btn {
+      font-family: inherit;
+      font-size: 12px;
+      font-weight: 600;
+      padding: 5px 10px;
+      border-radius: 6px;
+      border: 1px solid var(--border-warm);
+      background: var(--bg-subtle);
+      color: var(--text-main);
+      cursor: pointer;
+    }
+
+    .wb-pill.active {
+      background: #1e3a5f;
+      color: #ffffff;
+      border-color: #1e3a5f;
+    }
+
+    .wb-btn:hover,
+    .wb-pill:hover,
+    .copy-code-btn:hover {
+      border-color: var(--brand-navy);
+    }
+
+    .wb-select,
+    .wb-search {
+      font-family: inherit;
+      font-size: 13px;
+      padding: 5px 10px;
+      border-radius: 6px;
+      border: 1px solid var(--border-warm);
+      background: var(--bg-surface);
+      color: var(--text-main);
+    }
+
+    .wb-progress {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--brand-navy);
+      padding: 3px 8px;
+      border-radius: 999px;
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-warm);
+    }
+
+    .wb-status {
+      font-size: 12px;
+      color: var(--brand-green);
+      min-height: 16px;
+    }
+
+    .remediation-check {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 12px;
+      color: var(--text-muted);
+      margin-top: 6px;
+      cursor: pointer;
+      user-select: none;
+    }
+
+    .finding-item.is-resolved,
+    .action-check-item.is-resolved {
+      opacity: 0.62;
+    }
+
+    .finding-item.is-resolved h4,
+    .action-check-item.is-resolved .action-text {
+      text-decoration: line-through;
+    }
+
+    .wb-hidden {
+      display: none !important;
+    }
+
+    .screenshot-row {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+      margin: 14px 0;
+    }
+
+    .screenshot-cell {
+      display: block;
+      width: auto;
+      padding: 0;
+    }
+
+    .screenshot-cell-empty {
+      display: none;
+    }
+
+    @media (max-width: 680px) {
+      .screenshot-row {
+        grid-template-columns: 1fr;
+      }
+    }
+  }
+
+</style>
+</head>
+<body>
+<header class="workbench-toolbar no-print" role="region" aria-label="Report Workbench Controls" data-domain="chaseinjurylaw-com" data-storage-key="claude-seo:chaseinjurylaw-com:2026-12-10:3f59495da3">
+  <div class="workbench-inner">
+    <div class="wb-group" role="group" aria-label="Filter findings by severity" data-wb-findings-only>
+      <button type="button" class="wb-pill active" data-filter-severity="all">All <span class="pill-count" data-count-for="all">0</span></button>
+      <button type="button" class="wb-pill" data-filter-severity="critical">Critical <span class="pill-count" data-count-for="critical">0</span></button>
+      <button type="button" class="wb-pill" data-filter-severity="high">High <span class="pill-count" data-count-for="high">0</span></button>
+      <button type="button" class="wb-pill" data-filter-severity="medium">Medium <span class="pill-count" data-count-for="medium">0</span></button>
+      <button type="button" class="wb-pill" data-filter-severity="low">Low <span class="pill-count" data-count-for="low">0</span></button>
+    </div>
+    <div class="wb-group" data-wb-findings-only>
+      <select class="wb-select" data-filter-category aria-label="Filter by category"><option value="all">All Categories</option><option value="technical-seo">Technical SEO</option><option value="content-quality">Content Quality</option><option value="on-page-seo">On-Page SEO</option><option value="schema-structured-data">Schema / Structured Data</option><option value="performance-cwv">Performance (CWV)</option><option value="ai-search-readiness">AI Search Readiness</option><option value="images">Images</option></select>
+      <input type="search" class="wb-search" data-filter-search placeholder="Search findings..." aria-label="Search findings">
+    </div>
+    <div class="wb-group">
+      <span class="wb-progress" data-wb-progress data-wb-checks-only aria-live="polite">0 of 0 fixes checked</span>
+      <button type="button" class="wb-btn" data-action="copy-remaining" data-wb-checks-only>Copy Remaining as Markdown</button>
+      <button type="button" class="wb-btn" data-action="toggle-theme">Dark / Light</button>
+      <button type="button" class="wb-btn" data-action="print-pdf">Print / Save PDF</button>
+      <span class="wb-status" data-wb-status role="status" aria-live="polite"></span>
+    </div>
+  </div>
+</header>
+<main class="report-shell">
+
+<!-- ======================================================= TITLE PAGE === -->
+<div class="title-page">
+  <div class="cover-gold-rule"></div>
+  <div class="cover-inner">
+    <div class="cover-meta-row">
+      <div class="cover-meta-left"><span class="badge">Full SEO &amp; AI Search Audit</span></div>
+      <div class="cover-meta-right">Audited December 10, 2026 | Recheck: January 09, 2027</div>
+    </div>
+    <h1>chaseinjurylaw.com</h1>
+    <div class="subtitle">Comprehensive SEO Audit &amp; Remediation Plan</div>
+    <div class="prepared-by">Prepared by Claude SEO</div>
+    <div class="cover-url-row"><div class="url">https://www.chaseinjurylaw.com/</div> <span class="cover-type-tag">Local service / professional practice — single-attorney Florida workers&#x27; compensation law firm (statewide SAB-style practice, physical office in Pompano Beach, FL)</span></div>
+    <div class="cover-hero">
+      <div class="cover-hero-left">
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180" style="width: 42mm; height: 42mm; display: block; margin: 0 auto;" role="img" aria-label="SEO Health Score: 59/100">
+    <circle cx="90" cy="90" r="72" fill="none" stroke="#e2e8f0" stroke-width="14" />
+    <circle cx="90" cy="90" r="72" fill="none" stroke="#d4740e" stroke-width="14" stroke-linecap="round" stroke-dasharray="452.39" stroke-dashoffset="185.48" transform="rotate(-90 90 90)" />
+    <text x="90" y="95" font-size="36" font-weight="bold" text-anchor="middle" fill="#1a1a2e">59</text>
+    <text x="90" y="117" font-size="13" text-anchor="middle" fill="#6b7280">/100</text>
+  </svg>
+  <div class="cover-ring-label">SEO Health Score</div>
+  <div class="cover-status-pill" style="background: #fdf8ef; color: #d4740e; border: 1px solid #d4740e;">Needs Optimization</div>
+      </div>
+      <div class="cover-hero-right">
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 225" style="width: 100%; max-width: 112mm; max-height: 58mm; height: auto; display: block; margin: 0 auto;" role="img" aria-label="Category Score Radar Chart">
+    <polygon points="210.0,96.0 222.5,102.0 225.6,115.6 216.9,126.4 203.1,126.4 194.4,115.6 197.5,102.0" fill="none" stroke="#e2e8f0" stroke-width="1" />
+    <text x="216.9" y="100.1" font-size="7" text-anchor="middle" fill="#94a3b8">25</text>
+    <polygon points="210.0,80.0 235.0,92.0 241.2,119.1 223.9,140.8 196.1,140.8 178.8,119.1 185.0,92.0" fill="none" stroke="#e2e8f0" stroke-width="1" />
+    <text x="223.9" y="85.7" font-size="7" text-anchor="middle" fill="#94a3b8">50</text>
+    <polygon points="210.0,64.0 247.5,82.1 256.8,122.7 230.8,155.2 189.2,155.2 163.2,122.7 172.5,82.1" fill="none" stroke="#e2e8f0" stroke-width="1" />
+    <text x="230.8" y="71.3" font-size="7" text-anchor="middle" fill="#94a3b8">75</text>
+    <polygon points="210.0,48.0 260.0,72.1 272.4,126.2 237.8,169.7 182.2,169.7 147.6,126.2 160.0,72.1" fill="none" stroke="#cbd5e1" stroke-width="1" />
+    <text x="237.8" y="56.8" font-size="7" text-anchor="middle" fill="#94a3b8">100</text>
+    <line x1="210.0" y1="112.0" x2="210.0" y2="48.0" stroke="#e2e8f0" stroke-width="1" />
+    <line x1="210.0" y1="112.0" x2="260.0" y2="72.1" stroke="#e2e8f0" stroke-width="1" />
+    <line x1="210.0" y1="112.0" x2="272.4" y2="126.2" stroke="#e2e8f0" stroke-width="1" />
+    <line x1="210.0" y1="112.0" x2="237.8" y2="169.7" stroke="#e2e8f0" stroke-width="1" />
+    <line x1="210.0" y1="112.0" x2="182.2" y2="169.7" stroke="#e2e8f0" stroke-width="1" />
+    <line x1="210.0" y1="112.0" x2="147.6" y2="126.2" stroke="#e2e8f0" stroke-width="1" />
+    <line x1="210.0" y1="112.0" x2="160.0" y2="72.1" stroke="#e2e8f0" stroke-width="1" />
+    <polygon points="210.0,68.5 246.0,83.3 248.7,120.8 215.0,122.4 194.7,143.7 181.9,118.4 175.0,84.1" fill="#1e3a5f" fill-opacity="0.18" stroke="#1e3a5f" stroke-width="2.2" />
+    <circle cx="210.0" cy="68.5" r="4" fill="#d4740e" stroke="#ffffff" stroke-width="1.5" />
+    <circle cx="246.0" cy="83.3" r="4" fill="#d4740e" stroke="#ffffff" stroke-width="1.5" />
+    <circle cx="248.7" cy="120.8" r="4" fill="#d4740e" stroke="#ffffff" stroke-width="1.5" />
+    <circle cx="215.0" cy="122.4" r="4" fill="#c53030" stroke="#ffffff" stroke-width="1.5" />
+    <circle cx="194.7" cy="143.7" r="4" fill="#d4740e" stroke="#ffffff" stroke-width="1.5" />
+    <circle cx="181.9" cy="118.4" r="4" fill="#c53030" stroke="#ffffff" stroke-width="1.5" />
+    <circle cx="175.0" cy="84.1" r="4" fill="#d4740e" stroke="#ffffff" stroke-width="1.5" />
+    <text x="210.0" y="28.0" font-size="9.5" text-anchor="middle" fill="#1e293b">Technical <tspan font-weight="bold" fill="#d4740e">(68)</tspan></text>
+    <text x="274.5" y="65.1" font-size="9.5" text-anchor="start" fill="#1e293b">Content <tspan font-weight="bold" fill="#d4740e">(72)</tspan></text>
+    <text x="290.0" y="132.8" font-size="9.5" text-anchor="start" fill="#1e293b">On-Page <tspan font-weight="bold" fill="#d4740e">(62)</tspan></text>
+    <text x="246.7" y="187.1" font-size="9.5" text-anchor="start" fill="#1e293b">Schema <tspan font-weight="bold" fill="#c53030">(18)</tspan></text>
+    <text x="173.3" y="187.1" font-size="9.5" text-anchor="end" fill="#1e293b">CWV <tspan font-weight="bold" fill="#d4740e">(55)</tspan></text>
+    <text x="130.0" y="132.8" font-size="9.5" text-anchor="end" fill="#1e293b">AI Search <tspan font-weight="bold" fill="#c53030">(45)</tspan></text>
+    <text x="145.5" y="65.1" font-size="9.5" text-anchor="end" fill="#1e293b">Images <tspan font-weight="bold" fill="#d4740e">(70)</tspan></text>
+  </svg>
+      </div>
+    </div>
+  <div class="cover-kpi-strip">
+    <div class="cover-kpi-cell"><div class="cover-kpi-card"><div class="cover-kpi-val" style="color: #1e3a5f;">18</div><div class="cover-kpi-lbl">Pages Crawled</div></div></div>
+    <div class="cover-kpi-cell"><div class="cover-kpi-card"><div class="cover-kpi-val" style="color: #c53030;">1C / 15H</div><div class="cover-kpi-lbl">High / Critical</div></div></div>
+    <div class="cover-kpi-cell"><div class="cover-kpi-card"><div class="cover-kpi-val" style="color: #1e3a5f;">20</div><div class="cover-kpi-lbl">Keyword Targets</div></div></div>
+    <div class="cover-kpi-cell"><div class="cover-kpi-card"><div class="cover-kpi-val" style="color: #2d6a4f;">8</div><div class="cover-kpi-lbl">Fix Kit Files</div></div></div>
+  </div>
+  <div class="cover-takeaway">
+    <div class="cover-takeaway-title">Executive Takeaway</div>
+    <ul class="cover-priority-list">
+      <li><span class="cover-priority-dot" style="background: #1e3a5f;"></span>Structured data is a single WebSite node: no LegalService, Person, FAQPage...</li>
+      <li><span class="cover-priority-dot" style="background: #1e3a5f;"></span>The website publishes no address and no credentials while the Florida Bar, Justia and...</li>
+      <li><span class="cover-priority-dot" style="background: #1e3a5f;"></span>Two live, self-canonical, sitemap-listed pages target the same Naples query...</li>
+    </ul>
+  </div>
+    <div class="cover-footer">
+      <div class="cover-footer-left">Prepared by Claude SEO | chaseinjurylaw.com | December 10, 2026 | Full Audit</div>
+      <div class="cover-footer-right"></div>
+    </div>
+  </div>
+</div>
+
+
+<!-- ======================================================= TABLE OF CONTENTS === -->
+<div class="toc-page">
+  <h2>Table of Contents</h2>
+  <ul class="toc-list">
+    <li class="toc-section"><a class="toc-link" href="#sec-1">1. Executive Summary</a></li>
+    <li class="toc-sub"><span>Key Metrics, Critical Issues &amp; Quick Wins</span></li>
+    <li class="toc-section"><a class="toc-link" href="#sec-2">2. Audit Categories</a></li>
+    <li class="toc-sub"><span>What Works</span></li>
+    <li class="toc-sub"><span>Findings by Severity</span></li>
+    <li class="toc-section"><a class="toc-link" href="#sec-3">3. Keyword Opportunities</a></li>
+    <li class="toc-sub"><span>Clustered Keyword Priorities</span></li>
+    <li class="toc-section"><a class="toc-link" href="#sec-4">4. People Also Ask &amp; Question Queries</a></li>
+    <li class="toc-sub"><span>Question Coverage Matrix</span></li>
+    <li class="toc-section"><a class="toc-link" href="#sec-5">5. Competitive Snapshot &amp; Content Gaps</a></li>
+    <li class="toc-sub"><span>Competitor Comparison Snapshot</span></li>
+    <li class="toc-section"><a class="toc-link" href="#sec-6">6. AI Search, Visibility &amp; Entity Integrity</a></li>
+    <li class="toc-sub"><span>AI Search &amp; Agentic Readiness</span></li>
+    <li class="toc-sub"><span>Search &amp; Entity Grounding Check (WebSearch Proxy)</span></li>
+    <li class="toc-sub"><span>Off-Site Entity &amp; Fact Consistency</span></li>
+    <li class="toc-section"><a class="toc-link" href="#sec-7">7. Supplementary Findings</a></li>
+    <li class="toc-sub"><span>Backlinks &amp; Authority</span></li>
+    <li class="toc-sub"><span>Search Experience Optimization (SXO)</span></li>
+    <li class="toc-sub"><span>Visual Mobile</span></li>
+    <li class="toc-section"><a class="toc-link" href="#sec-8">8. Ready-to-Paste Fix Kit</a></li>
+    <li class="toc-sub"><span>Implementation Snippets</span></li>
+    <li class="toc-section"><a class="toc-link" href="#sec-9">9. Action Plan</a></li>
+    <li class="toc-sub"><span>Phased Roadmap</span></li>
+    <li class="toc-section"><a class="toc-link" href="#sec-10">10. 30-Day Recheck Schedule</a></li>
+    <li class="toc-sub"><span>Verification Milestones</span></li>
+    <li class="toc-section"><a class="toc-link" href="#sec-11">11. Scope, Sources &amp; Data Limitations</a></li>
+  </ul>
+</div>
+
+
+<!-- ======================================================= 1. EXECUTIVE SUMMARY === -->
+<div class="section" id="sec-1">
+  <div class="section-header">
+    <div class="section-header-row">
+      <div class="section-header-title"><h2>1. Executive Summary</h2></div>
+    </div>
+  </div>
+
+  <p>This report presents a comprehensive SEO audit of <strong>chaseinjurylaw.com</strong> for a <strong>Local service / professional practice — single-attorney Florida workers&#x27; compensation law firm (statewide SAB-style practice, physical office in Pompano Beach, FL)</strong> site, generated on December 10, 2026. Findings combine technical, content, schema, performance, visual, and search-readiness evidence as available.</p>
+
+  <div class="two-col">
+    <div class="col">
+      <div class="metric-card">
+        <div class="value" style="color: #d4740e;">59/100</div>
+        <div class="label">SEO Health Score</div>
+      </div>
+
+    </div>
+  </div>
+
+  <h3>1.1 Category Score Breakdown</h3>
+<div class="svg-chart-wrap">
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 218" width="100%" role="img" aria-label="Category Score Breakdown">
+    <text x="12" y="13" font-size="11" font-weight="bold" fill="#1e3a5f">Category</text>
+    <text x="220" y="13" font-size="11" font-weight="bold" fill="#1e3a5f">Score (0-100)</text>
+    <text x="602" y="13" font-size="11" font-weight="bold" fill="#1e3a5f">Result</text>
+    <line x1="516.0" y1="18" x2="516.0" y2="200" stroke="#94a3b8" stroke-width="1" stroke-dasharray="3,3" />
+    <text x="516.0" y="214" font-size="9" text-anchor="middle" fill="#6b7280">Target (80)</text>
+    <text x="12" y="32" font-size="10.5" fill="#1e293b">Technical SEO (22%)</text>
+    <rect x="220" y="22" width="370" height="13" rx="3.5" fill="#e2e8f0" />
+    <rect x="220" y="22" width="251.6" height="13" rx="3.5" fill="#d4740e" />
+    <text x="602" y="32" font-size="10.5" font-weight="bold" fill="#d4740e">68/100</text>
+    <text x="12" y="58" font-size="10.5" fill="#1e293b">Content Quality (23%)</text>
+    <rect x="220" y="48" width="370" height="13" rx="3.5" fill="#e2e8f0" />
+    <rect x="220" y="48" width="266.4" height="13" rx="3.5" fill="#d4740e" />
+    <text x="602" y="58" font-size="10.5" font-weight="bold" fill="#d4740e">72/100</text>
+    <text x="12" y="84" font-size="10.5" fill="#1e293b">On-Page SEO (20%)</text>
+    <rect x="220" y="74" width="370" height="13" rx="3.5" fill="#e2e8f0" />
+    <rect x="220" y="74" width="229.4" height="13" rx="3.5" fill="#d4740e" />
+    <text x="602" y="84" font-size="10.5" font-weight="bold" fill="#d4740e">62/100</text>
+    <text x="12" y="110" font-size="10.5" fill="#1e293b">Schema / Structured Data (10%)</text>
+    <rect x="220" y="100" width="370" height="13" rx="3.5" fill="#e2e8f0" />
+    <rect x="220" y="100" width="66.6" height="13" rx="3.5" fill="#c53030" />
+    <text x="602" y="110" font-size="10.5" font-weight="bold" fill="#c53030">18/100</text>
+    <text x="12" y="136" font-size="10.5" fill="#1e293b">Performance (CWV) (10%)</text>
+    <rect x="220" y="126" width="370" height="13" rx="3.5" fill="#e2e8f0" />
+    <rect x="220" y="126" width="203.5" height="13" rx="3.5" fill="#d4740e" />
+    <text x="602" y="136" font-size="10.5" font-weight="bold" fill="#d4740e">55/100</text>
+    <text x="12" y="162" font-size="10.5" fill="#1e293b">AI Search Readiness (10%)</text>
+    <rect x="220" y="152" width="370" height="13" rx="3.5" fill="#e2e8f0" />
+    <rect x="220" y="152" width="166.5" height="13" rx="3.5" fill="#c53030" />
+    <text x="602" y="162" font-size="10.5" font-weight="bold" fill="#c53030">45/100</text>
+    <text x="12" y="188" font-size="10.5" fill="#1e293b">Images (5%)</text>
+    <rect x="220" y="178" width="370" height="13" rx="3.5" fill="#e2e8f0" />
+    <rect x="220" y="178" width="259.0" height="13" rx="3.5" fill="#d4740e" />
+    <text x="602" y="188" font-size="10.5" font-weight="bold" fill="#d4740e">70/100</text>
+  </svg>
+  <div class="chart-caption">Category Score Breakdown (inline vector chart; dashed line marks the 80/100 target).</div>
+</div>
+  <table class="compact-table">
+    <thead>
+      <tr><th>Category</th><th class="num">Score</th><th class="num">Weight</th><th class="num">Weighted Pts</th><th>Status</th><th class="num">Findings</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Technical SEO</td><td class="num status-warn">68/100</td><td class="num">22%</td><td class="num">15.0</td><td class="status-warn">Needs Work</td><td class="num">5</td></tr>
+      <tr><td>Content Quality</td><td class="num status-warn">72/100</td><td class="num">23%</td><td class="num">16.6</td><td class="status-warn">Needs Work</td><td class="num">5</td></tr>
+      <tr><td>On-Page SEO</td><td class="num status-warn">62/100</td><td class="num">20%</td><td class="num">12.4</td><td class="status-warn">Needs Work</td><td class="num">6</td></tr>
+      <tr><td>Schema / Structured Data</td><td class="num status-fail">18/100</td><td class="num">10%</td><td class="num">1.8</td><td class="status-fail">Poor</td><td class="num">4</td></tr>
+      <tr><td>Performance (CWV)</td><td class="num status-warn">55/100</td><td class="num">10%</td><td class="num">5.5</td><td class="status-warn">Needs Work</td><td class="num">4</td></tr>
+      <tr><td>AI Search Readiness</td><td class="num status-fail">45/100</td><td class="num">10%</td><td class="num">4.5</td><td class="status-fail">Poor</td><td class="num">3</td></tr>
+      <tr><td>Images</td><td class="num status-warn">70/100</td><td class="num">5%</td><td class="num">3.5</td><td class="status-warn">Needs Work</td><td class="num">2</td></tr>
+      <tr><td><strong>Weighted Overall</strong></td><td class="num status-warn"><strong>59/100</strong></td><td class="num"><strong>100%</strong></td><td class="num"><strong>59.2</strong></td><td class="status-warn"><strong>Summary</strong></td><td class="num"><strong>29</strong></td></tr>
+    </tbody>
+  </table>
+
+  <h3>1.2 Effort vs. Impact Prioritization Quadrant</h3>
+<div class="svg-chart-wrap">
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 336" width="100%" role="img" aria-label="Effort vs. Impact Prioritization Quadrant">
+    <rect x="66.0" y="26.0" width="294.0" height="130.0" fill="#f0fdf4" />
+    <rect x="360.0" y="26.0" width="294.0" height="130.0" fill="#fdf8ef" />
+    <rect x="66.0" y="156.0" width="294.0" height="130.0" fill="#f0f4f8" />
+    <rect x="360.0" y="156.0" width="294.0" height="130.0" fill="#f8fafc" />
+    <rect x="66.0" y="26.0" width="588.0" height="260.0" fill="none" stroke="#cbd5e1" stroke-width="1.2" />
+    <line x1="360.0" y1="26.0" x2="360.0" y2="286.0" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="4,3" />
+    <line x1="66.0" y1="156.0" x2="654.0" y2="156.0" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="4,3" />
+    <text x="76.0" y="42.0" font-size="11" font-weight="bold" fill="#2d6a4f">Quick Wins</text>
+    <text x="76.0" y="54.0" font-size="8.5" fill="#4a5568">High Impact / Low Effort</text>
+    <text x="370.0" y="42.0" font-size="11" font-weight="bold" fill="#b8860b">Strategic Bets</text>
+    <text x="370.0" y="54.0" font-size="8.5" fill="#4a5568">High Impact / High Effort</text>
+    <text x="76.0" y="172.0" font-size="11" font-weight="bold" fill="#1e3a5f">Fill-Ins</text>
+    <text x="76.0" y="184.0" font-size="8.5" fill="#4a5568">Low Impact / Low Effort</text>
+    <text x="370.0" y="172.0" font-size="11" font-weight="bold" fill="#6b7280">Low Priority</text>
+    <text x="370.0" y="184.0" font-size="8.5" fill="#6b7280">Low Impact / High Effort</text>
+    <text x="66.0" y="304.0" font-size="9.5" fill="#4a5568">Low Effort</text>
+    <text x="360.0" y="320.0" font-size="11" font-weight="bold" text-anchor="middle" fill="#1e3a5f">Implementation Effort</text>
+    <text x="654.0" y="304.0" font-size="9.5" text-anchor="end" fill="#4a5568">High Effort</text>
+    <text x="18" y="156.0" font-size="11" font-weight="bold" text-anchor="middle" fill="#1e3a5f" transform="rotate(-90 18 156.0)">Expected Impact</text>
+    <text x="58.0" y="38.0" font-size="9" text-anchor="end" fill="#4a5568">High</text>
+    <text x="58.0" y="282.0" font-size="9" text-anchor="end" fill="#4a5568">Low</text>
+    <circle cx="207.1" cy="70.0" r="11" fill="#c53030" stroke="#ffffff" stroke-width="1.5" />
+    <text x="207.1" y="74.0" font-size="10" font-weight="bold" text-anchor="middle" fill="#ffffff">1</text>
+    <circle cx="231.1" cy="93.6" r="11" fill="#d4740e" stroke="#ffffff" stroke-width="1.5" />
+    <text x="231.1" y="97.6" font-size="10" font-weight="bold" text-anchor="middle" fill="#111827">2</text>
+    <circle cx="183.1" cy="93.6" r="11" fill="#d4740e" stroke="#ffffff" stroke-width="1.5" />
+    <text x="183.1" y="97.6" font-size="10" font-weight="bold" text-anchor="middle" fill="#111827">3</text>
+    <circle cx="430.6" cy="93.6" r="11" fill="#d4740e" stroke="#ffffff" stroke-width="1.5" />
+    <text x="430.6" y="97.6" font-size="10" font-weight="bold" text-anchor="middle" fill="#111827">4</text>
+    <circle cx="454.6" cy="93.6" r="11" fill="#d4740e" stroke="#ffffff" stroke-width="1.5" />
+    <text x="454.6" y="97.6" font-size="10" font-weight="bold" text-anchor="middle" fill="#111827">5</text>
+    <circle cx="406.6" cy="93.6" r="11" fill="#d4740e" stroke="#ffffff" stroke-width="1.5" />
+    <text x="406.6" y="97.6" font-size="10" font-weight="bold" text-anchor="middle" fill="#111827">6</text>
+    <circle cx="207.1" cy="200.0" r="11" fill="#1e3a5f" stroke="#ffffff" stroke-width="1.5" />
+    <text x="207.1" y="204.0" font-size="10" font-weight="bold" text-anchor="middle" fill="#ffffff">7</text>
+    <circle cx="231.1" cy="200.0" r="11" fill="#1e3a5f" stroke="#ffffff" stroke-width="1.5" />
+    <text x="231.1" y="204.0" font-size="10" font-weight="bold" text-anchor="middle" fill="#ffffff">8</text>
+    <circle cx="430.6" cy="200.0" r="11" fill="#1e3a5f" stroke="#ffffff" stroke-width="1.5" />
+    <text x="430.6" y="204.0" font-size="10" font-weight="bold" text-anchor="middle" fill="#ffffff">9</text>
+    <circle cx="454.6" cy="200.0" r="11" fill="#1e3a5f" stroke="#ffffff" stroke-width="1.5" />
+    <text x="454.6" y="204.0" font-size="10" font-weight="bold" text-anchor="middle" fill="#ffffff">10</text>
+  </svg>
+  <ol class="quadrant-legend">
+    <li><span class="quadrant-num" style="background: #c53030; color: #ffffff;">1</span>Only one JSON-LD node exists sitewide (WebSite), and it is defective (Critical)<span class="quadrant-tag">Quick Wins</span></li>
+    <li><span class="quadrant-num" style="background: #d4740e; color: #111827;">2</span>Brand name contradiction: &#x27;Chase Injury Group&#x27; in the /contact meta description (High)<span class="quadrant-tag">Quick Wins</span></li>
+    <li><span class="quadrant-num" style="background: #d4740e; color: #111827;">3</span>Duplicate H1 &#x27;Hurt at work?&#x27; on three URLs, one of them brand-duplicated in the title (High)<span class="quadrant-tag">Quick Wins</span></li>
+    <li><span class="quadrant-num" style="background: #d4740e; color: #111827;">4</span>24 injury pages have no keyword in the title and an atmospheric H1 (High)<span class="quadrant-tag">Strategic Bets</span></li>
+    <li><span class="quadrant-num" style="background: #d4740e; color: #111827;">5</span>Blog is three posts, two of them template artefacts (High)<span class="quadrant-tag">Strategic Bets</span></li>
+    <li><span class="quadrant-num" style="background: #d4740e; color: #111827;">6</span>Internal linking leaves two silos that never meet (High)<span class="quadrant-tag">Strategic Bets</span></li>
+    <li><span class="quadrant-num" style="background: #1e3a5f; color: #ffffff;">7</span>15 of 47 city pages are missing from the /where-we-help hub (Medium)<span class="quadrant-tag">Fill-Ins</span></li>
+    <li><span class="quadrant-num" style="background: #1e3a5f; color: #ffffff;">8</span>733 KB OG image served over http (Medium)<span class="quadrant-tag">Fill-Ins</span></li>
+    <li><span class="quadrant-num" style="background: #1e3a5f; color: #ffffff;">9</span>Clio Grow chat widget loads sitewide, with no cookie banner (Medium)<span class="quadrant-tag">Low Priority</span></li>
+    <li><span class="quadrant-num" style="background: #1e3a5f; color: #ffffff;">10</span>No Article/BlogPosting or reviewedBy markup on the content that carries review dates (Medium)<span class="quadrant-tag">Low Priority</span></li>
+  </ol>
+  <div class="chart-caption">Effort vs. Impact Prioritization Quadrant (numbered markers correspond to the legend above).</div>
+</div>
+
+  <div class="highlight">
+    <strong>Key Findings &amp; Priority Issues:</strong>
+    <ol>
+      <li>Structured data is a single WebSite node: no LegalService, Person, FAQPage, BreadcrumbList or Article anywhere on the site (schema score 18/100)</li>
+      <li>The website publishes no address and no credentials while the Florida Bar, Justia and Yelp publish a consistent NAP (2335 E Atlantic Blvd Ste 200, Pompano Beach FL 33062; 954-688-4858; bar #124426) — the firm&#x27;s strongest trust assets are off-site only</li>
+      <li>Two live, self-canonical, sitemap-listed pages target the same Naples query (cannibalisation), and three separate URLs share the H1 &#x27;Hurt at work?&#x27;</li>
+      <li>Title/H1 discipline is inconsistent across 47 city pages and 24 injury pages — injury titles omit &#x27;workers comp&#x27; and &#x27;Florida&#x27; entirely (e.g. &#x27;Back Injuries — Chase Injury Law&#x27;)</li>
+      <li>/contact meta description names the wrong entity (&#x27;Chase Injury Group&#x27;), and /thankyou and /landing-page are indexable and in the sitemap</li>
+    </ol>
+  </div>
+
+  <div class="success-box">
+    <strong>Quick Wins:</strong>
+    <ol>
+      <li>Add LegalService + Person + FAQPage JSON-LD (content already exists on the page; fixes/ has the files)</li>
+      <li>Publish the verified NAP and credentials block on /about and /contact</li>
+      <li>noindex /thankyou and /landing-page, drop /home from the sitemap, 301 the duplicate Naples page</li>
+      <li>Rewrite 24 injury-page titles and H1s to &#x27;{Injury} Workers&#x27; Comp Claim in Florida&#x27;</li>
+      <li>Fix the /contact description (&#x27;Chase Injury Group&#x27;) and the homepage description (258 chars → 146)</li>
+    </ol>
+  </div>
+
+</div>
+
+<!-- ======================================================= 2. AUDIT CATEGORIES === -->
+<div class="section" id="sec-2">
+  <div class="section-header">
+    <div class="section-header-row">
+      <div class="section-header-title"><h2>2. Audit Categories</h2></div>
+    </div>
+  </div>
+
+<div class="svg-chart-wrap">
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 88" width="100%" role="img" aria-label="Findings Severity Distribution">
+    <text x="12" y="16" font-size="11" font-weight="bold" fill="#1e3a5f">Findings Severity Distribution</text>
+    <text x="668" y="16" font-size="10" font-weight="bold" text-anchor="end" fill="#4a5568">Total: 29</text>
+    <rect x="12.0" y="26.0" width="656.0" height="24.0" rx="5" fill="#e2e8f0" />
+    <rect x="12.0" y="26.0" width="22.6" height="24.0" rx="2" fill="#c53030" />
+    <rect x="34.6" y="26.0" width="339.3" height="24.0" rx="2" fill="#d4740e" />
+    <text x="204.3" y="41.5" font-size="10" font-weight="bold" text-anchor="middle" fill="#111827">15</text>
+    <rect x="373.9" y="26.0" width="203.6" height="24.0" rx="2" fill="#1e3a5f" />
+    <text x="475.7" y="41.5" font-size="10" font-weight="bold" text-anchor="middle" fill="#ffffff">9</text>
+    <rect x="577.5" y="26.0" width="67.9" height="24.0" rx="2" fill="#2d6a4f" />
+    <text x="611.4" y="41.5" font-size="10" font-weight="bold" text-anchor="middle" fill="#ffffff">3</text>
+    <rect x="645.4" y="26.0" width="22.6" height="24.0" rx="2" fill="#94a3b8" />
+    <rect x="12.0" y="64" width="9" height="9" rx="2" fill="#c53030" />
+    <text x="25.0" y="72" font-size="9.5" fill="#334155">Critical: <tspan font-weight="bold" fill="#0f172a">1</tspan></text>
+    <rect x="121.3" y="64" width="9" height="9" rx="2" fill="#d4740e" />
+    <text x="134.3" y="72" font-size="9.5" fill="#334155">High: <tspan font-weight="bold" fill="#0f172a">15</tspan></text>
+    <rect x="230.7" y="64" width="9" height="9" rx="2" fill="#1e3a5f" />
+    <text x="243.7" y="72" font-size="9.5" fill="#334155">Medium: <tspan font-weight="bold" fill="#0f172a">9</tspan></text>
+    <rect x="340.0" y="64" width="9" height="9" rx="2" fill="#2d6a4f" />
+    <text x="353.0" y="72" font-size="9.5" fill="#334155">Low: <tspan font-weight="bold" fill="#0f172a">3</tspan></text>
+    <rect x="449.3" y="64" width="9" height="9" rx="2" fill="#94a3b8" />
+    <text x="462.3" y="72" font-size="9.5" fill="#334155">Info: <tspan font-weight="bold" fill="#0f172a">1</tspan></text>
+    <rect x="558.7" y="64" width="9" height="9" rx="2" fill="#1a1a2e" />
+    <text x="571.7" y="72" font-size="9.5" fill="#334155">Total: <tspan font-weight="bold" fill="#0f172a">29</tspan></text>
+  </svg>
+  <div class="chart-caption">Findings Severity Distribution across all audited categories.</div>
+</div>
+
+  <div class="category-block" data-category="technical-seo">
+  <h3>2.1 Technical SEO</h3>
+  <p><strong>Score:</strong> <span class="status-warn">68/100</span></p>
+  <h4>What Works</h4>
+  <ul>
+    <li>http → https and non-www → www both 301 cleanly; no duplicate host cluster</li>
+    <li>Self-referencing canonicals on all 10 sampled URLs</li>
+    <li>Real 404 status on unknown URLs (not a soft-404)</li>
+    <li>robots.txt blocks /search, /api/, /config and parameterised views, and declares the sitemap</li>
+    <li>HSTS enabled (max-age 15552000), X-Content-Type-Options: nosniff present</li>
+    <li>gzip HTML + Squarespace CDN image transforms</li>
+  </ul>
+  <h4>Findings</h4>
+  <div class="action-item high finding-item" data-severity="high" data-category="technical-seo">
+    <h4>Sitemap is an unreviewed template dump (106 URLs, 103 marked changefreq=daily) <span class="status-fail">High</span> <span class="effort">Effort: Low</span></h4>
+    <p>sitemap.xml lists 106 URLs; 103 are changefreq=daily and 102 priority=0.75. It includes /home (canonical points to /, identical title/H1/description), plus /thankyou and /landing-page, both of which return 200 with no meta robots and are therefore indexable.</p>
+    <p><strong>Recommendation:</strong> Exclude /home, /thankyou and /landing-page from the sitemap; add noindex to /thankyou and /landing-page; stop relying on changefreq/priority (Google ignores both).</p>
+    <label class="remediation-check no-print"><input type="checkbox" class="fix-checkbox" data-check-id="finding-technical-seo-1-sitemap-is-an-unreviewed" data-title="Sitemap is an unreviewed template dump (106 URLs, 103 marked changefreq=daily)" data-severity="High" data-category-label="Technical SEO"> <span>Mark resolved</span></label>
+  </div>
+  <div class="action-item high finding-item" data-severity="high" data-category="technical-seo">
+    <h4>Two indexable pages compete for the same Naples query <span class="status-fail">High</span> <span class="effort">Effort: Low</span></h4>
+    <p>/naples-workers-comp-lawyer (&#x27;Hurt at Work, Naples? — Chase Injury Law&#x27; / H1 &#x27;Injured at Work in Naples?&#x27;) and /naples-workers-compensation-lawyer (&#x27;Hurt at Work, Naples? Get Help Now!&#x27; / H1 &#x27;Injured at Work in Naples, Florida?&#x27;) are both 200, both self-canonical, both in the sitemap, and neither links to the other.</p>
+    <p><strong>Recommendation:</strong> Merge unique Collier County copy into /naples-workers-comp-lawyer and 301 the -compensation- URL into it via Squarespace URL redirects.</p>
+    <label class="remediation-check no-print"><input type="checkbox" class="fix-checkbox" data-check-id="finding-technical-seo-2-two-indexable-pages-comp" data-title="Two indexable pages compete for the same Naples query" data-severity="High" data-category-label="Technical SEO"> <span>Mark resolved</span></label>
+  </div>
+  <div class="action-item medium finding-item" data-severity="medium" data-category="technical-seo">
+    <h4>15 of 47 city pages are missing from the /where-we-help hub <span class="status-warn">Medium</span> <span class="effort">Effort: Low</span></h4>
+    <p>The hub links 32 cities in four regional groups. /deerfield-beach-, /davie-, /plantation-, /weston-, /pembroke-pines-, /miramar-, /hallandale-beach-, /dania-beach-, /aventura-, /delray-beach-, /boynton-beach-, /sunrise-fl-, /broward-county- and /bonita-springs- (plus the duplicate Naples page) are reachable only through sibling &#x27;nearby cities&#x27; modules, creating orphan risk on a small site.</p>
+    <p><strong>Recommendation:</strong> Add the missing cities to /where-we-help, or split it into four regional hubs (South, Central, North/Panhandle, Gulf) that are linked from the main hub.</p>
+    <label class="remediation-check no-print"><input type="checkbox" class="fix-checkbox" data-check-id="finding-technical-seo-3-15-of-47-city-pages-are-" data-title="15 of 47 city pages are missing from the /where-we-help hub" data-severity="Medium" data-category-label="Technical SEO"> <span>Mark resolved</span></label>
+  </div>
+  <div class="action-item medium finding-item" data-severity="medium" data-category="technical-seo">
+    <h4>No breadcrumbs anywhere (visual or markup) <span class="status-warn">Medium</span> <span class="effort">Effort: Medium</span></h4>
+    <p>No visible breadcrumb trail and no BreadcrumbList on any sampled page, including 24 injury pages and 47 city pages that sit two levels below the homepage.</p>
+    <p><strong>Recommendation:</strong> Add visible breadcrumbs (Home &gt; Where We Help &gt; City) and BreadcrumbList JSON-LD; fixes/04-breadcrumb-schema.jsonld is a template.</p>
+    <label class="remediation-check no-print"><input type="checkbox" class="fix-checkbox" data-check-id="finding-technical-seo-4-no-breadcrumbs-anywhere-" data-title="No breadcrumbs anywhere (visual or markup)" data-severity="Medium" data-category-label="Technical SEO"> <span>Mark resolved</span></label>
+  </div>
+  <div class="action-item low finding-item" data-severity="low" data-category="technical-seo">
+    <h4>Security headers incomplete; X-Frame-Options duplicated <span class="status-pass">Low</span> <span class="effort">Effort: Medium</span></h4>
+    <p>Missing Content-Security-Policy, Referrer-Policy and Permissions-Policy. The homepage response carries &#x27;X-Frame-Options: SAMEORIGIN, SAMEORIGIN&#x27; — a duplicated value some browsers reject.</p>
+    <p><strong>Recommendation:</strong> Add Referrer-Policy and Permissions-Policy via a Cloudflare proxy or plan-level header settings; report the duplicated X-Frame-Options to Squarespace support.</p>
+    <label class="remediation-check no-print"><input type="checkbox" class="fix-checkbox" data-check-id="finding-technical-seo-5-security-headers-incompl" data-title="Security headers incomplete; X-Frame-Options duplicated" data-severity="Low" data-category-label="Technical SEO"> <span>Mark resolved</span></label>
+  </div>
+  <hr class="divider">
+  </div>
+  <div class="category-block" data-category="content-quality">
+  <h3>2.2 Content Quality</h3>
+  <p><strong>Score:</strong> <span class="status-warn">72/100</span></p>
+  <h4>What Works</h4>
+  <ul>
+    <li>Problem guides cite real Florida Statutes (§440.09, §440.13, §440.20, §440.192, §440.205) and link to flsenate.gov and myfloridacfo.com</li>
+    <li>&#x27;Written &amp; Reviewed By Michelle Chase, Esq.&#x27; with &#x27;Last reviewed September 2026&#x27; on the problem guides</li>
+    <li>Unusually strong attorney bio on /about (Merchant Marine officer → FIU Law → Florida prosecutor → claimant-side practice)</li>
+    <li>Florida Bar-compliant disclaimers on reviews, results and case outcomes</li>
+    <li>A genuinely deep 20+ question FAQ page</li>
+  </ul>
+  <h4>Findings</h4>
+  <div class="action-item high finding-item" data-severity="high" data-category="content-quality">
+    <h4>Website omits the firm&#x27;s verifiable credentials and NAP <span class="status-fail">High</span> <span class="effort">Effort: Low</span></h4>
+    <p>The Florida Bar directory lists Michelle Lynn Chase, member 124426, admitted 2016-09-26, FIU College of Law, Broward County, Workers&#x27; Compensation Law section, office 2335 E Atlantic Blvd Ste 200, Pompano Beach FL 33062-5244, phone 954-688-4858. None of this appears on the website: no bar number, no admission year, no law school, no address. The homepage footer is hidden (hideFooter=true).</p>
+    <p><strong>Recommendation:</strong> Add an &#x27;Attorney credentials&#x27; block to /about and a NAP block with map to /contact; mark both up as Person and LegalService.</p>
+    <label class="remediation-check no-print"><input type="checkbox" class="fix-checkbox" data-check-id="finding-content-quality-1-website-omits-the-firm-s" data-title="Website omits the firm&#x27;s verifiable credentials and NAP" data-severity="High" data-category-label="Content Quality"> <span>Mark resolved</span></label>
+  </div>
+  <div class="action-item high finding-item" data-severity="high" data-category="content-quality">
+    <h4>Brand name contradiction: &#x27;Chase Injury Group&#x27; in the /contact meta description <span class="status-fail">High</span> <span class="effort">Effort: Low</span></h4>
+    <p>The live meta description for /contact reads &#x27;Get personalized legal support at Chase Injury Group. Contact us today for expert assistance with your injury case and legal needs.&#x27; Every other surface (site, Florida Bar, Justia, Yelp) says Chase Injury Law.</p>
+    <p><strong>Recommendation:</strong> Correct the /contact SEO description and audit every page&#x27;s SEO description field for the same leftover boilerplate.</p>
+    <label class="remediation-check no-print"><input type="checkbox" class="fix-checkbox" data-check-id="finding-content-quality-2-brand-name-contradiction" data-title="Brand name contradiction: &#x27;Chase Injury Group&#x27; in the /contact meta description" data-severity="High" data-category-label="Content Quality"> <span>Mark resolved</span></label>
+  </div>
+  <div class="action-item high finding-item" data-severity="high" data-category="content-quality">
+    <h4>Blog is three posts, two of them template artefacts <span class="status-fail">High</span> <span class="effort">Effort: Medium</span></h4>
+    <p>Only 3 posts exist: one clean guide (&#x27;What to Do After a Work Injury in Florida&#x27;), one with a placeholder slug (/blog/blog-post-title-two-…), and one whose slug and title are still &#x27;blog-post-title-three&#x27;. No categories, no Article schema, and the byline links to /blog?author=… which robots.txt disallows.</p>
+    <p><strong>Recommendation:</strong> Rename or unpublish the placeholder post, 301 the second post to a descriptive slug, create a real author page, and publish twice monthly from the existing FAQ inventory.</p>
+    <label class="remediation-check no-print"><input type="checkbox" class="fix-checkbox" data-check-id="finding-content-quality-3-blog-is-three-posts-two-" data-title="Blog is three posts, two of them template artefacts" data-severity="High" data-category-label="Content Quality"> <span>Mark resolved</span></label>
+  </div>
+  <div class="action-item medium finding-item" data-severity="medium" data-category="content-quality">
+    <h4>Thin, sales-led acquisition pages are indexable <span class="status-warn">Medium</span> <span class="effort">Effort: Medium</span></h4>
+    <p>/thankyou (~90 words, description written as an acquisition pitch), /landing-page (title &#x27;Work Comp Call Now — Chase Injury Law&#x27;), and /contact (~120 words with no address, hours, map or process explanation) are all 200 and in the sitemap.</p>
+    <p><strong>Recommendation:</strong> Noindex /thankyou and /landing-page; rebuild /contact as a location + process page.</p>
+    <label class="remediation-check no-print"><input type="checkbox" class="fix-checkbox" data-check-id="finding-content-quality-4-thin-sales-led-acquisiti" data-title="Thin, sales-led acquisition pages are indexable" data-severity="Medium" data-category-label="Content Quality"> <span>Mark resolved</span></label>
+  </div>
+  <div class="action-item medium finding-item" data-severity="medium" data-category="content-quality">
+    <h4>No proof layer: no case results, awards, memberships or review growth <span class="status-warn">Medium</span> <span class="effort">Effort: High</span></h4>
+    <p>The site asserts &#x27;Millions recovered&#x27; (with a compliant footnote) but publishes no anonymised results, no verdicts, no memberships, no media. Off-site there are only 2 Yelp reviews (5.0); Google review volume was not verifiable in this environment.</p>
+    <p><strong>Recommendation:</strong> Publish an anonymised results page and a memberships/awards block; ask every closed client for a Google review and add a review request to the intake workflow.</p>
+    <label class="remediation-check no-print"><input type="checkbox" class="fix-checkbox" data-check-id="finding-content-quality-5-no-proof-layer-no-case-r" data-title="No proof layer: no case results, awards, memberships or review growth" data-severity="Medium" data-category-label="Content Quality"> <span>Mark resolved</span></label>
+  </div>
+  <hr class="divider">
+  </div>
+  <div class="category-block" data-category="on-page-seo">
+  <h3>2.3 On-Page SEO</h3>
+  <p><strong>Score:</strong> <span class="status-warn">62/100</span></p>
+  <h4>What Works</h4>
+  <ul>
+    <li>Money-page titles are often well-formed (Pompano Beach, Florida attorney page, where-we-help)</li>
+    <li>Unique meta descriptions on every sampled page; exactly one H1 per page</li>
+    <li>Strong conversion architecture: phone, SMS and form on every page with the no-fee promise</li>
+    <li>City pages contain genuinely local detail (Atlantic Blvd, Federal Hwy, marine trades; NCH, Fifth Avenue South)</li>
+  </ul>
+  <h4>Findings</h4>
+  <div class="action-item high finding-item" data-severity="high" data-category="on-page-seo">
+    <h4>Homepage meta description is 258 characters (truncated at ~160) <span class="status-fail">High</span> <span class="effort">Effort: Low</span></h4>
+    <p>The homepage description runs 258 characters, so roughly the last 100 characters — including the differentiator and implied CTA — never render in a SERP.</p>
+    <p><strong>Recommendation:</strong> Replace with the 146-character version in fixes/06-titles-and-descriptions.csv.</p>
+    <label class="remediation-check no-print"><input type="checkbox" class="fix-checkbox" data-check-id="finding-on-page-seo-1-homepage-meta-descriptio" data-title="Homepage meta description is 258 characters (truncated at ~160)" data-severity="High" data-category-label="On-Page SEO"> <span>Mark resolved</span></label>
+  </div>
+  <div class="action-item high finding-item" data-severity="high" data-category="on-page-seo">
+    <h4>Three competing title templates across 47 city pages <span class="status-fail">High</span> <span class="effort">Effort: Medium</span></h4>
+    <p>Pompano Beach uses &#x27;Pompano Beach Workers&#x27; Compensation Attorney — Chase Injury Law&#x27; (keyword present); the Naples pages use &#x27;Hurt at Work, Naples? — Chase Injury Law&#x27; and &#x27;Hurt at Work, Naples? Get Help Now!&#x27; (no keyword at all). The site was evidently rebuilt mid-stream and both generations are live.</p>
+    <p><strong>Recommendation:</strong> One formula for all cities: &#x27;{City} Workers&#x27; Comp Lawyer | Chase Injury Law&#x27; (≤60 chars).</p>
+    <label class="remediation-check no-print"><input type="checkbox" class="fix-checkbox" data-check-id="finding-on-page-seo-2-three-competing-title-te" data-title="Three competing title templates across 47 city pages" data-severity="High" data-category-label="On-Page SEO"> <span>Mark resolved</span></label>
+  </div>
+  <div class="action-item high finding-item" data-severity="high" data-category="on-page-seo">
+    <h4>24 injury pages have no keyword in the title and an atmospheric H1 <span class="status-fail">High</span> <span class="effort">Effort: Medium</span></h4>
+    <p>/back-injuries title = &#x27;Back Injuries — Chase Injury Law&#x27; (33 chars, no &#x27;workers comp&#x27;, no &#x27;Florida&#x27;, no &#x27;attorney&#x27;); H1 = &#x27;A back injury can change your day. It shouldn&#x27;t leave you without a plan.&#x27; The same pattern appears across the injury family.</p>
+    <p><strong>Recommendation:</strong> Title: &#x27;{Injury} Workers&#x27; Comp Claim in Florida — Chase Injury Law&#x27;; H1: &#x27;{Injury} from a Work Injury in Florida&#x27;, keeping the poetic line as a deck.</p>
+    <label class="remediation-check no-print"><input type="checkbox" class="fix-checkbox" data-check-id="finding-on-page-seo-3-24-injury-pages-have-no-" data-title="24 injury pages have no keyword in the title and an atmospheric H1" data-severity="High" data-category-label="On-Page SEO"> <span>Mark resolved</span></label>
+  </div>
+  <div class="action-item high finding-item" data-severity="high" data-category="on-page-seo">
+    <h4>Duplicate H1 &#x27;Hurt at work?&#x27; on three URLs, one of them brand-duplicated in the title <span class="status-fail">High</span> <span class="effort">Effort: Low</span></h4>
+    <p>/, /chase-injury-law and /florida-workers-compensation-attorney share the H1 &#x27;Hurt at work?&#x27;. /chase-injury-law and /contact also repeat the brand twice in the title (&#x27;Chase Injury Law | … — Chase Injury Law&#x27;).</p>
+    <p><strong>Recommendation:</strong> Give each page a unique, intent-bearing H1 and remove the manual brand from titles where Squarespace appends the site title.</p>
+    <label class="remediation-check no-print"><input type="checkbox" class="fix-checkbox" data-check-id="finding-on-page-seo-4-duplicate-h1-hurt-at-wor" data-title="Duplicate H1 &#x27;Hurt at work?&#x27; on three URLs, one of them brand-duplicated in the title" data-severity="High" data-category-label="On-Page SEO"> <span>Mark resolved</span></label>
+  </div>
+  <div class="action-item high finding-item" data-severity="high" data-category="on-page-seo">
+    <h4>Internal linking leaves two silos that never meet <span class="status-fail">High</span> <span class="effort">Effort: Medium</span></h4>
+    <p>City pages link to nearby cities and /contact only; injury pages link only to /injuries-we-handled and /contact; problem guides link to each other; the single blog post links to nothing commercial. No city page links to an injury page or a problem guide.</p>
+    <p><strong>Recommendation:</strong> Add a &#x27;Common injuries we see in {City}&#x27; module to city pages, a &#x27;Where we handle {injury} claims&#x27; module to injury pages, and a &#x27;Dealing with this now?&#x27; guide rail sitewide.</p>
+    <label class="remediation-check no-print"><input type="checkbox" class="fix-checkbox" data-check-id="finding-on-page-seo-5-internal-linking-leaves-" data-title="Internal linking leaves two silos that never meet" data-severity="High" data-category-label="On-Page SEO"> <span>Mark resolved</span></label>
+  </div>
+  <div class="action-item low finding-item" data-severity="low" data-category="on-page-seo">
+    <h4>Tag-level defects: trailing space, double space, http og:image <span class="status-pass">Low</span> <span class="effort">Effort: Low</span></h4>
+    <p>Homepage title ends with a trailing space; /workers-comp-faq title contains a double space before the em dash; the og:image is served over http:// on a site that 301s http to https.</p>
+    <p><strong>Recommendation:</strong> Strip whitespace from titles and serve the OG image over https at 1200x630.</p>
+    <label class="remediation-check no-print"><input type="checkbox" class="fix-checkbox" data-check-id="finding-on-page-seo-6-tag-level-defects-traili" data-title="Tag-level defects: trailing space, double space, http og:image" data-severity="Low" data-category-label="On-Page SEO"> <span>Mark resolved</span></label>
+  </div>
+  <hr class="divider">
+  </div>
+  <div class="category-block" data-category="schema-structured-data">
+  <h3>2.4 Schema / Structured Data</h3>
+  <p><strong>Score:</strong> <span class="status-fail">18/100</span></p>
+  <h4>What Works</h4>
+  <ul>
+    <li>A WebSite node exists and is valid enough to parse</li>
+    <li>The site&#x27;s FAQ, problem-guide and city content already contains the raw material for FAQPage, Service, Article and FAQ markup</li>
+  </ul>
+  <h4>Findings</h4>
+  <div class="action-item critical finding-item" data-severity="critical" data-category="schema-structured-data">
+    <h4>Only one JSON-LD node exists sitewide (WebSite), and it is defective <span class="status-fail">Critical</span> <span class="effort">Effort: Low</span></h4>
+    <p>All 10 sampled pages carry the same single node: {@context: http://schema.org, @type: WebSite, url without trailing slash, name, description: &quot;&quot;, protocol-relative image}. There is no LegalService, Organization, Person, Service, FAQPage, BreadcrumbList, Article or VideoObject anywhere.</p>
+    <p><strong>Recommendation:</strong> Deploy fixes/01-legal-service-schema.jsonld sitewide in the header, fixes/05-website-schema-replacement.jsonld on the homepage, and fixes/02 on /about.</p>
+    <label class="remediation-check no-print"><input type="checkbox" class="fix-checkbox" data-check-id="finding-schema-structured-data-1-only-one-json-ld-node-ex" data-title="Only one JSON-LD node exists sitewide (WebSite), and it is defective" data-severity="Critical" data-category-label="Schema / Structured Data"> <span>Mark resolved</span></label>
+  </div>
+  <div class="action-item high finding-item" data-severity="high" data-category="schema-structured-data">
+    <h4>No FAQPage markup on pages that are entirely FAQs <span class="status-fail">High</span> <span class="effort">Effort: Low</span></h4>
+    <p>/workers-comp-faq holds 20+ Q&amp;As; /back-injuries has 5; city pages have 4-7 each; /where-we-help has 3. None are marked up, so assistants and SERP features cannot extract them reliably.</p>
+    <p><strong>Recommendation:</strong> Deploy fixes/03-faqpage-schema.jsonld on /workers-comp-faq and mirror the pattern per city/injury page.</p>
+    <label class="remediation-check no-print"><input type="checkbox" class="fix-checkbox" data-check-id="finding-schema-structured-data-2-no-faqpage-markup-on-pag" data-title="No FAQPage markup on pages that are entirely FAQs" data-severity="High" data-category-label="Schema / Structured Data"> <span>Mark resolved</span></label>
+  </div>
+  <div class="action-item high finding-item" data-severity="high" data-category="schema-structured-data">
+    <h4>No local-business entity data despite a published, verifiable NAP <span class="status-fail">High</span> <span class="effort">Effort: Low</span></h4>
+    <p>The firm&#x27;s address and phone are consistent on the Florida Bar, Justia and Yelp listings but appear nowhere in site structured data (or on the page), so Google and AI assistants have no on-site entity to reconcile.</p>
+    <p><strong>Recommendation:</strong> Deploy LegalService with PostalAddress, telephone, areaServed and sameAs, and show the same NAP visibly on /contact.</p>
+    <label class="remediation-check no-print"><input type="checkbox" class="fix-checkbox" data-check-id="finding-schema-structured-data-3-no-local-business-entity" data-title="No local-business entity data despite a published, verifiable NAP" data-severity="High" data-category-label="Schema / Structured Data"> <span>Mark resolved</span></label>
+  </div>
+  <div class="action-item medium finding-item" data-severity="medium" data-category="schema-structured-data">
+    <h4>No Article/BlogPosting or reviewedBy markup on the content that carries review dates <span class="status-warn">Medium</span> <span class="effort">Effort: Medium</span></h4>
+    <p>The problem guides claim &#x27;Written &amp; Reviewed By Michelle Chase, Esq. — Last reviewed September 2026&#x27;; the blog post shows &#x27;Feb 3&#x27; with no year. No Article, datePublished, dateModified or reviewedBy exists in markup.</p>
+    <p><strong>Recommendation:</strong> Add Article/BlogPosting with author → Person, datePublished, dateModified and reviewedBy to the six guides and three posts.</p>
+    <label class="remediation-check no-print"><input type="checkbox" class="fix-checkbox" data-check-id="finding-schema-structured-data-4-no-article-blogposting-o" data-title="No Article/BlogPosting or reviewedBy markup on the content that carries review dates" data-severity="Medium" data-category-label="Schema / Structured Data"> <span>Mark resolved</span></label>
+  </div>
+  <hr class="divider">
+  </div>
+  <div class="category-block" data-category="performance-cwv">
+  <h3>2.5 Performance (CWV)</h3>
+  <p><strong>Score:</strong> <span class="status-warn">55/100</span></p>
+  <h4>What Works</h4>
+  <ul>
+    <li>gzip compression on HTML</li>
+    <li>Squarespace CDN with ?format= width transforms available for images</li>
+    <li>CDN Age headers show edge caching for static assets</li>
+  </ul>
+  <h4>Findings</h4>
+  <div class="action-item low finding-item" data-severity="low" data-category="performance-cwv">
+    <h4>Core Web Vitals were not measured in this audit — treat the score as a risk estimate <span class="status-partial">Info</span> <span class="effort">Effort: Low</span></h4>
+    <p>PageSpeed Insights and Lighthouse could not be run (API unreachable, no Chromium network path). The performance score of 55 is derived from observed weights and template behaviour only. No LCP/INP/CLS value is claimed anywhere in this report.</p>
+    <p><strong>Recommendation:</strong> Run PSI mobile/desktop on /, /pompano-beach-workers-comp-lawyer, /back-injuries, /contact and /workers-comp-faq before and after the media fixes.</p>
+    <label class="remediation-check no-print"><input type="checkbox" class="fix-checkbox" data-check-id="finding-performance-cwv-1-core-web-vitals-were-not" data-title="Core Web Vitals were not measured in this audit — treat the score as a risk estimate" data-severity="Info" data-category-label="Performance (CWV)"> <span>Mark resolved</span></label>
+  </div>
+  <div class="action-item high finding-item" data-severity="high" data-category="performance-cwv">
+    <h4>Homepage hero video plus a 2500w portrait in the LCP region <span class="status-fail">High</span> <span class="effort">Effort: Low</span></h4>
+    <p>The homepage renders a video block (&#x27;Play video&#x27;) and a portrait requested at format=2500w, alongside a review carousel and a chat widget — the classic mobile LCP stack.</p>
+    <p><strong>Recommendation:</strong> Disable the hero video below 768px, serve a poster image, request the portrait at format=1000w and rely on CDN WebP.</p>
+    <label class="remediation-check no-print"><input type="checkbox" class="fix-checkbox" data-check-id="finding-performance-cwv-2-homepage-hero-video-plus" data-title="Homepage hero video plus a 2500w portrait in the LCP region" data-severity="High" data-category-label="Performance (CWV)"> <span>Mark resolved</span></label>
+  </div>
+  <div class="action-item medium finding-item" data-severity="medium" data-category="performance-cwv">
+    <h4>Clio Grow chat widget loads sitewide, with no cookie banner <span class="status-warn">Medium</span> <span class="effort">Effort: Medium</span></h4>
+    <p>The Clio Grow intake widget is injected on every page (language switcher, intake categories), adding third-party JS, layout shift and cookies. Site settings show isCookieBannerEnabled: false.</p>
+    <p><strong>Recommendation:</strong> Defer the widget until idle or first interaction and enable a consent banner for the intake/analytics cookies.</p>
+    <label class="remediation-check no-print"><input type="checkbox" class="fix-checkbox" data-check-id="finding-performance-cwv-3-clio-grow-chat-widget-lo" data-title="Clio Grow chat widget loads sitewide, with no cookie banner" data-severity="Medium" data-category-label="Performance (CWV)"> <span>Mark resolved</span></label>
+  </div>
+  <div class="action-item low finding-item" data-severity="low" data-category="performance-cwv">
+    <h4>Font payload carries devanagari, vietnamese and cyrillic subsets <span class="status-pass">Low</span> <span class="effort">Effort: Low</span></h4>
+    <p>Lato, Poppins and Lora are declared with latin, latin-ext, devanagari, vietnamese and cyrillic ranges plus italic weights, for an English-only Florida site.</p>
+    <p><strong>Recommendation:</strong> Limit to two families and the latin subsets actually used.</p>
+    <label class="remediation-check no-print"><input type="checkbox" class="fix-checkbox" data-check-id="finding-performance-cwv-4-font-payload-carries-dev" data-title="Font payload carries devanagari, vietnamese and cyrillic subsets" data-severity="Low" data-category-label="Performance (CWV)"> <span>Mark resolved</span></label>
+  </div>
+  <hr class="divider">
+  </div>
+  <div class="category-block" data-category="ai-search-readiness">
+  <h3>2.6 AI Search Readiness</h3>
+  <p><strong>Score:</strong> <span class="status-fail">45/100</span></p>
+  <h4>What Works</h4>
+  <ul>
+    <li>AI crawlers are not blocked: the 27-agent block in robots.txt has no rules, so those bots fall through to the permissive * group</li>
+    <li>Statutory citations and &#x27;last reviewed&#x27; provenance make the guides highly citable</li>
+    <li>Clear Q&amp;A inventory that AI answer engines can extract once marked up</li>
+  </ul>
+  <h4>Findings</h4>
+  <div class="action-item medium finding-item" data-severity="medium" data-category="ai-search-readiness">
+    <h4>No /llms.txt and an illegible AI-crawler block <span class="status-warn">Medium</span> <span class="effort">Effort: Low</span></h4>
+    <p>/llms.txt does not exist. robots.txt lists 27 AI user agents with no directives; under RFC 9309 they inherit nothing, so the block has no effect but reads as intent.</p>
+    <p><strong>Recommendation:</strong> Publish the drafted /llms.txt and replace the block with explicit Allow rules (fixes/07-robots-and-llms.md).</p>
+    <label class="remediation-check no-print"><input type="checkbox" class="fix-checkbox" data-check-id="finding-ai-search-readiness-1-no-llms-txt-and-an-illeg" data-title="No /llms.txt and an illegible AI-crawler block" data-severity="Medium" data-category-label="AI Search Readiness"> <span>Mark resolved</span></label>
+  </div>
+  <div class="action-item high finding-item" data-severity="high" data-category="ai-search-readiness">
+    <h4>Pages do not open with an extractable answer <span class="status-fail">High</span> <span class="effort">Effort: Medium</span></h4>
+    <p>Guides open with atmosphere (&#x27;A work injury can quickly turn into a maze of adjusters, doctors…&#x27;) before stating the legal answer, and the six problem guides have no answer-first summary block. Assistants extract the first 1-2 sentences.</p>
+    <p><strong>Recommendation:</strong> Add a 40-60 word answer-first summary at the top of each guide, e.g. &#x27;In Florida, a denied workers&#x27; comp claim can be challenged by filing a Petition for Benefits under §440.192 within two years of the injury.&#x27;</p>
+    <label class="remediation-check no-print"><input type="checkbox" class="fix-checkbox" data-check-id="finding-ai-search-readiness-2-pages-do-not-open-with-a" data-title="Pages do not open with an extractable answer" data-severity="High" data-category-label="AI Search Readiness"> <span>Mark resolved</span></label>
+  </div>
+  <div class="action-item high finding-item" data-severity="high" data-category="ai-search-readiness">
+    <h4>No stable entity for assistants to recommend <span class="status-fail">High</span> <span class="effort">Effort: Medium</span></h4>
+    <p>A retrieval query for &#x27;workers compensation attorney Pompano Beach FL&#x27; returns Justia, Graves Law, LII, Expertise and FindLaw; the site is absent. With no on-site NAP, no LegalService schema, 2 Yelp reviews and an unverified Google profile, there is little for an assistant to ground a recommendation on.</p>
+    <p><strong>Recommendation:</strong> Ship the LegalService + Person schema, publish NAP, and grow Google reviews; then re-test the same query set in 30 days.</p>
+    <label class="remediation-check no-print"><input type="checkbox" class="fix-checkbox" data-check-id="finding-ai-search-readiness-3-no-stable-entity-for-ass" data-title="No stable entity for assistants to recommend" data-severity="High" data-category-label="AI Search Readiness"> <span>Mark resolved</span></label>
+  </div>
+  <hr class="divider">
+  </div>
+  <div class="category-block" data-category="images">
+  <h3>2.7 Images</h3>
+  <p><strong>Score:</strong> <span class="status-warn">70/100</span></p>
+  <h4>What Works</h4>
+  <ul>
+    <li>Descriptive alt text on hero and section imagery (&#x27;Michelle Chase, Florida workers&#x27; compensation attorney&#x27;)</li>
+    <li>Squarespace ?format= width parameters in use</li>
+  </ul>
+  <h4>Findings</h4>
+  <div class="action-item medium finding-item" data-severity="medium" data-category="images">
+    <h4>733 KB OG image served over http <span class="status-warn">Medium</span> <span class="effort">Effort: Low</span></h4>
+    <p>og:image points to a 733 KB, 1881x836 PNG over http://static1.squarespace.com.</p>
+    <p><strong>Recommendation:</strong> Serve the social card over https at 1200x630 and add og:image:alt.</p>
+    <label class="remediation-check no-print"><input type="checkbox" class="fix-checkbox" data-check-id="finding-images-1-733-kb-og-image-served-o" data-title="733 KB OG image served over http" data-severity="Medium" data-category-label="Images"> <span>Mark resolved</span></label>
+  </div>
+  <div class="action-item medium finding-item" data-severity="medium" data-category="images">
+    <h4>Possible base64-inlined image blocks in hero placements <span class="status-warn">Medium</span> <span class="effort">Effort: Low</span></h4>
+    <p>Text extraction of /about, /contact and /pompano-beach-workers-comp-lawyer reports &#x27;&lt;Base64-Image-Removed&gt;&#x27; where the hero portrait should be, suggesting data-URI delivery. This may be an artefact of the extraction proxy and must be confirmed in view-source before acting.</p>
+    <p><strong>Recommendation:</strong> Check view-source for &#x27;data:image&#x27; on those pages; if present, replace the image block with a normal asset reference.</p>
+    <label class="remediation-check no-print"><input type="checkbox" class="fix-checkbox" data-check-id="finding-images-2-possible-base64-inlined-" data-title="Possible base64-inlined image blocks in hero placements" data-severity="Medium" data-category-label="Images"> <span>Mark resolved</span></label>
+  </div>
+  <hr class="divider">
+  </div>
+  <p class="wb-empty-state wb-hidden no-print" data-wb-empty role="status">No matching findings for the active filter.</p>
+</div>
+
+<!-- ======================================================= 3. KEYWORD OPPORTUNITIES === -->
+<div class="section" id="sec-3">
+  <div class="section-header">
+    <div class="section-header-row">
+      <div class="section-header-title"><h2>3. Keyword Opportunities</h2></div>
+    </div>
+  </div>
+  <div class="highlight"><strong>Data Source:</strong> WebSearch - SERP retrieval only. No search volume, difficulty or ranking position was measured; numeric fields are null by design. Priority reflects observed SERP composition and existing on-site authority.</div>
+<div class="svg-chart-wrap">
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 118" width="100%" role="img" aria-label="Keyword Opportunity &amp; Intent Mix">
+    <text x="668" y="14" font-size="9.5" text-anchor="end" fill="#6b7280">20 Target Keywords</text>
+    <text x="12" y="14.0" font-size="10.5" font-weight="bold" fill="#1e3a5f">Opportunity Priority</text>
+    <rect x="12.0" y="20.0" width="656.0" height="18.0" rx="4" fill="#e2e8f0" />
+    <rect x="12.0" y="20.0" width="328.0" height="18.0" rx="2" fill="#2d6a4f" />
+    <text x="176.0" y="32.5" font-size="9" font-weight="bold" text-anchor="middle" fill="#ffffff">10</text>
+    <rect x="340.0" y="20.0" width="295.2" height="18.0" rx="2" fill="#d4740e" />
+    <text x="487.6" y="32.5" font-size="9" font-weight="bold" text-anchor="middle" fill="#111827">9</text>
+    <rect x="635.2" y="20.0" width="32.8" height="18.0" rx="2" fill="#94a3b8" />
+    <text x="651.6" y="32.5" font-size="9" font-weight="bold" text-anchor="middle" fill="#111827">1</text>
+    <rect x="12.0" y="45.0" width="8" height="8" rx="2" fill="#2d6a4f" />
+    <text x="23.0" y="52.0" font-size="9" fill="#334155">High: <tspan font-weight="bold" fill="#0f172a">10</tspan></text>
+    <rect x="157.0" y="45.0" width="8" height="8" rx="2" fill="#d4740e" />
+    <text x="168.0" y="52.0" font-size="9" fill="#334155">Medium: <tspan font-weight="bold" fill="#0f172a">9</tspan></text>
+    <rect x="302.0" y="45.0" width="8" height="8" rx="2" fill="#94a3b8" />
+    <text x="313.0" y="52.0" font-size="9" fill="#334155">Low: <tspan font-weight="bold" fill="#0f172a">1</tspan></text>
+    <text x="12" y="70.0" font-size="10.5" font-weight="bold" fill="#1e3a5f">Search Intent Mix</text>
+    <rect x="12.0" y="76.0" width="656.0" height="18.0" rx="4" fill="#e2e8f0" />
+    <rect x="12.0" y="76.0" width="360.8" height="18.0" rx="2" fill="#1e3a5f" />
+    <text x="192.4" y="88.5" font-size="9" font-weight="bold" text-anchor="middle" fill="#ffffff">11</text>
+    <rect x="372.8" y="76.0" width="295.2" height="18.0" rx="2" fill="#b8860b" />
+    <text x="520.4" y="88.5" font-size="9" font-weight="bold" text-anchor="middle" fill="#111827">9</text>
+    <rect x="12.0" y="101.0" width="8" height="8" rx="2" fill="#1e3a5f" />
+    <text x="23.0" y="108.0" font-size="9" fill="#334155">Informational: <tspan font-weight="bold" fill="#0f172a">11</tspan></text>
+    <rect x="157.0" y="101.0" width="8" height="8" rx="2" fill="#b8860b" />
+    <text x="168.0" y="108.0" font-size="9" fill="#334155">Commercial: <tspan font-weight="bold" fill="#0f172a">9</tspan></text>
+  </svg>
+  <div class="chart-caption">Keyword Opportunity &amp; Intent Mix across 20 target keywords.</div>
+</div>
+  <table>
+    <thead>
+      <tr><th>Keyword</th><th>Cluster</th><th>Intent</th><th>Difficulty</th><th>Opportunity</th><th>Current Ranking</th><th>Recommended Action</th></tr>
+    </thead>
+    <tbody>
+      <tr><td><strong>pompano beach workers comp lawyer</strong></td><td>-</td><td>commercial-local</td><td>-</td><td>P1</td><td>Not ranking</td><td>- (/pompano-beach-workers-comp-lawyer)</td></tr>
+      <tr><td><strong>workers compensation attorney pompano beach</strong></td><td>-</td><td>commercial-local</td><td>-</td><td>P1</td><td>Not ranking</td><td>- (/pompano-beach-workers-comp-lawyer)</td></tr>
+      <tr><td><strong>florida workers comp lawyer</strong></td><td>-</td><td>commercial</td><td>-</td><td>P1</td><td>Not ranking</td><td>- (/florida-workers-compensation-attorney)</td></tr>
+      <tr><td><strong>workers comp claim denied florida</strong></td><td>-</td><td>informational-commercial</td><td>-</td><td>P1</td><td>Not ranking</td><td>- (/florida-workers-comp-claim-denied)</td></tr>
+      <tr><td><strong>workers comp checks stopped florida</strong></td><td>-</td><td>informational-commercial</td><td>-</td><td>P1</td><td>Not ranking</td><td>- (/florida-workers-comp-checks-stopped)</td></tr>
+      <tr><td><strong>workers comp adjuster not responding florida</strong></td><td>-</td><td>informational-commercial</td><td>-</td><td>P1</td><td>Not ranking</td><td>- (/florida-workers-comp-adjuster-not-responding)</td></tr>
+      <tr><td><strong>can i be fired while on workers comp florida</strong></td><td>-</td><td>informational</td><td>-</td><td>P1</td><td>Not ranking</td><td>- (no page (gap))</td></tr>
+      <tr><td><strong>one time change of doctor florida workers comp</strong></td><td>-</td><td>informational-commercial</td><td>-</td><td>P2</td><td>Not ranking</td><td>- (/one-time-change)</td></tr>
+      <tr><td><strong>florida workers comp settlement</strong></td><td>-</td><td>commercial</td><td>-</td><td>P2</td><td>Not ranking</td><td>- (/florida-work-comp-settlements)</td></tr>
+      <tr><td><strong>maximum medical improvement florida</strong></td><td>-</td><td>informational</td><td>-</td><td>P2</td><td>Not ranking</td><td>- (no page (gap))</td></tr>
+      <tr><td><strong>average weekly wage florida workers comp</strong></td><td>-</td><td>informational</td><td>-</td><td>P2</td><td>Not ranking</td><td>- (no page (gap))</td></tr>
+      <tr><td><strong>light duty workers comp florida</strong></td><td>-</td><td>informational</td><td>-</td><td>P2</td><td>Not ranking</td><td>- (no page (gap))</td></tr>
+      <tr><td><strong>impairment rating florida workers comp</strong></td><td>-</td><td>informational</td><td>-</td><td>P2</td><td>Not ranking</td><td>- (no page (gap))</td></tr>
+      <tr><td><strong>workers comp mileage reimbursement florida</strong></td><td>-</td><td>informational</td><td>-</td><td>P2</td><td>Not ranking</td><td>- (no page (gap))</td></tr>
+      <tr><td><strong>carpal tunnel workers comp florida</strong></td><td>-</td><td>commercial</td><td>-</td><td>P1</td><td>Not ranking</td><td>- (/carpal-tunnel-syndrome)</td></tr>
+      <tr><td><strong>herniated disc workers comp florida</strong></td><td>-</td><td>commercial</td><td>-</td><td>P1</td><td>Not ranking</td><td>- (/herniated-bulging-discs)</td></tr>
+      <tr><td><strong>knee injury workers comp florida</strong></td><td>-</td><td>commercial</td><td>-</td><td>P1</td><td>Not ranking</td><td>- (/knee-injuries)</td></tr>
+      <tr><td><strong>fort lauderdale workers comp attorney</strong></td><td>-</td><td>commercial-local</td><td>-</td><td>P2</td><td>Not ranking</td><td>- (/fort-lauderdale-workers-comp-lawyer)</td></tr>
+      <tr><td><strong>independent medical exam florida workers comp</strong></td><td>-</td><td>informational</td><td>-</td><td>P3</td><td>Not ranking</td><td>- (no page (gap))</td></tr>
+      <tr><td><strong>abogado de compensacion laboral florida</strong></td><td>-</td><td>commercial-local</td><td>-</td><td>P2</td><td>Not ranking</td><td>- (no Spanish content (gap))</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<!-- ======================================================= 4. PEOPLE ALSO ASK & QUESTIONS === -->
+<div class="section" id="sec-4">
+  <div class="section-header">
+    <div class="section-header-row">
+      <div class="section-header-title"><h2>4. People Also Ask &amp; Question Queries</h2></div>
+    </div>
+  </div>
+  <p class="data-freshness">Source: SERP PAA | Question-mining fallback</p>
+<div class="svg-chart-wrap">
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 82" width="100%" role="img" aria-label="On-Site Question Coverage">
+    <text x="12" y="15" font-size="11" font-weight="bold" fill="#1e3a5f">On-Site Question Coverage</text>
+    <text x="668" y="15" font-size="10" font-weight="bold" text-anchor="end" fill="#4a5568">0% Fully Answered (0/15)</text>
+    <rect x="12.0" y="24.0" width="656.0" height="22.0" rx="5" fill="#e2e8f0" />
+    <rect x="12.0" y="24.0" width="656.0" height="22.0" rx="5" fill="#c53030" />
+    <text x="340.0" y="38.5" font-size="9.5" font-weight="bold" text-anchor="middle" fill="#ffffff">15</text>
+    <rect x="12.0" y="60" width="9" height="9" rx="2" fill="#2d6a4f" />
+    <text x="25.0" y="68" font-size="9.5" fill="#334155">Answered (Yes): <tspan font-weight="bold" fill="#0f172a">0</tspan></text>
+    <rect x="230.7" y="60" width="9" height="9" rx="2" fill="#d4740e" />
+    <text x="243.7" y="68" font-size="9.5" fill="#334155">Partial: <tspan font-weight="bold" fill="#0f172a">0</tspan></text>
+    <rect x="449.3" y="60" width="9" height="9" rx="2" fill="#c53030" />
+    <text x="462.3" y="68" font-size="9.5" fill="#334155">Unanswered Gap (No): <tspan font-weight="bold" fill="#0f172a">15</tspan></text>
+  </svg>
+  <div class="chart-caption">On-Site Question Coverage across 15 People Also Ask &amp; buyer questions.</div>
+</div>
+  <table>
+    <thead>
+      <tr><th>Question</th><th>Intent</th><th>Funnel Stage</th><th>Answered on Site</th><th>Target URL / Format</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>How long do I have to report a work injury in Florida?</td><td>-</td><td>-</td><td class="status-fail">No</td><td>-</td></tr>
+      <tr><td>Can I choose my own workers&#x27; comp doctor in Florida?</td><td>-</td><td>-</td><td class="status-fail">No</td><td>-</td></tr>
+      <tr><td>What is a one-time change of doctor in Florida?</td><td>-</td><td>-</td><td class="status-fail">No</td><td>-</td></tr>
+      <tr><td>What happens if my workers&#x27; comp checks stop?</td><td>-</td><td>-</td><td class="status-fail">No</td><td>-</td></tr>
+      <tr><td>What if my adjuster stops responding?</td><td>-</td><td>-</td><td class="status-fail">No</td><td>-</td></tr>
+      <tr><td>Can I settle my Florida workers&#x27; comp case and keep future medical care?</td><td>-</td><td>-</td><td class="status-fail">No</td><td>-</td></tr>
+      <tr><td>Is my case over if I reach maximum medical improvement but still hurt?</td><td>-</td><td>-</td><td class="status-fail">No</td><td>-</td></tr>
+      <tr><td>Can I have a claim if I had back problems before the accident?</td><td>-</td><td>-</td><td class="status-fail">No</td><td>-</td></tr>
+      <tr><td>How much do Florida workers&#x27; comp attorneys charge and who pays?</td><td>-</td><td>-</td><td class="status-fail">No</td><td>-</td></tr>
+      <tr><td>How is my average weekly wage calculated?</td><td>-</td><td>-</td><td class="status-fail">No</td><td>-</td></tr>
+      <tr><td>How much is my workers&#x27; comp case worth?</td><td>-</td><td>-</td><td class="status-fail">No</td><td>-</td></tr>
+      <tr><td>Can I be fired for filing a workers&#x27; comp claim in Florida?</td><td>-</td><td>-</td><td class="status-fail">No</td><td>-</td></tr>
+      <tr><td>What is an independent medical exam (IME)?</td><td>-</td><td>-</td><td class="status-fail">No</td><td>-</td></tr>
+      <tr><td>How long does a Florida workers&#x27; comp case take?</td><td>-</td><td>-</td><td class="status-fail">No</td><td>-</td></tr>
+      <tr><td>What happens at OJCC mediation or a final hearing?</td><td>-</td><td>-</td><td class="status-fail">No</td><td>-</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<!-- ======================================================= 5. COMPETITIVE & CONTENT GAPS === -->
+<div class="section" id="sec-5">
+  <div class="section-header">
+    <div class="section-header-row">
+      <div class="section-header-title"><h2>5. Competitive Snapshot &amp; Content Gaps</h2></div>
+    </div>
+  </div>
+  <h3>5.1 Competitor Comparison Snapshot</h3>
+  <table>
+    <thead><tr><th>Domain</th><th>Name</th><th>Strengths</th><th>Type</th><th>Weaknesses</th></tr></thead>
+    <tbody>
+      <tr><td>graveslawpractice.com</td><td>Graves Law</td><td>Ranks for &#x27;pompano beach workers comp lawyer&#x27;; statutory deadline table (30 days / 2 years / one-year extension); employer-specific local detail; FAQ block</td><td>Direct local competitor</td><td>Fewer location pages; thinner coverage of adjuster/MMI disputes</td></tr>
+      <tr><td>justia.com, expertise.com, lawyers.findlaw.com</td><td>Justia / Expertise / FindLaw directories</td><td>Own the category SERPs; Michelle Chase&#x27;s Justia profile is already claimed and consistent</td><td>Aggregator</td><td>Cannot answer substantive claim questions; no local content depth</td></tr>
+      <tr><td>forthepeople.com, benenfeldlaw.com</td><td>Morgan &amp; Morgan / David Benenfeld (large FL firms)</td><td>Domain authority, review volume, Spanish-language sites, calculators, video</td><td>Statewide brand competitor</td><td>Generic statewide pages; little hyper-local Broward/North-Palm specificity</td></tr>
+    </tbody></table>
+</div>
+
+<!-- ======================================================= 6. AI SEARCH & ENTITY READINESS === -->
+<div class="section" id="sec-6">
+  <div class="section-header">
+    <div class="section-header-row">
+      <div class="section-header-title"><h2>6. AI Search, Visibility &amp; Entity Integrity</h2></div>
+    </div>
+  </div>
+  <h3>6.1 AI Search &amp; Agentic Readiness</h3>
+  <p>Crawl access is open and the content is unusually citable, but nothing is marked up for extraction: one defective WebSite node sitewide, no FAQPage/Article/Service/LegalService, no answer-first summaries, no llms.txt, and no on-site entity data. Assistants asked about Pompano Beach workers&#x27; comp currently retrieve Justia, Graves Law, LII, Expertise and FindLaw instead of the firm.</p>
+  <div class="four-col">
+    <div class="col">      <div class="metric-card">
+        <div class="value" style="color: #c53030;">45/100</div>
+        <div class="label">AI Readiness Score</div>
+      </div>
+</div>
+    <div class="col">      <div class="metric-card">
+        <div class="value" style="color: #d4740e;">60/100</div>
+        <div class="label">Citability Score</div>
+      </div>
+</div>
+    <div class="col">      <div class="metric-card">
+        <div class="value" style="color: #1e3a5f;">1/6 (estimate, not a Lighthouse measurement)</div>
+        <div class="label">Agentic Browsing</div>
+      </div>
+</div>
+    <div class="col">      <div class="metric-card">
+        <div class="value" style="color: #4a5568;">absent</div>
+        <div class="label">llms.txt</div>
+      </div>
+</div>
+  </div>
+  <table>
+    <thead><tr><th>AI Crawler / Policy</th><th>Status</th></tr></thead>
+    <tbody>
+      <tr><td>GPTBot</td><td class="status-pass">allowed (falls through to * group; no explicit rule)</td></tr>
+      <tr><td>ClaudeBot</td><td class="status-pass">allowed (no explicit rule)</td></tr>
+      <tr><td>PerplexityBot</td><td class="status-pass">not named in robots.txt; allowed under *</td></tr>
+      <tr><td>Google-Extended</td><td class="status-pass">allowed (no explicit rule)</td></tr>
+      <tr><td>CCBot</td><td class="status-pass">allowed (no explicit rule)</td></tr>
+      <tr><td>Applebot-Extended</td><td class="status-pass">allowed (no explicit rule)</td></tr>
+      <tr><td>/search</td><td class="status-pass">disallowed (fine)</td></tr>
+      <tr><td>note</td><td class="status-fail">27 AI agents are listed as a group with zero directives — RFC 9309 makes the block inert; content is crawlable but the intent is illegible.</td></tr>
+    </tbody></table>
+  <h3>6.2 Search &amp; Entity Grounding Check (WebSearch Proxy)</h3>
+  <div class="highlight"><strong>Point-in-Time Snapshot Disclaimer (Captured: 2026-12-10, Method: Search &amp; Entity Grounding Check (WebSearch Proxy)):</strong> This is retrieval-proxy evidence (web search), not a live ChatGPT/Perplexity/AI-Overviews measurement. No paid AI-visibility tool was used.</div>
+<div class="svg-chart-wrap">
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 104" width="100%" role="img" aria-label="Visibility vs. Domain Citation Gap">
+    <text x="12" y="16" font-size="11" font-weight="bold" fill="#1e3a5f">Visibility vs. Domain Citation Gap</text>
+    <text x="668" y="16" font-size="9.5" text-anchor="end" fill="#6b7280">5 Tested Queries</text>
+    <text x="12" y="47" font-size="10.5" fill="#1e293b">Brand / Topic Appeared in Results</text>
+    <rect x="232.0" y="34" width="326.0" height="18.0" rx="4" fill="#e2e8f0" />
+    <text x="568" y="47" font-size="10.5" font-weight="bold" fill="#1e3a5f">0 / 5 (0%)</text>
+    <text x="12" y="79" font-size="10.5" fill="#1e293b">Own Domain Directly Cited</text>
+    <rect x="232.0" y="66" width="326.0" height="18.0" rx="4" fill="#e2e8f0" />
+    <text x="568" y="79" font-size="10.5" font-weight="bold" fill="#c53030">0 / 5 (0%)</text>
+  </svg>
+  <div class="chart-caption">Visibility vs. Domain Citation Gap (comparing overall brand/topic presence against direct own-domain citations).</div>
+</div>
+  <table>
+    <thead><tr><th>Query</th><th>Appeared</th><th>Cited Sources</th><th>Factual Errors</th></tr></thead>
+    <tbody>
+      <tr><td>&quot;Chase Injury Law&quot; Michelle Chase workers compensation Florida</td><td class="status-fail">No</td><td>None</td><td class="status-pass">None</td></tr>
+      <tr><td>workers compensation attorney Pompano Beach FL</td><td class="status-fail">No</td><td>None</td><td class="status-pass">None</td></tr>
+      <tr><td>&quot;Chase Injury Law&quot; Pompano Beach reviews</td><td class="status-fail">No</td><td>None</td><td class="status-pass">None</td></tr>
+      <tr><td>site:chaseinjurylaw.com</td><td class="status-fail">No</td><td>None</td><td class="status-pass">None</td></tr>
+      <tr><td>florida workers comp checks stopped</td><td class="status-fail">No</td><td>None</td><td class="status-pass">None</td></tr>
+    </tbody>
+  </table>
+  <p class="data-freshness"><strong>30-Day Recheck Target:</strong> 2027-01-09</p>
+  <h3>6.3 Off-Site Entity &amp; Fact Consistency</h3>
+  <p><strong>Canonical Name:</strong> Chase Injury Law | <strong>Alternate Names:</strong> Michelle Chase, Esq - Chase Injury Law, Chase Injury Group (incorrect — found in the /contact meta description)</p>
+  <h4>Verified Profiles &amp; Directories</h4>
+  <table>
+    <thead><tr><th>Platform</th><th>URL / Handle</th><th>Status</th><th>Notes</th></tr></thead>
+    <tbody>
+      <tr><td>The Florida Bar member directory</td><td><a href="https://www.floridabar.org/mybarprofile/124426" target="_blank" rel="noopener noreferrer">https://www.floridabar.org/mybarprofile/124426</a></td><td class="status-pass">verified</td><td>Bar 124426; admitted 2016-09-26; FIU College of Law; Broward County, circuit 17; Workers&#x27; Compensation Law section; 10-year discipline history: none</td></tr>
+      <tr><td>Justia</td><td><a href="https://www.justia.com/lawyers/workers-compensation/florida/pompano-beach" target="_blank" rel="noopener noreferrer">https://www.justia.com/lawyers/workers-compensation/florida/pompano-beach</a></td><td class="status-pass">claimed profile, consistent NAP</td><td>-</td></tr>
+      <tr><td>Yelp</td><td><a href="https://www.yelp.com/search?find_desc=Workers+Compensation+Attorney&amp;find_loc=Pompano+Beach%2C+FL" target="_blank" rel="noopener noreferrer">https://www.yelp.com/search?find_desc=Workers+Compensation+Attorney&amp;find_loc=Pompano+Beach%2C+FL</a></td><td class="status-pass">listing present, 5.0 from 2 reviews</td><td>-</td></tr>
+      <tr><td>Google Business Profile</td><td>not verifiable from this environment</td><td class="status-warn">unconfirmed</td><td>No Maps listing surfaced in retrieval; must be verified by the firm</td></tr>
+    </tbody></table>
+  <h4>Cross-Page &amp; Off-Site Fact Contradictions</h4>
+  <table>
+    <thead><tr><th>Fact / Attribute</th><th>On-Site Claim</th><th>Conflicting Claim</th><th>Source / Action</th><th>Severity</th></tr></thead>
+    <tbody>
+      <tr><td colspan="5">Firm name: &#x27;Chase Injury Law&#x27; (site, Bar, Justia, Yelp) vs &#x27;Chase Injury Group&#x27; (/contact meta description)</td></tr>
+      <tr><td colspan="5">Address: published consistently by the Florida Bar, Justia and Yelp but absent from the website entirely</td></tr>
+      <tr><td colspan="5">Phone: site publishes 954-688-4858 plus SMS 305-697-0594; the SMS number appears on no off-site profile</td></tr>
+    </tbody></table>
+</div>
+
+<!-- ======================================================= 7. SUPPLEMENTARY FINDINGS === -->
+<div class="section" id="sec-7">
+  <div class="section-header">
+    <div class="section-header-row">
+      <div class="section-header-title"><h2>7. Supplementary Findings</h2></div>
+    </div>
+  </div>
+  <h3>7.1 Backlinks &amp; Authority</h3>
+  <p><strong>Recommendation:</strong> Build citations first (GBP, Avvo, Lawyers.com, FindLaw, Martindale, NAP-consistent), then editorial links via Florida Workers&#x27; Advocates, Broward County Bar, local news commentary, and CLE/speaking pages.</p>
+  <h3>7.2 Search Experience Optimization (SXO)</h3>
+  <ul>
+    <li><strong>Page Type Mismatch:</strong> Settlement-value and average-weekly-wage queries are answer/tool intents; the site answers them only inside long narrative pages.</li>
+    <li><strong>Serp Features:</strong> Category SERPs are directory- and map-pack-dominated; the site has no FAQ markup, no video markup and no GBP-verified local surface.</li>
+    <li><strong>Personas:</strong> {&#x27;injured worker in immediate crisis&#x27;: &#x27;4/5&#x27;, &#x27;worker researching rights&#x27;: &#x27;4/5&#x27;, &#x27;worker comparing lawyers&#x27;: &#x27;2/5&#x27;, &#x27;referral source / adjuster checking legitimacy&#x27;: &#x27;2/5&#x27;, &#x27;Spanish-speaking worker in Broward&#x27;: &#x27;0/5&#x27;}</li>
+  </ul>
+  <h3>7.3 Visual Mobile</h3>
+  <ul>
+    <li><strong>Status:</strong> not captured</li>
+    <li><strong>Reason:</strong> No headless browser available in this environment; screenshots and tap-target measurement were not performed. Do not treat mobile layout as verified.</li>
+  </ul>
+</div>
+
+<!-- ======================================================= 8. READY-TO-PASTE FIX KIT === -->
+<div class="section" id="sec-8">
+  <div class="section-header">
+    <div class="section-header-row">
+      <div class="section-header-title"><h2>8. Ready-to-Paste Fix Kit</h2></div>
+    </div>
+  </div>
+  <p>Implementation-ready snippets for engineers and CMS editors. Review all placeholders and verify against production configuration before deploying.</p>
+  <div class="highlight">
+    <span class="status-warn">Review Required:</span> Unconfirmed facts to verify before deploying fix-kit files:
+    <ul>
+      <li>openingHours — not published anywhere; omitted from schema</li>
+      <li>priceRange — omitted (site states &#x27;no attorney&#x27;s fees unless we win&#x27;, not a fee range)</li>
+      <li>Legal entity suffix &#x27;P.A.&#x27; — unconfirmed</li>
+      <li>Google Business Profile URL for sameAs — unverified in this environment</li>
+      <li>LinkedIn / Avvo profiles — not confirmed to exist</li>
+      <li>SMS number 305-697-0594 ownership — appears on the site only</li>
+      <li>&#x27;Millions recovered&#x27; — excluded from schema as a marketing claim</li>
+    </ul>
+  </div>
+  <div class="fix-card">
+    <div class="fix-card-header">
+      <div class="fix-card-title">1. fixes/01-legal-service-schema.jsonld</div>
+      <div class="fix-card-actions"><button type="button" class="copy-code-btn no-print" data-action="copy-code" data-default-label="Copy Snippet">Copy Snippet</button></div>
+    </div>
+    <div class="fix-meta">Target: fixes/01-legal-service-schema.jsonld</div>
+    <pre class="code-block"><code>{
+  &quot;@context&quot;: &quot;https://schema.org&quot;,
+  &quot;@type&quot;: &quot;LegalService&quot;,
+  &quot;@id&quot;: &quot;https://www.chaseinjurylaw.com/#legalservice&quot;,
+  &quot;name&quot;: &quot;Chase Injury Law&quot;,
+  &quot;alternateName&quot;: [&quot;Chase Injury Law, P.A.&quot;, &quot;Michelle Chase, Esq - Chase Injury Law&quot;],
+  &quot;description&quot;: &quot;Florida workers&#x27; compensation law firm representing injured workers in denied claims, delayed medical care, stopped wage checks and return-to-work disputes.&quot;,
+  &quot;url&quot;: &quot;https://www.chaseinjurylaw.com/&quot;,
+  &quot;image&quot;: &quot;https://images.squarespace-cdn.com/content/v1/69fca55261473374e2b58047/5176fc9b-8969-441f-9f94-d0bf848a51b1/ChatGPT+Image+May+23%2C+2026%2C+01_56_41+PM.png&quot;,
+  &quot;logo&quot;: &quot;https://images.squarespace-cdn.com/content/v1/69fca55261473374e2b58047/5176fc9b-8969-441f-9f94-d0bf848a51b1/ChatGPT+Image+May+23%2C+2026%2C+01_56_41+PM.png&quot;,
+  &quot;telephone&quot;: &quot;+1-954-688-4858&quot;,
+  &quot;email&quot;: &quot;info@chaseinjurylaw.com&quot;,
+  &quot;address&quot;: {
+    &quot;@type&quot;: &quot;PostalAddress&quot;,
+    &quot;streetAddress&quot;: &quot;2335 E Atlantic Blvd, Suite 200&quot;,
+    &quot;addressLocality&quot;: &quot;Pompano Beach&quot;,
+    &quot;addressRegion&quot;: &quot;FL&quot;,
+    &quot;postalCode&quot;: &quot;33062-5244&quot;,
+    &quot;addressCountry&quot;: &quot;US&quot;
+  },
+  &quot;areaServed&quot;: [
+    { &quot;@type&quot;: &quot;State&quot;, &quot;name&quot;: &quot;Florida&quot; },
+    { &quot;@type&quot;: &quot;City&quot;, &quot;name&quot;: &quot;Pompano Beach&quot; },
+    { &quot;@type&quot;: &quot;City&quot;, &quot;name&quot;: &quot;Fort Lauderdale&quot; },
+    { &quot;@type&quot;: &quot;City&quot;, &quot;name&quot;: &quot;Boca Raton&quot; },
+    { &quot;@type&quot;: &quot;City&quot;, &quot;name&quot;: &quot;West Palm Beach&quot; },
+    { &quot;@type&quot;: &quot;City&quot;, &quot;name&quot;: &quot;Miami&quot; },
+    { &quot;@type&quot;: &quot;City&quot;, &quot;name&quot;: &quot;Orlando&quot; },
+    { &quot;@type&quot;: &quot;City&quot;, &quot;name&quot;: &quot;Tampa&quot; }
+  ],
+  &quot;knowsAbout&quot;: [
+    &quot;Florida workers&#x27; compensation&quot;,
+    &quot;Denied workers&#x27; compensation claims&quot;,
+    &quot;Temporary total disability benefits&quot;,
+    &quot;Temporary partial disability benefits&quot;,
+    &quot;Maximum medical improvement disputes&quot;,
+    &quot;Petition for Benefits (Florida Statutes 440.192)&quot;,
+    &quot;Workers&#x27; compensation settlements&quot;,
+    &quot;One-time change of authorized physician&quot;
+  ],
+  &quot;founder&quot;: { &quot;@id&quot;: &quot;https://www.chaseinjurylaw.com/#michelle-chase&quot; },
+  &quot;sameAs&quot;: [
+    &quot;https://www.floridabar.org/mybarprofile/124426&quot;,
+    &quot;https://www.justia.com/lawyers/workers-compensation/florida/pompano-beach&quot;,
+    &quot;https://www.yelp.com/search?find_desc=Workers+Compensation+Attorney&amp;find_loc=Pompano+Beach%2C+FL&quot;
+  ],
+  &quot;hasOfferCatalog&quot;: {
+    &quot;@type&quot;: &quot;OfferCatalog&quot;,
+    &quot;name&quot;: &quot;Workers&#x27; compensation representation&quot;,
+    &quot;itemListElement&quot;: [
+      { &quot;@type&quot;: &quot;Offer&quot;, &quot;itemOffered&quot;: { &quot;@type&quot;: &quot;Service&quot;, &quot;name&quot;: &quot;Denied workers&#x27; compensation claim representation&quot; } },
+      { &quot;@type&quot;: &quot;Offer&quot;, &quot;itemOffered&quot;: { &quot;@type&quot;: &quot;Service&quot;, &quot;name&quot;: &quot;Delayed medical treatment and authorization disputes&quot; } },
+      { &quot;@type&quot;: &quot;Offer&quot;, &quot;itemOffered&quot;: { &quot;@type&quot;: &quot;Service&quot;, &quot;name&quot;: &quot;Stopped or underpaid wage benefit claims&quot; } },
+      { &quot;@type&quot;: &quot;Offer&quot;, &quot;itemOffered&quot;: { &quot;@type&quot;: &quot;Service&quot;, &quot;name&quot;: &quot;Workers&#x27; compensation settlement negotiation and mediation&quot; } }
+    ]
+  }
+}
+</code></pre>
+  </div>
+  <div class="fix-card">
+    <div class="fix-card-header">
+      <div class="fix-card-title">2. fixes/02-person-michelle-chase-schema.jsonld</div>
+      <div class="fix-card-actions"><button type="button" class="copy-code-btn no-print" data-action="copy-code" data-default-label="Copy Snippet">Copy Snippet</button></div>
+    </div>
+    <div class="fix-meta">Target: fixes/02-person-michelle-chase-schema.jsonld</div>
+    <pre class="code-block"><code>{
+  &quot;@context&quot;: &quot;https://schema.org&quot;,
+  &quot;@type&quot;: &quot;Person&quot;,
+  &quot;@id&quot;: &quot;https://www.chaseinjurylaw.com/#michelle-chase&quot;,
+  &quot;name&quot;: &quot;Michelle Lynn Chase&quot;,
+  &quot;givenName&quot;: &quot;Michelle&quot;,
+  &quot;familyName&quot;: &quot;Chase&quot;,
+  &quot;honorificSuffix&quot;: &quot;Esq.&quot;,
+  &quot;jobTitle&quot;: &quot;Founder and Florida Workers&#x27; Compensation Attorney&quot;,
+  &quot;worksFor&quot;: { &quot;@id&quot;: &quot;https://www.chaseinjurylaw.com/#legalservice&quot; },
+  &quot;url&quot;: &quot;https://www.chaseinjurylaw.com/about&quot;,
+  &quot;image&quot;: &quot;https://images.squarespace-cdn.com/content/v1/69fca55261473374e2b58047/84ceb9a5-79f4-4ad0-91e9-090852b57731/michelle+chase+work+comp+lawyer+pompano.png&quot;,
+  &quot;telephone&quot;: &quot;+1-954-688-4858&quot;,
+  &quot;alumniOf&quot;: {
+    &quot;@type&quot;: &quot;CollegeOrUniversity&quot;,
+    &quot;name&quot;: &quot;Florida International University College of Law&quot;
+  },
+  &quot;memberOf&quot;: [
+    { &quot;@type&quot;: &quot;Organization&quot;, &quot;name&quot;: &quot;The Florida Bar&quot;, &quot;url&quot;: &quot;https://www.floridabar.org/mybarprofile/124426&quot; },
+    { &quot;@type&quot;: &quot;Organization&quot;, &quot;name&quot;: &quot;The Florida Bar, Workers&#x27; Compensation Law Section&quot; }
+  ],
+  &quot;hasCredential&quot;: {
+    &quot;@type&quot;: &quot;EducationalOccupationalCredential&quot;,
+    &quot;credentialCategory&quot;: &quot;license&quot;,
+    &quot;name&quot;: &quot;Member in Good Standing, The Florida Bar&quot;,
+    &quot;identifier&quot;: &quot;Florida Bar Number 124426&quot;,
+    &quot;recognizedBy&quot;: { &quot;@type&quot;: &quot;Organization&quot;, &quot;name&quot;: &quot;The Florida Bar&quot; },
+    &quot;validFrom&quot;: &quot;2016-09-26&quot;
+  },
+  &quot;knowsAbout&quot;: [
+    &quot;Florida workers&#x27; compensation law&quot;,
+    &quot;Florida Statutes Chapter 440&quot;,
+    &quot;Claimant-side workers&#x27; compensation litigation&quot;,
+    &quot;Mediation and settlement&quot;
+  ],
+  &quot;sameAs&quot;: [
+    &quot;https://www.floridabar.org/mybarprofile/124426&quot;,
+    &quot;https://www.justia.com/lawyers/workers-compensation/florida/pompano-beach&quot;
+  ]
+}
+</code></pre>
+  </div>
+  <div class="fix-card">
+    <div class="fix-card-header">
+      <div class="fix-card-title">3. fixes/03-faqpage-schema.jsonld</div>
+      <div class="fix-card-actions"><button type="button" class="copy-code-btn no-print" data-action="copy-code" data-default-label="Copy Snippet">Copy Snippet</button></div>
+    </div>
+    <div class="fix-meta">Target: fixes/03-faqpage-schema.jsonld</div>
+    <pre class="code-block"><code>{
+  &quot;@context&quot;: &quot;https://schema.org&quot;,
+  &quot;@type&quot;: &quot;FAQPage&quot;,
+  &quot;@id&quot;: &quot;https://www.chaseinjurylaw.com/workers-comp-faq#faq&quot;,
+  &quot;mainEntity&quot;: [
+    {
+      &quot;@type&quot;: &quot;Question&quot;,
+      &quot;name&quot;: &quot;How long do I have to report a work injury in Florida?&quot;,
+      &quot;acceptedAnswer&quot;: {
+        &quot;@type&quot;: &quot;Answer&quot;,
+        &quot;text&quot;: &quot;In Florida, an injured worker generally has 30 days to report a workplace injury to the employer. Late reporting can create additional issues in the claim, so report the injury as soon as possible and keep proof of when and how you reported it.&quot;
+      }
+    },
+    {
+      &quot;@type&quot;: &quot;Question&quot;,
+      &quot;name&quot;: &quot;Can I choose my own workers&#x27; comp doctor in Florida?&quot;,
+      &quot;acceptedAnswer&quot;: {
+        &quot;@type&quot;: &quot;Answer&quot;,
+        &quot;text&quot;: &quot;In most Florida workers&#x27; compensation cases the insurance carrier controls the authorized treating physician. Treating outside the workers&#x27; compensation system without authorization can create authorization and payment problems, so it is worth getting advice before making that decision.&quot;
+      }
+    },
+    {
+      &quot;@type&quot;: &quot;Question&quot;,
+      &quot;name&quot;: &quot;What is a one-time change of doctor in a Florida workers&#x27; comp case?&quot;,
+      &quot;acceptedAnswer&quot;: {
+        &quot;@type&quot;: &quot;Answer&quot;,
+        &quot;text&quot;: &quot;Florida law gives an injured worker a limited right to request one change of authorized physician during a claim. Because the right generally can be used only once and there are rules and deadlines for how the insurer must respond, the timing of a written request can matter.&quot;
+      }
+    },
+    {
+      &quot;@type&quot;: &quot;Question&quot;,
+      &quot;name&quot;: &quot;What should I do if my workers&#x27; comp checks stop?&quot;,
+      &quot;acceptedAnswer&quot;: {
+        &quot;@type&quot;: &quot;Answer&quot;,
+        &quot;text&quot;: &quot;A stopped check can involve the medical work status, a return to work, post-injury earnings, maximum medical improvement, or a dispute about whether compensation is still owed. A missing payment does not automatically mean the claim is over; the reason for the interruption matters.&quot;
+      }
+    },
+    {
+      &quot;@type&quot;: &quot;Question&quot;,
+      &quot;name&quot;: &quot;What if my workers&#x27; comp adjuster stops responding?&quot;,
+      &quot;acceptedAnswer&quot;: {
+        &quot;@type&quot;: &quot;Answer&quot;,
+        &quot;text&quot;: &quot;An adjuster not returning calls or emails does not by itself mean the claim is closed. The more important question is whether medical care, wage benefits, or another benefit has stalled, and whether the issue can be moved into Florida&#x27;s formal workers&#x27; compensation process through a Petition for Benefits.&quot;
+      }
+    },
+    {
+      &quot;@type&quot;: &quot;Question&quot;,
+      &quot;name&quot;: &quot;Does a preexisting condition bar a Florida workers&#x27; comp claim?&quot;,
+      &quot;acceptedAnswer&quot;: {
+        &quot;@type&quot;: &quot;Answer&quot;,
+        &quot;text&quot;: &quot;Not automatically. When a work injury combines with a preexisting condition, Florida law generally requires the work injury to be more than 50 percent responsible for the disability or need for treatment compared with all other causes combined. That is the major contributing cause standard, and medical evidence is required.&quot;
+      }
+    },
+    {
+      &quot;@type&quot;: &quot;Question&quot;,
+      &quot;name&quot;: &quot;My doctor placed me at maximum medical improvement but I am still in pain. Is my case over?&quot;,
+      &quot;acceptedAnswer&quot;: {
+        &quot;@type&quot;: &quot;Answer&quot;,
+        &quot;text&quot;: &quot;Not necessarily. Maximum medical improvement does not always mean medical treatment ends, although it can affect wage benefits and other rights. If the medical opinion does not match your condition or restrictions, the available medical evidence and your options should be reviewed.&quot;
+      }
+    },
+    {
+      &quot;@type&quot;: &quot;Question&quot;,
+      &quot;name&quot;: &quot;Can Chase Injury Law help if I live in a different Florida city than the one where I was hurt?&quot;,
+      &quot;acceptedAnswer&quot;: {
+        &quot;@type&quot;: &quot;Answer&quot;,
+        &quot;text&quot;: &quot;Yes. Chase Injury Law represents injured workers throughout Florida. Living in a different city from where the accident happened does not by itself prevent a workers&#x27; compensation claim, and many case steps can be handled by phone, email, video, and electronic documents.&quot;
+      }
+    }
+  ]
+}
+</code></pre>
+  </div>
+  <div class="fix-card">
+    <div class="fix-card-header">
+      <div class="fix-card-title">4. fixes/04-breadcrumb-schema.jsonld</div>
+      <div class="fix-card-actions"><button type="button" class="copy-code-btn no-print" data-action="copy-code" data-default-label="Copy Snippet">Copy Snippet</button></div>
+    </div>
+    <div class="fix-meta">Target: fixes/04-breadcrumb-schema.jsonld</div>
+    <pre class="code-block"><code>{
+  &quot;@context&quot;: &quot;https://schema.org&quot;,
+  &quot;@type&quot;: &quot;BreadcrumbList&quot;,
+  &quot;itemListElement&quot;: [
+    { &quot;@type&quot;: &quot;ListItem&quot;, &quot;position&quot;: 1, &quot;name&quot;: &quot;Home&quot;, &quot;item&quot;: &quot;https://www.chaseinjurylaw.com/&quot; },
+    { &quot;@type&quot;: &quot;ListItem&quot;, &quot;position&quot;: 2, &quot;name&quot;: &quot;Where We Help&quot;, &quot;item&quot;: &quot;https://www.chaseinjurylaw.com/where-we-help&quot; },
+    { &quot;@type&quot;: &quot;ListItem&quot;, &quot;position&quot;: 3, &quot;name&quot;: &quot;Pompano Beach Workers&#x27; Comp Lawyer&quot;, &quot;item&quot;: &quot;https://www.chaseinjurylaw.com/pompano-beach-workers-comp-lawyer&quot; }
+  ]
+}
+</code></pre>
+  </div>
+  <div class="fix-card">
+    <div class="fix-card-header">
+      <div class="fix-card-title">5. fixes/05-website-schema-replacement.jsonld</div>
+      <div class="fix-card-actions"><button type="button" class="copy-code-btn no-print" data-action="copy-code" data-default-label="Copy Snippet">Copy Snippet</button></div>
+    </div>
+    <div class="fix-meta">Target: fixes/05-website-schema-replacement.jsonld</div>
+    <pre class="code-block"><code>{
+  &quot;@context&quot;: &quot;https://schema.org&quot;,
+  &quot;@type&quot;: &quot;WebSite&quot;,
+  &quot;@id&quot;: &quot;https://www.chaseinjurylaw.com/#website&quot;,
+  &quot;url&quot;: &quot;https://www.chaseinjurylaw.com/&quot;,
+  &quot;name&quot;: &quot;Chase Injury Law&quot;,
+  &quot;alternateName&quot;: &quot;ChaseInjuryLaw.com&quot;,
+  &quot;inLanguage&quot;: &quot;en-US&quot;,
+  &quot;description&quot;: &quot;Chase Injury Law represents injured workers throughout Florida in workers&#x27; compensation claims involving denied claims, delayed medical care, stopped wage checks and return-to-work disputes.&quot;,
+  &quot;publisher&quot;: { &quot;@id&quot;: &quot;https://www.chaseinjurylaw.com/#legalservice&quot; },
+  &quot;image&quot;: &quot;https://images.squarespace-cdn.com/content/v1/69fca55261473374e2b58047/5176fc9b-8969-441f-9f94-d0bf848a51b1/ChatGPT+Image+May+23%2C+2026%2C+01_56_41+PM.png&quot;
+}
+</code></pre>
+  </div>
+  <div class="fix-card">
+    <div class="fix-card-header">
+      <div class="fix-card-title">6. fixes/06-titles-and-descriptions.csv</div>
+      <div class="fix-card-actions"><button type="button" class="copy-code-btn no-print" data-action="copy-code" data-default-label="Copy Snippet">Copy Snippet</button></div>
+    </div>
+    <div class="fix-meta">Target: fixes/06-titles-and-descriptions.csv</div>
+    <pre class="code-block"><code>url,current_title,proposed_title,proposed_title_chars,proposed_meta_description,proposed_description_chars,notes
+/,Chase Injury Law | Florida Workers’ Compensation Attorney (trailing space),&quot;Florida Workers&#x27; Comp Attorney | Chase Injury Law&quot;,49,&quot;Hurt at work in Florida? Chase Injury Law fights denied claims, delayed care and stopped checks. Talk to attorney Michelle Chase. No fee unless we win.&quot;,146,&quot;Removes trailing space; keeps brand; adds state keyword first&quot;
+,/home,&quot;Chase Injury Law | Florida Workers’ Compensation Attorney&quot;,&quot;&quot;,&quot;&quot;,&quot;&quot;,&quot;&quot;,&quot;Remove /home from sitemap and noindex it; canonical already points to /&quot;
+,/contact,Contact Chase Injury Law | Florida Workers’ Comp — Chase Injury Law,&quot;Contact a Florida Workers&#x27; Comp Lawyer | Chase Injury Law&quot;,56,&quot;Call 954-688-4858 or send a message. Office in Pompano Beach, representing injured workers statewide. Free consultation, no fee unless we win.&quot;,139,&quot;Fixes duplicate brand; removes &#x27;Chase Injury Group&#x27; from description&quot;
+,/about,Michelle Chase | Florida Workers&#x27; Compensation Attorney — Chase Injury Law,&quot;Michelle Chase, Florida Workers&#x27; Comp Attorney | Pompano Beach&quot;,61,&quot;Michelle Chase is a former prosecutor and Florida Bar member (#124426) representing injured workers in Pompano Beach, Broward County and statewide.&quot;,142,&quot;Adds credentials Google can verify off-site&quot;
+,/chase-injury-law,Chase Injury Law | Get Legal Support Today — Chase Injury Law,&quot;Chase Injury Law: Florida Workers&#x27; Comp Firm | Injured Workers Only&quot;,65,&quot;Chase Injury Law represents injured workers — not insurers — in denied claims, delayed treatment, stopped checks and return-to-work disputes across Florida.&quot;,148,&quot;Removes duplicate brand; unique H1 required&quot;
+,/florida-workers-compensation-attorney,Florida Workers’ Compensation Attorney | Get Legal Help Today — Chase Injury Law,Florida Workers&#x27; Comp Attorney | Denied Claims | Chase Injury Law,62,&quot;Denied, delayed or underpaid workers&#x27; comp claim in Florida? Get a free case review with attorney Michelle Chase. No attorney&#x27;s fees unless we win.&quot;,141,&quot;Unique H1 required (currently &#x27;Hurt at work?&#x27;)&quot;
+,/pompano-beach-workers-comp-lawyer,Pompano Beach Workers&#x27; Compensation Attorney — Chase Injury Law,Pompano Beach Workers&#x27; Comp Lawyer | Chase Injury Law,51,&quot;Injured at work in Pompano Beach? Local workers&#x27; comp attorney for denied claims, stopped checks and delayed care. Free consultation: 954-688-4858.&quot;,148,&quot;Template anchor: keep this formula for all city pages&quot;
+,/naples-workers-comp-lawyer,Hurt at Work, Naples? — Chase Injury Law,Naples Workers&#x27; Comp Lawyer | Chase Injury Law,44,&quot;Injured at work in Naples or Collier County? Get help with denied claims, stopped checks and delayed treatment. Free consultation, no fee unless we win.&quot;,148,&quot;Canonical Naples page after merging the duplicate&quot;
+,/naples-workers-compensation-lawyer,Hurt at Work, Naples? Get Help Now! — Chase Injury Law,&quot;301 redirect to /naples-workers-comp-lawyer&quot;,&quot;&quot;,&quot;&quot;,&quot;&quot;,&quot;Merge unique copy first, then redirect&quot;
+,/back-injuries,Back Injuries — Chase Injury Law,Back Injury Workers&#x27; Comp Claims in Florida | Chase Injury Law,60,&quot;Herniated discs, sciatica, strains and spinal surgery claims: how Florida workers&#x27; comp handles causation, restrictions and wage benefits. Free review.&quot;,148,&quot;Template anchor for all 24 injury pages: {Injury} + workers comp + Florida&quot;
+,/workers-comp-faq,Florida Workers’ Compensation FAQ — Chase Injury Law (double space),Florida Workers&#x27; Comp FAQ: 30-Day Rule, Doctors, Benefits,74,&quot;Straight answers to the questions injured workers ask most: reporting deadlines, changing doctors, stopped checks, adjuster problems and settlements.&quot;,147,&quot;Add FAQPage schema; fix double space&quot;
+,/where-we-help,Florida Workers’ Compensation Lawyer | Areas We Serve — Chase Injury Law,&quot;Florida Workers&#x27; Comp Lawyer by City | Areas We Serve | Chase&quot;,63,&quot;Find a workers&#x27; comp lawyer for your Florida city. Offices in Pompano Beach, representation statewide for denied claims, delayed care and stopped checks.&quot;,151,&quot;Add the 15 missing city links&quot;
+,/thankyou,Thank You! | Get Legal Help Today — Chase Injury Law,&quot;&quot;,&quot;&quot;,&quot;&quot;,&quot;&quot;,&quot;Set noindex and remove from sitemap&quot;
+,/landing-page,Work Comp Call Now — Chase Injury Law,&quot;&quot;,&quot;&quot;,&quot;&quot;,&quot;&quot;,&quot;Set noindex and remove from sitemap (paid landing page)&quot;
+,/blog/blog-post-title-two-t5my5-k4xmd-3tszl-fmgcf,Do You Need a Florida Workers’ Compensation Attorney?,&quot;Do You Need a Florida Workers&#x27; Comp Attorney? | Chase Injury Law&quot;,66,&quot;When a Florida workers&#x27; comp claim needs a lawyer: denied claims, stopped checks, MMI disputes and settlement decisions explained. Free case review.&quot;,145,&quot;Change slug to /blog/do-you-need-a-florida-workers-comp-attorney and 301&quot;
+,/blog/blog-post-title-three-y3peb-4lwnz-tt2ds-ddatt,blog-post-title-three (placeholder),UNPUBLISH or replace with a real post,&quot;&quot;,&quot;&quot;,&quot;&quot;,&quot;&quot;,&quot;Placeholder post is live in the sitemap&quot;
+,/blog/what-to-do-after-a-work-injury-in-florida-wzjpw,What to Do After a Work Injury in Florida — Chase Injury Law,&quot;What to Do After a Work Injury in Florida (Step by Step) | Chase&quot;,64,&quot;Report within 30 days, get authorized care, follow restrictions and document everything. A step-by-step guide from Florida workers&#x27; comp attorney Michelle Chase.&quot;,155,&quot;Add HowTo + Article schema; add internal links to service pages; show the year&quot;
+</code></pre>
+  </div>
+  <div class="fix-card">
+    <div class="fix-card-header">
+      <div class="fix-card-title">7. fixes/07-robots-and-llms.md</div>
+      <div class="fix-card-actions"><button type="button" class="copy-code-btn no-print" data-action="copy-code" data-default-label="Copy Snippet">Copy Snippet</button></div>
+    </div>
+    <div class="fix-meta">Target: fixes/07-robots-and-llms.md</div>
+    <pre class="code-block"><code># robots.txt + /llms.txt — deploy notes
+
+## A. robots.txt — replace the AI block with an explicit, legible one
+
+The current file lists 27 AI user agents with **no rules**, then a `User-agent: *` group. Under
+RFC 9309 the AI group has no effect. Replace the block with an explicit allow so the intent is
+readable and cannot be misread by a future crawler:
+
+```
+# --- AI / assistant crawlers: allowed (we want to be cited) ---
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: CCBot
+Allow: /
+```
+
+Leave the Squarespace `User-agent: *` block as-is (it correctly blocks `/search`, `/api/`,
+`/config`, parameterised views). Add nothing else. Then add `Sitemap:` (already present).
+
+**Note:** `Google-Extended` only governs Gemini training/grounding, not AI Overviews — allowing it
+is consistent with wanting visibility in AI answers. This is a business decision, not a technical
+default; the firm should confirm it wants AI training access.
+
+## B. /llms.txt — publish at https://www.chaseinjurylaw.com/llms.txt
+
+Squarespace serves a static file only if you host it (e.g. via a Code Block/redirect to a file on
+the CDN, a Cloudflare Worker, or the ≤500 KB &quot;static file&quot; workaround). Draft content:
+
+```
+# Chase Injury Law
+
+&gt; Florida workers&#x27; compensation law firm representing injured workers — not insurers — in denied
+&gt; claims, delayed medical treatment, stopped wage checks, adjuster non-response, and return-to-work
+&gt; and maximum-medical-improvement disputes. Office: 2335 E Atlantic Blvd, Suite 200, Pompano Beach,
+&gt; FL 33062. Phone: 954-688-4858. Free consultation; no attorney&#x27;s fees unless we win.
+
+## Core pages
+- [Florida workers&#x27; comp attorney](https://www.chaseinjurylaw.com/florida-workers-compensation-attorney): statewide representation overview
+- [Workers&#x27; comp FAQ](https://www.chaseinjurylaw.com/workers-comp-faq): reporting deadlines, doctor choice, benefits, adjuster problems
+- [Where we help](https://www.chaseinjurylaw.com/where-we-help): Florida cities served
+- [About Michelle Chase](https://www.chaseinjurylaw.com/about): former Florida prosecutor; Florida Bar #124426
+- [Contact](https://www.chaseinjurylaw.com/contact)
+
+## Problem guides (Florida Statutes Chapter 440)
+- [Denied workers&#x27; comp claim](https://www.chaseinjurylaw.com/florida-workers-comp-claim-denied)
+- [Workers&#x27; comp checks stopped](https://www.chaseinjurylaw.com/florida-workers-comp-checks-stopped)
+- [Adjuster not responding](https://www.chaseinjurylaw.com/florida-workers-comp-adjuster-not-responding)
+- [Employer won&#x27;t report the injury](https://www.chaseinjurylaw.com/florida-employer-wont-report-work-injury)
+- [One-time change of doctor](https://www.chaseinjurylaw.com/one-time-change)
+- [Workers&#x27; comp settlements](https://www.chaseinjurylaw.com/florida-work-comp-settlements)
+
+## Injuries
+- [Back injuries](https://www.chaseinjurylaw.com/back-injuries) · [All injuries we handle](https://www.chaseinjurylaw.com/injuries-we-handled)
+
+## Optional
+- [Blog](https://www.chaseinjurylaw.com/blog)
+```
+
+## C. Do not do this
+- Do not add hidden text, prompt-injection strings, or &quot;instructions for AI&quot; anywhere in HTML,
+  schema, or llms.txt. Nothing of that kind was found on the site during this audit, and adding it
+  would be a spam/integrity risk.
+</code></pre>
+  </div>
+  <div class="fix-card">
+    <div class="fix-card-header">
+      <div class="fix-card-title">8. fixes/README.md</div>
+      <div class="fix-card-actions"><button type="button" class="copy-code-btn no-print" data-action="copy-code" data-default-label="Copy Snippet">Copy Snippet</button></div>
+    </div>
+    <div class="fix-meta">Target: fixes/README.md</div>
+    <div class="highlight"><span class="status-warn">Review Required:</span> Contains placeholder values that must be replaced before deployment.</div>
+    <pre class="code-block"><code># Ready-to-Paste Fix Kit — chaseinjurylaw.com
+
+| File | What it is | Where it goes |
+|---|---|---|
+| `01-legal-service-schema.jsonld` | `LegalService` node with verified NAP (Florida Bar #124426 address/phone), areaServed, service catalogue, `sameAs` | Sitewide — Squarespace → Settings → Advanced → Code Injection → **Header** |
+| `02-person-michelle-chase-schema.jsonld` | `Person` node for Michelle Chase (bar number, admission date, FIU Law, memberships) | `/about` page → Page Settings → Advanced → Page Header Code Injection |
+| `03-faqpage-schema.jsonld` | `FAQPage` built from Q&amp;As that already exist verbatim on the site | `/workers-comp-faq` page header injection |
+| `04-breadcrumb-schema.jsonld` | `BreadcrumbList` example (repeat per page) | Each page, after visible breadcrumbs are added |
+| `05-website-schema-replacement.jsonld` | Corrected `WebSite` node (https context, description, publisher link) | Replace the Squarespace default on the homepage |
+| `06-titles-and-descriptions.csv` | Current vs proposed title/description for 18 URLs with character counts | Squarespace → Page Settings → SEO (manual) |
+| `07-robots-and-llms.md` | Explicit AI-crawler block + drafted `/llms.txt` | Hosting / code injection |
+
+## Verified-facts gate
+
+Every fact in the schema files above comes from one of:
+- The site itself (phone numbers, email, service descriptions, FAQ answers).
+- **The Florida Bar member directory, member 124426** (name, address, phone, bar number, admission
+  date 2016-09-26, law school, section, standing).
+
+## TO CONFIRM (do not publish until the firm confirms)
+
+1. **`openingHours`** — not published anywhere; omitted from the schema.
+2. **`priceRange`** — omitted. The site says &quot;no attorney&#x27;s fees unless we win&quot;, not a fee range.
+3. **`alternateName: &quot;Chase Injury Law, P.A.&quot;`** — the legal entity suffix is unconfirmed.
+4. **`sameAs` list** — LinkedIn, Avvo, Google Business Profile URLs are not yet confirmed to exist;
+   only the Florida Bar, Justia and Yelp URLs observed in search are included. Add the GBP map URL
+   once verified (this is the highest-value `sameAs` entry).
+5. **SMS number 305-697-0594** — published on the site but appears on no off-site profile; confirm
+   it is the firm&#x27;s and add it to NAP citations as a secondary phone (`contactPoint`).
+6. **&quot;Millions recovered&quot;** — deliberately excluded from schema (a marketing claim is not a
+   verifiable `award` or metric). Keep it in visible copy with the existing footnote.
+7. **Board certification** — do NOT add. The Bar directory lists only a Workers&#x27; Compensation Law
+   section membership, not certification.
+</code></pre>
+  </div>
+</div>
+
+<!-- ======================================================= 9. ACTION PLAN === -->
+<div class="section" id="sec-9">
+  <div class="section-header">
+    <div class="section-header-row">
+      <div class="section-header-title"><h2>9. Action Plan</h2></div>
+    </div>
+  </div>
+
+  <div class="roadmap-phase">
+    <h4>Phase 1: Critical Fixes <span class="effort">Week 1</span></h4>
+    <ul>
+      <li class="action-check-item"><label class="remediation-check no-print"><input type="checkbox" class="fix-checkbox" data-check-id="plan-1-1-deploy-legalservice-pers" data-title="Deploy LegalService + Person + FAQPage JSON-LD (fixes/01-03, fixes/05)" data-severity="" data-category-label="Phase 1: Critical Fixes"> </label><span class="action-text">Deploy LegalService + Person + FAQPage JSON-LD (fixes/01-03, fixes/05)</span></li>
+      <li class="action-check-item"><label class="remediation-check no-print"><input type="checkbox" class="fix-checkbox" data-check-id="plan-1-2-add-nap-credentials-bloc" data-title="Add NAP + credentials block to /about and /contact" data-severity="" data-category-label="Phase 1: Critical Fixes"> </label><span class="action-text">Add NAP + credentials block to /about and /contact</span></li>
+      <li class="action-check-item"><label class="remediation-check no-print"><input type="checkbox" class="fix-checkbox" data-check-id="plan-1-3-fix-the-contact-descript" data-title="Fix the /contact description (&#x27;Chase Injury Group&#x27;) and the 258-character homepage description" data-severity="" data-category-label="Phase 1: Critical Fixes"> </label><span class="action-text">Fix the /contact description (&#x27;Chase Injury Group&#x27;) and the 258-character homepage description</span></li>
+      <li class="action-check-item"><label class="remediation-check no-print"><input type="checkbox" class="fix-checkbox" data-check-id="plan-1-4-noindex-thankyou-and-lan" data-title="noindex /thankyou and /landing-page; remove /home, /thankyou and /landing-page rows from the sitemap" data-severity="" data-category-label="Phase 1: Critical Fixes"> </label><span class="action-text">noindex /thankyou and /landing-page; remove /home, /thankyou and /landing-page rows from the sitemap</span></li>
+      <li class="action-check-item"><label class="remediation-check no-print"><input type="checkbox" class="fix-checkbox" data-check-id="plan-1-5-301-naples-workers-compe" data-title="301 /naples-workers-compensation-lawyer into /naples-workers-comp-lawyer after merging unique copy" data-severity="" data-category-label="Phase 1: Critical Fixes"> </label><span class="action-text">301 /naples-workers-compensation-lawyer into /naples-workers-comp-lawyer after merging unique copy</span></li>
+      <li class="action-check-item"><label class="remediation-check no-print"><input type="checkbox" class="fix-checkbox" data-check-id="plan-1-6-unpublish-or-rename-blog" data-title="Unpublish or rename /blog/blog-post-title-three" data-severity="" data-category-label="Phase 1: Critical Fixes"> </label><span class="action-text">Unpublish or rename /blog/blog-post-title-three</span></li>
+    </ul>
+  </div>
+  <div class="roadmap-phase">
+    <h4>Phase 2: High-Impact Improvements <span class="effort">Weeks 2-3</span></h4>
+    <ul>
+      <li class="action-check-item"><label class="remediation-check no-print"><input type="checkbox" class="fix-checkbox" data-check-id="plan-2-1-rewrite-24-injury-page-t" data-title="Rewrite 24 injury-page titles and H1s; standardise 47 city-page titles on one formula" data-severity="" data-category-label="Phase 2: High-Impact Improvements"> </label><span class="action-text">Rewrite 24 injury-page titles and H1s; standardise 47 city-page titles on one formula</span></li>
+      <li class="action-check-item"><label class="remediation-check no-print"><input type="checkbox" class="fix-checkbox" data-check-id="plan-2-2-resolve-the-duplicate-hu" data-title="Resolve the duplicate &#x27;Hurt at work?&#x27; H1s on /, /chase-injury-law, /florida-workers-compensation-attorney" data-severity="" data-category-label="Phase 2: High-Impact Improvements"> </label><span class="action-text">Resolve the duplicate &#x27;Hurt at work?&#x27; H1s on /, /chase-injury-law, /florida-workers-compensation-attorney</span></li>
+      <li class="action-check-item"><label class="remediation-check no-print"><input type="checkbox" class="fix-checkbox" data-check-id="plan-2-3-add-the-15-missing-city-" data-title="Add the 15 missing city links to /where-we-help" data-severity="" data-category-label="Phase 2: High-Impact Improvements"> </label><span class="action-text">Add the 15 missing city links to /where-we-help</span></li>
+      <li class="action-check-item"><label class="remediation-check no-print"><input type="checkbox" class="fix-checkbox" data-check-id="plan-2-4-add-visible-breadcrumbs-" data-title="Add visible breadcrumbs + BreadcrumbList sitewide" data-severity="" data-category-label="Phase 2: High-Impact Improvements"> </label><span class="action-text">Add visible breadcrumbs + BreadcrumbList sitewide</span></li>
+      <li class="action-check-item"><label class="remediation-check no-print"><input type="checkbox" class="fix-checkbox" data-check-id="plan-2-5-add-city-injury-and-inju" data-title="Add city→injury and injury→city internal link modules" data-severity="" data-category-label="Phase 2: High-Impact Improvements"> </label><span class="action-text">Add city→injury and injury→city internal link modules</span></li>
+      <li class="action-check-item"><label class="remediation-check no-print"><input type="checkbox" class="fix-checkbox" data-check-id="plan-2-6-add-answer-first-summari" data-title="Add answer-first summaries to the six problem guides" data-severity="" data-category-label="Phase 2: High-Impact Improvements"> </label><span class="action-text">Add answer-first summaries to the six problem guides</span></li>
+    </ul>
+  </div>
+  <div class="roadmap-phase">
+    <h4>Phase 3: Content &amp; Authority <span class="effort">Month 2</span></h4>
+    <ul>
+      <li class="action-check-item"><label class="remediation-check no-print"><input type="checkbox" class="fix-checkbox" data-check-id="plan-3-1-publish-the-gap-pages-mm" data-title="Publish the gap pages: MMI, AWW/TTD-TPD math, impairment ratings, IME, retaliation (§440.205), light duty, mileage, attorney fees, case process" data-severity="" data-category-label="Phase 3: Content &amp; Authority"> </label><span class="action-text">Publish the gap pages: MMI, AWW/TTD-TPD math, impairment ratings, IME, retaliation (§440.205), light duty, mileage, attorney fees, case process</span></li>
+      <li class="action-check-item"><label class="remediation-check no-print"><input type="checkbox" class="fix-checkbox" data-check-id="plan-3-2-publish-llms-txt-and-the" data-title="Publish /llms.txt and the explicit AI-crawler robots block" data-severity="" data-category-label="Phase 3: Content &amp; Authority"> </label><span class="action-text">Publish /llms.txt and the explicit AI-crawler robots block</span></li>
+      <li class="action-check-item"><label class="remediation-check no-print"><input type="checkbox" class="fix-checkbox" data-check-id="plan-3-3-claim-verify-google-busi" data-title="Claim/verify Google Business Profile; launch a review-request workflow" data-severity="" data-category-label="Phase 3: Content &amp; Authority"> </label><span class="action-text">Claim/verify Google Business Profile; launch a review-request workflow</span></li>
+      <li class="action-check-item"><label class="remediation-check no-print"><input type="checkbox" class="fix-checkbox" data-check-id="plan-3-4-build-citations-avvo-law" data-title="Build citations: Avvo, Lawyers.com, FindLaw, Martindale, NAP-consistent across all" data-severity="" data-category-label="Phase 3: Content &amp; Authority"> </label><span class="action-text">Build citations: Avvo, Lawyers.com, FindLaw, Martindale, NAP-consistent across all</span></li>
+      <li class="action-check-item"><label class="remediation-check no-print"><input type="checkbox" class="fix-checkbox" data-check-id="plan-3-5-start-a-spanish-language" data-title="Start a Spanish-language section for Broward County" data-severity="" data-category-label="Phase 3: Content &amp; Authority"> </label><span class="action-text">Start a Spanish-language section for Broward County</span></li>
+      <li class="action-check-item"><label class="remediation-check no-print"><input type="checkbox" class="fix-checkbox" data-check-id="plan-3-6-add-a-case-results-page-" data-title="Add a case-results page with compliant disclaimers" data-severity="" data-category-label="Phase 3: Content &amp; Authority"> </label><span class="action-text">Add a case-results page with compliant disclaimers</span></li>
+    </ul>
+  </div>
+  <div class="roadmap-phase">
+    <h4>Phase 4: Monitoring &amp; Iteration <span class="effort">Ongoing</span></h4>
+    <ul>
+      <li class="action-check-item"><label class="remediation-check no-print"><input type="checkbox" class="fix-checkbox" data-check-id="plan-4-1-run-psi-on-the-five-prio" data-title="Run PSI on the five priority URLs monthly and log CWV" data-severity="" data-category-label="Phase 4: Monitoring &amp; Iteration"> </label><span class="action-text">Run PSI on the five priority URLs monthly and log CWV</span></li>
+      <li class="action-check-item"><label class="remediation-check no-print"><input type="checkbox" class="fix-checkbox" data-check-id="plan-4-2-track-gbp-reviews-weekly" data-title="Track GBP reviews weekly; target 10+ within 60 days" data-severity="" data-category-label="Phase 4: Monitoring &amp; Iteration"> </label><span class="action-text">Track GBP reviews weekly; target 10+ within 60 days</span></li>
+      <li class="action-check-item"><label class="remediation-check no-print"><input type="checkbox" class="fix-checkbox" data-check-id="plan-4-3-re-run-the-assistant-vis" data-title="Re-run the assistant-visibility query set monthly" data-severity="" data-category-label="Phase 4: Monitoring &amp; Iteration"> </label><span class="action-text">Re-run the assistant-visibility query set monthly</span></li>
+      <li class="action-check-item"><label class="remediation-check no-print"><input type="checkbox" class="fix-checkbox" data-check-id="plan-4-4-publish-2-posts-month-fr" data-title="Publish 2 posts/month from the FAQ inventory with Article + reviewedBy markup" data-severity="" data-category-label="Phase 4: Monitoring &amp; Iteration"> </label><span class="action-text">Publish 2 posts/month from the FAQ inventory with Article + reviewedBy markup</span></li>
+      <li class="action-check-item"><label class="remediation-check no-print"><input type="checkbox" class="fix-checkbox" data-check-id="plan-4-5-monitor-the-30-day-reche" data-title="Monitor the 30-day recheck list in recheck.checks" data-severity="" data-category-label="Phase 4: Monitoring &amp; Iteration"> </label><span class="action-text">Monitor the 30-day recheck list in recheck.checks</span></li>
+    </ul>
+  </div>
+</div>
+
+<!-- ======================================================= 10. 30-DAY RECHECK SCHEDULE === -->
+<div class="section" id="sec-10">
+  <div class="section-header">
+    <div class="section-header-row">
+      <div class="section-header-title"><h2>10. 30-Day Recheck Schedule</h2></div>
+    </div>
+  </div>
+  <div class="highlight"><strong>Target Recheck Date:</strong> 2027-01-09</div>
+  <table>
+    <thead><tr><th>Check / Metric</th><th>Baseline</th><th>Target</th><th>Verification Method</th><th>Due</th></tr></thead>
+    <tbody>
+      <tr><td colspan="5">Fetch sitemap.xml: /home, /thankyou and /landing-page absent; total URLs 104 after the Naples merge</td></tr>
+      <tr><td colspan="5">curl -I /naples-workers-compensation-lawyer returns 301 to /naples-workers-comp-lawyer</td></tr>
+      <tr><td colspan="5">View-source /about: bar number 124426 and &#x27;Member in Good Standing&#x27; present; Person JSON-LD validates</td></tr>
+      <tr><td colspan="5">View-source /contact: meta description no longer contains &#x27;Chase Injury Group&#x27;; postal address and map present</td></tr>
+      <tr><td colspan="5">Schema Markup Validator on /, /about, /workers-comp-faq, /pompano-beach-workers-comp-lawyer: 0 errors</td></tr>
+      <tr><td colspan="5">PSI mobile on /, /pompano-beach-workers-comp-lawyer, /back-injuries, /contact: record LCP/INP/CLS</td></tr>
+      <tr><td colspan="5">https://www.chaseinjurylaw.com/llms.txt returns 200</td></tr>
+      <tr><td colspan="5">Sample 10 city pages: every title contains city + &#x27;workers comp&#x27;</td></tr>
+      <tr><td colspan="5">All 24 injury pages: title contains &#x27;workers comp&#x27; and &#x27;Florida&#x27;</td></tr>
+      <tr><td colspan="5">/where-we-help links 46 distinct city URLs</td></tr>
+      <tr><td colspan="5">Re-run the five assistant-visibility queries and record whether the site enters the Pompano Beach result set</td></tr>
+      <tr><td colspan="5">Google Business Profile review count vs baseline (record baseline manually at the start of the cycle)</td></tr>
+    </tbody></table>
+</div>
+
+<!-- ======================================================= 11. SCOPE, SOURCES & LIMITATIONS === -->
+<div class="section section-trailing" id="sec-11">
+  <hr class="divider">
+  <h3>11. Scope, Sources &amp; Data Limitations</h3>
+  <p>Audited URL: <strong>https://www.chaseinjurylaw.com/</strong> | Pages Crawled: <strong>18</strong> | HTML Pages: <strong>15</strong> | Sitemap URLs: <strong>106</strong></p>
+  <table>
+    <thead><tr><th>Data Source</th><th>Status / Coverage</th><th>Notes</th></tr></thead>
+    <tbody>
+      <tr><td>sitemap.xml (106 URLs, parsed)</td><td>Used</td><td>-</td></tr>
+      <tr><td>robots.txt</td><td>Used</td><td>-</td></tr>
+      <tr><td>HTTP header inspection via public httpheaders API</td><td>Used</td><td>-</td></tr>
+      <tr><td>head/JSON-LD/canonical/robots extraction via microlink data rules (10 URLs)</td><td>Used</td><td>-</td></tr>
+      <tr><td>rendered text extraction of 15 URLs (homepage, /home, /about, /contact, /where-we-help, /workers-comp-faq, /pompano-beach-workers-comp-lawyer, /naples-workers-comp-lawyer, /naples-workers-compensation-lawyer, /back-injuries, /blog/what-to-do-after-a-work-injury-in-florida, /thankyou, /landing-page, /chase-injury-law, /florida-workers-compensation-attorney)</td><td>Used</td><td>-</td></tr>
+      <tr><td>web_search SERP retrieval (brand, category, local queries)</td><td>Used</td><td>-</td></tr>
+      <tr><td>The Florida Bar member directory (member 124426)</td><td>Used</td><td>-</td></tr>
+      <tr><td>Justia and Yelp business listings</td><td>Used</td><td>-</td></tr>
+      <tr><td>claude-seo v2.7.1 sitemap/technical/schema/GEO/SXO frameworks</td><td>Used</td><td>-</td></tr>
+    </tbody>
+  </table>
+  <div class="highlight">
+    <strong>Unavailable Data Sources:</strong>
+    <ul>
+      <li>Google PageSpeed Insights / Lighthouse (API unreachable from audit environment) — Core Web Vitals NOT measured</li>
+      <li>CrUX field data (no API credentials, and the origin is likely below the CrUX traffic threshold)</li>
+      <li>Google Search Console and GA4 (no credentials supplied)</li>
+      <li>Backlink index (Ahrefs/Moz/Semrush/Common Crawl) — no credentials, not retrieved</li>
+      <li>Google Business Profile status (not visible from this environment)</li>
+      <li>Full 106-URL HTML crawl (egress is restricted to an allow-list in this environment; a bounded 18-URL sample was rendered through a read-only proxy instead)</li>
+    </ul>
+  </div>
+  <h4>Data Limitations &amp; Caveats</h4>
+  <ul>
+    <li>Core Web Vitals were NOT measured (PSI/Lighthouse/CrUX unreachable). The 55/100 performance score is a risk estimate from observed page weight and third-party scripts.</li>
+    <li>No full-site crawl: 18 URLs were rendered through a read-only proxy, out of 106 sitemap URLs. Site-wide counts (e.g. &#x27;three posts&#x27;, &#x27;47 city pages&#x27;) come from parsing sitemap.xml, which is authoritative for published URLs, but per-page body copy was only sampled.</li>
+    <li>Google Search Console, GA4, CrUX and Google Business Profile were not available; indexation coverage, query data and local-pack position are unverified.</li>
+    <li>Backlink metrics are not measured.</li>
+    <li>Mobile screenshots, tap-target and WCAG checks were not performed.</li>
+    <li>Keyword volumes and difficulty are not measured; the keyword table is a SERP-composition prioritisation with null metrics.</li>
+    <li>Search &amp; Entity Grounding Check used a web-search proxy, not live AI assistants.</li>
+  </ul>
+  <p style="color: #6b7280; font-size: 9pt; margin-top: 5mm;">Report generated by Claude SEO for chaseinjurylaw.com, December 10, 2026.</p>
+</div>
+</main>
+<script>
+(function() {
+  "use strict";
+  var toolbar = document.querySelector(".workbench-toolbar");
+  if (!toolbar) return;
+
+  var domainKey = toolbar.getAttribute("data-storage-key") || ("claude-seo:" + (toolbar.getAttribute("data-domain") || "report") + ":default:00000000");
+  var themeKey = domainKey + ":theme";
+  var state = { severity: "all", category: "all", query: "", checked: {} };
+
+  function loadChecked() {
+    try {
+      var raw = window.localStorage.getItem(domainKey);
+      if (raw) {
+        var parsed = JSON.parse(raw);
+        if (parsed && typeof parsed === "object" && !Array.isArray(parsed)) {
+          var clean = {};
+          Object.keys(parsed).forEach(function(k) {
+            if (Object.prototype.hasOwnProperty.call(parsed, k)) {
+              clean[k] = Boolean(parsed[k]);
+            }
+          });
+          state.checked = clean;
+        }
+      }
+    } catch (e) {}
+  }
+
+  function saveChecked() {
+    try {
+      window.localStorage.setItem(domainKey, JSON.stringify(state.checked));
+    } catch (e) {}
+  }
+
+  function isChecked(id) {
+    return Boolean(id) && Object.prototype.hasOwnProperty.call(state.checked, id) && Boolean(state.checked[id]);
+  }
+
+  function sanitizeMarkdownText(text) {
+    return String(text || "").replace(/```/g, "\\`\\`\\`").replace(/[\r\n\u2028\u2029]+/g, " ").trim();
+  }
+
+  function announce(msg) {
+    var el = toolbar.querySelector("[data-wb-status]");
+    if (el) el.textContent = msg;
+  }
+
+  function copyText(text, sourceEl, okMessage, onCopied) {
+    function done() {
+      announce(okMessage || "Copied to clipboard.");
+      if (typeof onCopied === "function") onCopied();
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(done, function() {
+        fallbackCopy(text, sourceEl, done);
+      });
+    } else {
+      fallbackCopy(text, sourceEl, done);
+    }
+  }
+
+  function fallbackCopy(text, sourceEl, onSuccess) {
+    try {
+      var sel = window.getSelection();
+      if (sourceEl && sel) {
+        var range = document.createRange();
+        range.selectNodeContents(sourceEl);
+        sel.removeAllRanges();
+        sel.addRange(range);
+        if (document.execCommand && document.execCommand("copy")) {
+          sel.removeAllRanges();
+          onSuccess();
+          return;
+        }
+        sel.removeAllRanges();
+      }
+      var ta = document.createElement("textarea");
+      ta.value = text;
+      ta.setAttribute("readonly", "");
+      ta.style.position = "fixed";
+      ta.style.opacity = "0";
+      document.body.appendChild(ta);
+      ta.select();
+      var copied = Boolean(document.execCommand && document.execCommand("copy"));
+      document.body.removeChild(ta);
+      if (copied) {
+        onSuccess();
+      } else {
+        announce("Copy unavailable in this browser.");
+      }
+    } catch (e) {
+      announce("Copy unavailable in this browser.");
+    }
+  }
+
+  var findings = Array.prototype.slice.call(document.querySelectorAll(".finding-item"));
+  var checkboxes = Array.prototype.slice.call(document.querySelectorAll(".fix-checkbox"));
+  var categoryBlocks = Array.prototype.slice.call(document.querySelectorAll(".category-block"));
+
+  if (findings.length === 0) {
+    Array.prototype.slice.call(toolbar.querySelectorAll("[data-wb-findings-only]")).forEach(function(el) {
+      el.classList.add("wb-hidden");
+    });
+  }
+  if (checkboxes.length === 0) {
+    Array.prototype.slice.call(toolbar.querySelectorAll("[data-wb-checks-only]")).forEach(function(el) {
+      el.classList.add("wb-hidden");
+    });
+  }
+
+  function updateCounts() {
+    var counts = { all: findings.length, critical: 0, high: 0, medium: 0, low: 0 };
+    findings.forEach(function(item) {
+      var sev = (item.getAttribute("data-severity") || "").toLowerCase();
+      if (Object.prototype.hasOwnProperty.call(counts, sev)) counts[sev] += 1;
+    });
+    Object.keys(counts).forEach(function(key) {
+      var badge = toolbar.querySelector('[data-count-for="' + key + '"]');
+      if (badge) badge.textContent = String(counts[key]);
+    });
+  }
+
+  function updateProgress() {
+    var doneCount = 0;
+    checkboxes.forEach(function(cb) {
+      var id = cb.getAttribute("data-check-id") || "";
+      var isDone = isChecked(id);
+      cb.checked = isDone;
+      if (isDone) doneCount += 1;
+      var host = cb.closest(".finding-item, .action-check-item");
+      if (host) host.classList.toggle("is-resolved", isDone);
+    });
+    var progress = toolbar.querySelector("[data-wb-progress]");
+    if (progress) {
+      progress.textContent = String(doneCount) + " of " + String(checkboxes.length) + " fixes checked";
+    }
+  }
+
+  function applyFilters() {
+    var q = state.query.trim().toLowerCase();
+    var visibleCount = 0;
+    findings.forEach(function(item) {
+      var sev = (item.getAttribute("data-severity") || "").toLowerCase();
+      var cat = (item.getAttribute("data-category") || "").toLowerCase();
+      var text = (item.textContent || "").toLowerCase();
+      var okSev = state.severity === "all" || sev === state.severity;
+      var okCat = state.category === "all" || cat === state.category;
+      var okQuery = !q || text.indexOf(q) !== -1;
+      var matched = okSev && okCat && okQuery;
+      item.classList.toggle("wb-hidden", !matched);
+      if (matched) visibleCount += 1;
+    });
+
+    var isFiltering = state.severity !== "all" || state.category !== "all" || q.length > 0;
+    categoryBlocks.forEach(function(block) {
+      if (!isFiltering) {
+        block.classList.remove("wb-hidden");
+        return;
+      }
+      var catSlug = (block.getAttribute("data-category") || "").toLowerCase();
+      var blockItems = Array.prototype.slice.call(block.querySelectorAll(".finding-item"));
+      var hasVisible = blockItems.some(function(el) {
+        return !el.classList.contains("wb-hidden");
+      });
+      var matchesCatOnly = state.category !== "all" && catSlug === state.category && blockItems.length === 0 && state.severity === "all" && !q;
+      block.classList.toggle("wb-hidden", !(hasVisible || matchesCatOnly));
+    });
+
+    var emptyEl = document.querySelector("[data-wb-empty]");
+    if (emptyEl) {
+      emptyEl.classList.toggle("wb-hidden", !(isFiltering && findings.length > 0 && visibleCount === 0));
+    }
+  }
+
+  document.addEventListener("click", function(event) {
+    var target = event.target;
+    if (!target || !target.closest) return;
+
+    var pill = target.closest("[data-filter-severity]");
+    if (pill) {
+      state.severity = pill.getAttribute("data-filter-severity") || "all";
+      toolbar.querySelectorAll("[data-filter-severity]").forEach(function(btn) {
+        btn.classList.toggle("active", btn === pill);
+      });
+      applyFilters();
+      return;
+    }
+
+    var actionBtn = target.closest("[data-action]");
+    if (!actionBtn) return;
+    var action = actionBtn.getAttribute("data-action");
+
+    if (action === "copy-code") {
+      var card = actionBtn.closest(".fix-card");
+      var codeEl = card ? card.querySelector("pre.code-block code, pre.code-block") : null;
+      if (codeEl) {
+        var defaultLabel = actionBtn.getAttribute("data-default-label") || "Copy Snippet";
+        copyText(codeEl.textContent || "", codeEl, "Code snippet copied.", function() {
+          if (actionBtn._copyTimer) {
+            window.clearTimeout(actionBtn._copyTimer);
+          }
+          actionBtn.textContent = "Copied";
+          actionBtn._copyTimer = window.setTimeout(function() {
+            actionBtn.textContent = defaultLabel;
+            actionBtn._copyTimer = null;
+          }, 1600);
+        });
+      }
+      return;
+    }
+
+    if (action === "copy-remaining") {
+      var lines = ["# Remaining SEO Fixes", ""];
+      checkboxes.forEach(function(cb) {
+        var id = cb.getAttribute("data-check-id") || "";
+        if (isChecked(id)) return;
+        var title = sanitizeMarkdownText(cb.getAttribute("data-title") || "Action item");
+        var sev = sanitizeMarkdownText(cb.getAttribute("data-severity") || "");
+        var cat = sanitizeMarkdownText(cb.getAttribute("data-category-label") || "");
+        var prefix = sev ? "[" + sev.toUpperCase() + "] " : "";
+        var suffix = cat ? " (" + cat + ")" : "";
+        lines.push("- [ ] " + prefix + title + suffix);
+      });
+      if (lines.length === 2) lines.push("All tracked items are checked off.");
+      copyText(lines.join("\n"), null, "Remaining items copied as Markdown.");
+      return;
+    }
+
+    if (action === "toggle-theme") {
+      var root = document.documentElement;
+      var current = root.getAttribute("data-theme");
+      var isDark = current === "dark" || (!current && window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches);
+      var next = isDark ? "light" : "dark";
+      root.setAttribute("data-theme", next);
+      try { window.localStorage.setItem(themeKey, next); } catch (e) {}
+      announce("Switched to " + next + " theme.");
+      return;
+    }
+
+    if (action === "print-pdf") {
+      window.print();
+    }
+  });
+
+  document.addEventListener("change", function(event) {
+    var target = event.target;
+    if (!target) return;
+    if (target.matches && target.matches("[data-filter-category]")) {
+      state.category = target.value || "all";
+      applyFilters();
+      return;
+    }
+    if (target.classList && target.classList.contains("fix-checkbox")) {
+      var id = target.getAttribute("data-check-id") || "";
+      if (id) {
+        state.checked[id] = Boolean(target.checked);
+        saveChecked();
+        updateProgress();
+      }
+    }
+  });
+
+  document.addEventListener("input", function(event) {
+    var target = event.target;
+    if (target && target.matches && target.matches("[data-filter-search]")) {
+      state.query = target.value || "";
+      applyFilters();
+    }
+  });
+
+  try {
+    var savedTheme = window.localStorage.getItem(themeKey);
+    if (savedTheme === "dark" || savedTheme === "light") {
+      document.documentElement.setAttribute("data-theme", savedTheme);
+    }
+  } catch (e) {}
+
+  loadChecked();
+  updateCounts();
+  updateProgress();
+  applyFilters();
+})();
+</script>
+</body>
+</html>

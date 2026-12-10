@@ -1,0 +1,45 @@
+{
+  "collected": "2026-12-10",
+  "method": "fetch_page -> https://api.microlink.io (data rules), https://api.hackertarget.com/httpheaders",
+  "homepage_http": {
+    "status": 200,
+    "server": "Squarespace",
+    "content_encoding": "gzip",
+    "content_length_header_bytes": 144596,
+    "strict_transport_security": "max-age=15552000",
+    "x_content_type_options": "nosniff",
+    "x_frame_options": "SAMEORIGIN, SAMEORIGIN",
+    "expires": "Thu, 01 Jan 1970 00:00:00 GMT",
+    "missing": ["Content-Security-Policy", "Referrer-Policy", "Permissions-Policy", "X-XSS-Protection (deprecated, N/A)"]
+  },
+  "redirects": {
+    "https://chaseinjurylaw.com/": "301 -> https://www.chaseinjurylaw.com/",
+    "http://www.chaseinjurylaw.com/": "301 -> https://www.chaseinjurylaw.com/ (Squarespace)"
+  },
+  "homepage_head": {
+    "title": "Chase Injury Law | Florida Workers\u2019 Compensation Attorney ",
+    "title_length_raw_visible": 54,
+    "meta_description": "Chase Injury Law is a Florida workers\u2019 compensation law firm dedicated to helping injured workers secure medical care, lost wages, and full benefits. If your claim has been denied or delayed, we provide clear guidance and aggressive representation to protect your rights.",
+    "meta_description_length": 258,
+    "canonical": "https://www.chaseinjurylaw.com/",
+    "meta_robots": null,
+    "html_lang": "en",
+    "jsonld": [
+      {
+        "@context": "http://schema.org",
+        "@type": "WebSite",
+        "url": "https://www.chaseinjurylaw.com",
+        "name": "Chase Injury Law",
+        "description": "",
+        "image": "//images.squarespace-cdn.com/content/v1/69fca55261473374e2b58047/5176fc9b-8969-441f-9f94-d0bf848a51b1/ChatGPT+Image+May+23%2C+2026%2C+01_56_41+PM.png"
+      }
+    ],
+    "og_image": {
+      "url": "http://static1.squarespace.com/static/69fca55261473374e2b58047/t/6a11a41c3e63c76bd43057ad/1779541020200/ChatGPT+Image+May+23%2C+2026%2C+01_56_41+PM.png?format=1500w",
+      "bytes": 733444,
+      "dimensions": "1881x836"
+    }
+  },
+  "404": {"status": 404, "type": "Squarespace default 404"},
+  "llms_txt": {"status": "absent (fetch of /llms.txt fails; not present in robots or site files)"}
+}

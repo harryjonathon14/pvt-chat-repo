@@ -1,0 +1,57 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LegalService",
+  "@id": "https://www.chaseinjurylaw.com/#legalservice",
+  "name": "Chase Injury Law",
+  "alternateName": ["Chase Injury Law, P.A.", "Michelle Chase, Esq - Chase Injury Law"],
+  "description": "Florida workers' compensation law firm representing injured workers in denied claims, delayed medical care, stopped wage checks and return-to-work disputes.",
+  "url": "https://www.chaseinjurylaw.com/",
+  "image": "https://images.squarespace-cdn.com/content/v1/69fca55261473374e2b58047/5176fc9b-8969-441f-9f94-d0bf848a51b1/ChatGPT+Image+May+23%2C+2026%2C+01_56_41+PM.png",
+  "logo": "https://images.squarespace-cdn.com/content/v1/69fca55261473374e2b58047/5176fc9b-8969-441f-9f94-d0bf848a51b1/ChatGPT+Image+May+23%2C+2026%2C+01_56_41+PM.png",
+  "telephone": "+1-954-688-4858",
+  "email": "info@chaseinjurylaw.com",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "2335 E Atlantic Blvd, Suite 200",
+    "addressLocality": "Pompano Beach",
+    "addressRegion": "FL",
+    "postalCode": "33062-5244",
+    "addressCountry": "US"
+  },
+  "areaServed": [
+    { "@type": "State", "name": "Florida" },
+    { "@type": "City", "name": "Pompano Beach" },
+    { "@type": "City", "name": "Fort Lauderdale" },
+    { "@type": "City", "name": "Boca Raton" },
+    { "@type": "City", "name": "West Palm Beach" },
+    { "@type": "City", "name": "Miami" },
+    { "@type": "City", "name": "Orlando" },
+    { "@type": "City", "name": "Tampa" }
+  ],
+  "knowsAbout": [
+    "Florida workers' compensation",
+    "Denied workers' compensation claims",
+    "Temporary total disability benefits",
+    "Temporary partial disability benefits",
+    "Maximum medical improvement disputes",
+    "Petition for Benefits (Florida Statutes 440.192)",
+    "Workers' compensation settlements",
+    "One-time change of authorized physician"
+  ],
+  "founder": { "@id": "https://www.chaseinjurylaw.com/#michelle-chase" },
+  "sameAs": [
+    "https://www.floridabar.org/mybarprofile/124426",
+    "https://www.justia.com/lawyers/workers-compensation/florida/pompano-beach",
+    "https://www.yelp.com/search?find_desc=Workers+Compensation+Attorney&find_loc=Pompano+Beach%2C+FL"
+  ],
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Workers' compensation representation",
+    "itemListElement": [
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Denied workers' compensation claim representation" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Delayed medical treatment and authorization disputes" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Stopped or underpaid wage benefit claims" } },
+      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Workers' compensation settlement negotiation and mediation" } }
+    ]
+  }
+}

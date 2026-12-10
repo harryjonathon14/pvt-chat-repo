@@ -1,0 +1,71 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "@id": "https://www.chaseinjurylaw.com/workers-comp-faq#faq",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How long do I have to report a work injury in Florida?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "In Florida, an injured worker generally has 30 days to report a workplace injury to the employer. Late reporting can create additional issues in the claim, so report the injury as soon as possible and keep proof of when and how you reported it."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I choose my own workers' comp doctor in Florida?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "In most Florida workers' compensation cases the insurance carrier controls the authorized treating physician. Treating outside the workers' compensation system without authorization can create authorization and payment problems, so it is worth getting advice before making that decision."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is a one-time change of doctor in a Florida workers' comp case?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Florida law gives an injured worker a limited right to request one change of authorized physician during a claim. Because the right generally can be used only once and there are rules and deadlines for how the insurer must respond, the timing of a written request can matter."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What should I do if my workers' comp checks stop?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A stopped check can involve the medical work status, a return to work, post-injury earnings, maximum medical improvement, or a dispute about whether compensation is still owed. A missing payment does not automatically mean the claim is over; the reason for the interruption matters."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What if my workers' comp adjuster stops responding?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "An adjuster not returning calls or emails does not by itself mean the claim is closed. The more important question is whether medical care, wage benefits, or another benefit has stalled, and whether the issue can be moved into Florida's formal workers' compensation process through a Petition for Benefits."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does a preexisting condition bar a Florida workers' comp claim?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Not automatically. When a work injury combines with a preexisting condition, Florida law generally requires the work injury to be more than 50 percent responsible for the disability or need for treatment compared with all other causes combined. That is the major contributing cause standard, and medical evidence is required."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "My doctor placed me at maximum medical improvement but I am still in pain. Is my case over?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Not necessarily. Maximum medical improvement does not always mean medical treatment ends, although it can affect wage benefits and other rights. If the medical opinion does not match your condition or restrictions, the available medical evidence and your options should be reviewed."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can Chase Injury Law help if I live in a different Florida city than the one where I was hurt?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Chase Injury Law represents injured workers throughout Florida. Living in a different city from where the accident happened does not by itself prevent a workers' compensation claim, and many case steps can be handled by phone, email, video, and electronic documents."
+      }
+    }
+  ]
+}
