@@ -1,0 +1,412 @@
+{
+  "meta": {
+    "domain": "dermatica.co.uk",
+    "url": "https://www.dermatica.co.uk/",
+    "audit_date": "2026-12-10",
+    "pages_crawled": 0,
+    "html_pages": 7,
+    "pages_sampled_manually": 7,
+    "sitemap_urls": 42,
+    "sitemap_urls_note": "42 entries observed across four accessible child sitemaps; not deduplicated. Fifth child (SkinLab posts) could not be fetched.",
+    "data_sources": [
+      "Arena fetch_page rendered-text page samples",
+      "Arena fetch_page robots.txt and sitemap index/children",
+      "WebSearch (qualitative discovery proxy)",
+      "Claude SEO full-audit methodology"
+    ],
+    "unavailable": [
+      "Full internal crawl",
+      "Raw HTML and response headers",
+      "TLS/redirect verification",
+      "Google Search Console",
+      "GA4",
+      "CrUX field data",
+      "PageSpeed Insights / Lighthouse / Playwright",
+      "DataForSEO / paid keyword metrics",
+      "Backlink metrics",
+      "Structured data validation",
+      "Full sitemap inventory (SkinLab sitemap fetch failed)",
+      "AI crawler / agentic browsing audit"
+    ]
+  },
+  "summary": {
+    "health_score": 69.73,
+    "score_label": "Provisional visible-surface rubric score; not measured ranking, traffic, or technical health",
+    "business_type": "UK e-commerce and online dermatology service; personalised prescription skincare plus standalone skincare products and educational content",
+    "top_findings": [
+      "High: Build evidence-led first-party comparison and decision content for Dermatica vs Skin + Me and other UK personalised-prescription services.",
+      "High: Validate production technical signals with a raw-source crawl, header/redirect checks, rendered/raw parity, schema and field performance; these remain unmeasured.",
+      "Medium: Make clinical evidence, named review, suitability, safety and treatment timelines clear at the point claims are made.",
+      "Medium: Visually verify price/offer semantics and UK/US market switching; extracted text cannot preserve price styling or interaction context."
+    ],
+    "quick_wins": [
+      "Visually verify intro price, renewal price, cadence, delivery and cancellation terms next to consultation CTAs.",
+      "Add a clinician-approved FAQ block covering assessment, suitability, expected timelines and escalation/support.",
+      "Prepare metadata recommendations and confirm actual source title/description/canonical before deployment.",
+      "Check sitemap children and compare all intended canonical/indexable URLs against the site crawl and GSC."
+    ]
+  },
+  "categories": [
+    {
+      "name": "Technical SEO",
+      "score": 80,
+      "weight": 22,
+      "what_works": [
+        "robots.txt was retrievable and declares the sitemap index.",
+        "The sitemap index lists five child sitemaps; four child files returned 42 URL entries in total (not deduplicated)."
+      ],
+      "findings": [
+        {
+          "title": "Complete and validate the sitemap inventory and run a bounded crawl",
+          "severity": "Medium",
+          "description": "The SkinLab post sitemap could not be fetched and no full internal crawl was run. This is a coverage gap, not evidence that the map is broken or pages are missing.",
+          "recommendation": "Fetch and validate each child sitemap, crawl the site respecting robots.txt, and reconcile sitemap URLs with canonical, indexable, successful internal pages and GSC coverage.",
+          "effort": "Medium",
+          "surface": "Codebase/CMS",
+          "verify_check": "Confirm every intended canonical/indexable URL is in the appropriate sitemap, returns a successful response, has no noindex directive, and is internally discoverable; investigate stale, redirected and duplicate entries."
+        },
+        {
+          "title": "Verify raw/rendered SEO parity on high-value templates",
+          "severity": "Medium",
+          "description": "Rendered-text samples do not expose response status, canonical, robots directives, structured data, or whether primary text is injected only after JavaScript.",
+          "recommendation": "Inspect raw and rendered HTML for homepage, treatment hubs, treatment pages, ingredients, product pages and SkinLab articles; confirm title, canonical, robots and primary content match.",
+          "effort": "Medium",
+          "surface": "Codebase/CMS",
+          "verify_check": "Compare raw HTML and rendered DOM for canonical, title, meta robots, H1 and main content; verify key text is available without requiring user interaction."
+        },
+        {
+          "title": "Confirm market URL and indexation consistency",
+          "severity": "Low",
+          "description": "The Meet the Team navigation exposes United Kingdom and United States market options, while search-exposed UK copy says UK customers are supported. A market selector alone does not establish an hreflang or duplication defect.",
+          "recommendation": "Review market switch behavior, regional URL mapping, canonicals and hreflang (if applicable), and ensure UK pages show UK eligibility and offer terms.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "Test the selector and inspect each market URL for correct canonical/hreflang, country-specific content and no accidental duplicate indexation."
+        }
+      ]
+    },
+    {
+      "name": "Content Quality",
+      "score": 76,
+      "weight": 23,
+      "what_works": [
+        "About and team pages describe the service and expose practitioner profiles and credentials.",
+        "Treatment and ingredient sections cover several distinct skin concerns and active ingredients.",
+        "The sampled Retinal product page includes ingredients, usage guidance, cautions and a user-trial qualification."
+      ],
+      "findings": [
+        {
+          "title": "Connect clinical and efficacy claims to nearby verifiable evidence",
+          "severity": "High",
+          "description": "The site gives health-related guidance and treatment/effect claims. The sampled Retinal page discloses a 54-respondent user trial; this audit could not inspect the underlying study or validate every claim across the site.",
+          "recommendation": "Show a qualified reviewer and review date, cite appropriate evidence near material efficacy/safety claims, and distinguish clinical evidence, user reports and marketing statements. Provide study methodology and limitations when citing user trials.",
+          "effort": "Medium",
+          "surface": "Codebase/CMS",
+          "verify_check": "Sample 10 high-traffic health pages; confirm each material claim has a relevant citation or qualified attribution and that the source supports the stated outcome and population."
+        },
+        {
+          "title": "Standardize suitability, side-effect and escalation guidance",
+          "severity": "Medium",
+          "description": "Some sampled pages include retinoid cautions and usage guidance, but this limited sample cannot confirm a consistent, prominent safety and escalation pattern across treatment, product and consultation pages.",
+          "recommendation": "Have the clinical team approve a reusable suitability, contraindication, expected-side-effect and contact/escalation block, then place it at relevant treatment and product decision points.",
+          "effort": "Medium",
+          "surface": "Codebase/CMS",
+          "verify_check": "Confirm the approved block is present and linked from each relevant entry page and that copy aligns with current clinical advice."
+        },
+        {
+          "title": "Qualify outcome timelines consistently by skin concern",
+          "severity": "Medium",
+          "description": "The homepage headline says results from six weeks, while other site content describes variable, condition-dependent timelines. This can be consistent if the headline is qualified in context, but the relationship was not established from sampled text.",
+          "recommendation": "Place a clear variability qualifier near headline timelines and provide condition-specific ranges, caveats and review points with clinical sign-off.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "Check timeline language across homepage, treatment pages, FAQs and product content; ensure no result is presented as guaranteed."
+        }
+      ]
+    },
+    {
+      "name": "On-Page SEO",
+      "score": 72,
+      "weight": 20,
+      "what_works": [
+        "Sitemap and navigation expose dedicated treatment, ingredient, product, company, team and SkinLab sections.",
+        "The sampled page titles communicate topic and brand."
+      ],
+      "findings": [
+        {
+          "title": "Publish a balanced first-party comparison and choice guide",
+          "severity": "High",
+          "description": "WebSearch surfaced third-party comparisons for Dermatica vs Skin + Me and other UK personalised-prescription services; the sampled sitemap does not list a first-party comparison page.",
+          "recommendation": "Create and internally link a maintained comparison guide covering consultation and clinical review, treatment format, delivery cadence, ongoing price, support, cancellation and suitability. Date and source competitor facts; avoid unsupported superiority claims.",
+          "effort": "Medium",
+          "surface": "Codebase/CMS",
+          "verify_check": "Confirm the page is indexable, internally linked from pricing/how-it-works and relevant FAQs, answers comparison intent, and gains non-brand GSC impressions."
+        },
+        {
+          "title": "Make trial and recurring subscription terms unambiguous beside primary CTAs",
+          "severity": "Medium",
+          "description": "Rendered text repeatedly exposes the pair £24.99 and £2.90 without preserving visual labels or strike-through order. This may be an extraction artifact and must be visually checked before treating it as a user-facing defect.",
+          "recommendation": "Visually and accessibly label introductory price, standard renewal, billing cadence, delivery charges, eligibility and pause/cancel terms next to consultation CTAs.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "Review desktop/mobile rendering and screen-reader reading order; compare every displayed term with checkout and current terms."
+        },
+        {
+          "title": "Strengthen treatment-to-ingredient-to-consultation pathways",
+          "severity": "Medium",
+          "description": "Treatment and ingredient hubs expose related topics and links. The sample does not establish whether each page consistently answers assessment, likely treatment path, safety and next-step questions.",
+          "recommendation": "Use a consistent answer structure with clinically reviewed overview, suitability, ingredients at a high level, expected timeline, safety links and an appropriate consultation CTA.",
+          "effort": "Medium",
+          "surface": "Codebase/CMS",
+          "verify_check": "Review each treatment landing against the answer structure and verify relevant contextual links work and do not imply a prescription before assessment."
+        },
+        {
+          "title": "Audit exact meta descriptions and canonical tags before rewriting metadata",
+          "severity": "Low",
+          "description": "Rendered page titles were available, but exact title-tag source, meta descriptions, length, duplication and canonical directives were not.",
+          "recommendation": "Inspect source tags across page templates, then prioritize concise, intent-specific metadata using the attached candidate recommendations as drafts only.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "Export title, description and canonical for key URL templates; check duplicates, truncation and alignment with visible page content."
+        }
+      ]
+    },
+    {
+      "name": "Schema / Structured Data",
+      "score": 50,
+      "weight": 10,
+      "what_works": [
+        "Visible pages identify the brand, product, treatment, article and practitioner concepts needed for carefully scoped entity markup."
+      ],
+      "findings": [
+        {
+          "title": "Inspect and validate structured data from raw HTML before changing markup",
+          "severity": "Medium",
+          "description": "The rendered-text source did not expose JSON-LD, Microdata or RDFa. Markup absence, validity and rich-result eligibility therefore remain unknown.",
+          "recommendation": "Inspect raw page source and validate appropriate Organization/WebSite, BreadcrumbList, Article/author and retail Product markup against visible, current facts. Do not label prescription treatment pages as ordinary retail products; do not add review aggregates unless eligible and supported by visible first-party content.",
+          "effort": "Medium",
+          "surface": "Codebase/CMS",
+          "verify_check": "Run Schema.org validation and Google's Rich Results Test on representative templates; reconcile every property, price, availability, author and review value with visible page content."
+        }
+      ]
+    },
+    {
+      "name": "Performance (CWV)",
+      "score": 50,
+      "weight": 10,
+      "what_works": [
+        "No positive or negative field performance conclusion is made because no PSI, Lighthouse or CrUX measurement was collected."
+      ],
+      "findings": [
+        {
+          "title": "Measure mobile and desktop Core Web Vitals on representative templates",
+          "severity": "Medium",
+          "description": "LCP, INP and CLS are unmeasured. The pages expose large hero, product and before/after imagery plus review widgets, but their performance impact is unknown.",
+          "recommendation": "Run PageSpeed Insights/Lighthouse on homepage, treatment hub, a treatment landing, one product PDP and SkinLab article; obtain CrUX/GSC field data where available. Record LCP, INP and CLS and optimize only after identifying bottlenecks.",
+          "effort": "Medium",
+          "surface": "Codebase/CMS",
+          "verify_check": "At the 75th percentile, target LCP ≤2.5s, INP ≤200ms and CLS ≤0.1; re-test after changes and check field data separately from lab results."
+        },
+        {
+          "title": "Check hero image priority, dimensions and layout stability",
+          "severity": "Low",
+          "description": "The sampled pages reference multiple hero and product images; image discovery does not reveal loading priority, intrinsic dimensions or delivered file sizes.",
+          "recommendation": "Inspect the likely LCP image, responsive source selection, width/height, compression and lazy-loading behavior. Avoid lazy-loading a true above-the-fold LCP image and reserve layout space.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "Use a mobile network waterfall and Lighthouse trace to confirm correct responsive asset, no avoidable layout shift and no oversized above-fold image."
+        }
+      ]
+    },
+    {
+      "name": "AI Search Readiness",
+      "score": 65,
+      "weight": 10,
+      "what_works": [
+        "WebSearch spot checks returned first-party Dermatica homepage, treatment/ingredient and SkinLab content for relevant branded/category queries.",
+        "About and team pages expose a consistent brand name, founder and clinician profiles."
+      ],
+      "findings": [
+        {
+          "title": "Verify AI crawler policy, llms.txt status and agentic accessibility",
+          "severity": "Medium",
+          "description": "The llms.txt and AI manifest paths could not be fetched; this does not establish that they are missing. No crawler-specific robots assessment, browser-based accessibility-tree test or Lighthouse Agentic Browsing run was available.",
+          "recommendation": "Check robots.txt for relevant search and assistant crawlers, verify whether llms.txt is intentionally published, and run a read-only agentic/accessibility audit on representative public pages. Keep policy aligned with the brand's visibility and privacy preferences.",
+          "effort": "Medium",
+          "surface": "Codebase/CMS",
+          "verify_check": "Record HTTP status and content for discovery files; review bot directives; test whether a browser agent can find the core proposition, price, eligibility, safety and consultation action without interaction traps."
+        },
+        {
+          "title": "Maintain consistent evidence-backed brand and service facts across search surfaces",
+          "severity": "Low",
+          "description": "The sampled first-party pages and WebSearch results consistently use Dermatica, but legal/dispensing entity, market boundaries, official social profile set and off-site fact alignment were not fully verified.",
+          "recommendation": "Maintain an approved entity fact sheet and reconcile first-party about/team/contact pages, official profiles, review profiles and any sameAs/schema values against it.",
+          "effort": "Low",
+          "surface": "Off-Site Accounts",
+          "verify_check": "Review the approved brand name, business/legal entities, country served, founder and clinician facts against current official records; correct stale third-party profiles where controlled."
+        }
+      ]
+    },
+    {
+      "name": "Images",
+      "score": 75,
+      "weight": 5,
+      "what_works": [
+        "Rendered text exposed descriptive labels for homepage, clinician, product, illustration and before/after images.",
+        "Some sitemap-linked imagery uses WebP or mobile-specific variants."
+      ],
+      "findings": [
+        {
+          "title": "Audit alt text and responsive image delivery on key templates",
+          "severity": "Medium",
+          "description": "Text-extractor image descriptions do not establish actual alt attributes, source sizing, compression, accessibility or loading behavior.",
+          "recommendation": "Review hero, clinician, PDP and before/after image implementations. Use concise contextual alt for informative images, empty alt for decorative assets, responsive sources and reserved dimensions; do not encode unsubstantiated outcomes in alt text.",
+          "effort": "Medium",
+          "surface": "Codebase/CMS",
+          "verify_check": "Inspect DOM alt/srcset/sizes/width/height, test with a screen reader and measure mobile image bytes and layout shift."
+        },
+        {
+          "title": "Keep before-and-after proof contextual and qualified",
+          "severity": "Low",
+          "description": "The homepage/treatment sample presents named journeys with skin goal and duration; representativeness and outcome variability were not visible in the extracted sample.",
+          "recommendation": "Keep goal and duration adjacent, provide an appropriate variability/context statement and preserve consent and clinical/legal review for each case.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "Confirm every result card includes relevant context and does not imply a typical or guaranteed outcome unless supported by representative evidence."
+        }
+      ]
+    }
+  ],
+  "keyword_opportunities": {
+    "data_source": "WebSearch (zero-paid-tool qualitative discovery fallback)",
+    "note": "Editorial shortlist derived from observed site sections and search-result inspection. Search volume, difficulty scores and current positions are unmeasured and left null.",
+    "items": [
+      {"keyword":"personalised skincare UK","cluster":"Brand / service","intent":"Commercial","est_difficulty":"High (SERP-inferred)","opportunity":"High","search_volume":null,"difficulty_score":null,"current_position":null,"current_ranking":"Not measured (no rank-tracking)","serp_features":[],"recommended_action":"Clarify service, assessment and recurring price in metadata and above-the-fold content.","target_url":"https://www.dermatica.co.uk/"},
+      {"keyword":"online dermatologist skincare UK","cluster":"Service / consultation","intent":"Commercial","est_difficulty":"High (SERP-inferred)","opportunity":"High","search_volume":null,"difficulty_score":null,"current_position":null,"current_ranking":"Not measured (no rank-tracking)","serp_features":[],"recommended_action":"Explain clinician review, eligibility and process before consultation CTA.","target_url":"https://www.dermatica.co.uk/how-it-works"},
+      {"keyword":"prescription skincare online UK","cluster":"Service / prescription","intent":"Commercial","est_difficulty":"High (SERP-inferred)","opportunity":"High","search_volume":null,"difficulty_score":null,"current_position":null,"current_ranking":"Not measured (no rank-tracking)","serp_features":[],"recommended_action":"Strengthen service explainer and safety/assessment path.","target_url":"https://www.dermatica.co.uk/treatments"},
+      {"keyword":"Dermatica vs Skin + Me","cluster":"Comparison","intent":"Commercial","est_difficulty":"Medium (SERP-inferred)","opportunity":"High","search_volume":null,"difficulty_score":null,"current_position":null,"current_ranking":"Not measured (no rank-tracking)","serp_features":[],"recommended_action":"Create balanced, dated and sourced first-party comparison guide.","target_url":"https://www.dermatica.co.uk/skinlab/"},
+      {"keyword":"Dermatica vs Klira","cluster":"Comparison","intent":"Commercial","est_difficulty":"Medium (SERP-inferred)","opportunity":"Medium","search_volume":null,"difficulty_score":null,"current_position":null,"current_ranking":"Not measured (no rank-tracking)","serp_features":[],"recommended_action":"Build a factual service-model comparison with legal/clinical review.","target_url":"https://www.dermatica.co.uk/skinlab/"},
+      {"keyword":"Dermatica reviews","cluster":"Brand / trust","intent":"Navigational","est_difficulty":"High (SERP-inferred)","opportunity":"High","search_volume":null,"difficulty_score":null,"current_position":null,"current_ranking":"Not measured (no rank-tracking)","serp_features":[],"recommended_action":"Improve links to reviews and explain review sourcing/verification.","target_url":"https://www.dermatica.co.uk/reviews"},
+      {"keyword":"online acne treatment UK dermatologist","cluster":"Acne","intent":"Commercial","est_difficulty":"High (SERP-inferred)","opportunity":"High","search_volume":null,"difficulty_score":null,"current_position":null,"current_ranking":"Not measured (no rank-tracking)","serp_features":[],"recommended_action":"Clarify eligibility, assessment, treatment options and realistic timelines.","target_url":"https://www.dermatica.co.uk/treatments/acne"},
+      {"keyword":"online rosacea treatment UK","cluster":"Rosacea","intent":"Commercial","est_difficulty":"Medium (SERP-inferred)","opportunity":"Medium","search_volume":null,"difficulty_score":null,"current_position":null,"current_ranking":"Not measured (no rank-tracking)","serp_features":[],"recommended_action":"Add clinician-reviewed suitability and escalation guidance.","target_url":"https://www.dermatica.co.uk/treatments/rosacea"},
+      {"keyword":"online melasma treatment UK","cluster":"Melasma","intent":"Commercial","est_difficulty":"Medium (SERP-inferred)","opportunity":"Medium","search_volume":null,"difficulty_score":null,"current_position":null,"current_ranking":"Not measured (no rank-tracking)","serp_features":[],"recommended_action":"Explain assessment, safety, pregnancy cautions and condition-specific expectations.","target_url":"https://www.dermatica.co.uk/treatments/melasma"},
+      {"keyword":"hyperpigmentation treatment UK","cluster":"Pigmentation","intent":"Commercial","est_difficulty":"High (SERP-inferred)","opportunity":"High","search_volume":null,"difficulty_score":null,"current_position":null,"current_ranking":"Not measured (no rank-tracking)","serp_features":[],"recommended_action":"Distinguish concern types and route to clinician assessment.","target_url":"https://www.dermatica.co.uk/treatments/hyperpigmentation"},
+      {"keyword":"acne scars treatment UK","cluster":"Acne scars","intent":"Commercial","est_difficulty":"Medium (SERP-inferred)","opportunity":"Medium","search_volume":null,"difficulty_score":null,"current_position":null,"current_ranking":"Not measured (no rank-tracking)","serp_features":[],"recommended_action":"Differentiate pigmentation marks from textural scarring and explain realistic scope.","target_url":"https://www.dermatica.co.uk/treatments/acne-scars"},
+      {"keyword":"tretinoin online prescription UK","cluster":"Ingredient / prescription","intent":"Commercial","est_difficulty":"High (SERP-inferred)","opportunity":"High","search_volume":null,"difficulty_score":null,"current_position":null,"current_ranking":"Not measured (no rank-tracking)","serp_features":[],"recommended_action":"Explain prescription assessment and safety boundaries clearly.","target_url":"https://www.dermatica.co.uk/ingredients/tretinoin"},
+      {"keyword":"adapalene for acne UK","cluster":"Ingredient / acne","intent":"Informational","est_difficulty":"Medium (SERP-inferred)","opportunity":"Medium","search_volume":null,"difficulty_score":null,"current_position":null,"current_ranking":"Not measured (no rank-tracking)","serp_features":[],"recommended_action":"Strengthen evidence-backed ingredient explainer and clinician-assessment context.","target_url":"https://www.dermatica.co.uk/ingredients/adapalene"},
+      {"keyword":"retinal vs retinol UK","cluster":"Retinoids / education","intent":"Informational","est_difficulty":"High (SERP-inferred)","opportunity":"Medium","search_volume":null,"difficulty_score":null,"current_position":null,"current_ranking":"Not measured (no rank-tracking)","serp_features":[],"recommended_action":"Maintain evidence-backed comparison and link appropriate product options.","target_url":"https://www.dermatica.co.uk/skinlab/retinol-vs-retinal-key-differences-explained/"},
+      {"keyword":"retinal vs tretinoin","cluster":"Retinoids / education","intent":"Informational","est_difficulty":"Medium (SERP-inferred)","opportunity":"Medium","search_volume":null,"difficulty_score":null,"current_position":null,"current_ranking":"Not measured (no rank-tracking)","serp_features":[],"recommended_action":"Explain OTC versus prescription status, use and assessment requirements.","target_url":"https://www.dermatica.co.uk/skinlab/"},
+      {"keyword":"how long does tretinoin take to work","cluster":"Retinoids / expectations","intent":"Informational","est_difficulty":"High (SERP-inferred)","opportunity":"High","search_volume":null,"difficulty_score":null,"current_position":null,"current_ranking":"Not measured (no rank-tracking)","serp_features":[],"recommended_action":"Provide condition-specific timelines, variability and follow-up guidance.","target_url":"https://www.dermatica.co.uk/skinlab/the-complete-guide-to-tretinoin/"},
+      {"keyword":"tretinoin side effects and irritation","cluster":"Retinoids / safety","intent":"Informational","est_difficulty":"High (SERP-inferred)","opportunity":"High","search_volume":null,"difficulty_score":null,"current_position":null,"current_ranking":"Not measured (no rank-tracking)","serp_features":[],"recommended_action":"Ensure safety guidance is reviewed, actionable and linked to support/escalation.","target_url":"https://www.dermatica.co.uk/skinlab/where-to-apply-tretinoin/"},
+      {"keyword":"can you use tretinoin while pregnant or breastfeeding","cluster":"Retinoids / safety","intent":"Informational","est_difficulty":"Medium (SERP-inferred)","opportunity":"High","search_volume":null,"difficulty_score":null,"current_position":null,"current_ranking":"Not measured (no rank-tracking)","serp_features":[],"recommended_action":"Maintain a short, consistent, clinician-reviewed answer across retinoid entry points.","target_url":"https://www.dermatica.co.uk/ingredients/tretinoin"},
+      {"keyword":"Dermatica subscription cost and cancellation","cluster":"Pricing / subscription","intent":"Transactional","est_difficulty":"Medium (SERP-inferred)","opportunity":"High","search_volume":null,"difficulty_score":null,"current_position":null,"current_ranking":"Not measured (no rank-tracking)","serp_features":[],"recommended_action":"State exact current offer, recurring cadence, renewal and cancellation steps together.","target_url":"https://www.dermatica.co.uk/pricing"},
+      {"keyword":"skincare routine for retinoids","cluster":"Routine / education","intent":"Informational","est_difficulty":"High (SERP-inferred)","opportunity":"Medium","search_volume":null,"difficulty_score":null,"current_position":null,"current_ranking":"Not measured (no rank-tracking)","serp_features":[],"recommended_action":"Publish clinician-reviewed routine guidance with sunscreen and interaction cautions.","target_url":"https://www.dermatica.co.uk/skinlab/"}
+    ]
+  },
+  "paa_and_questions": {
+    "data_source": "Question-mining fallback (live Google PAA box hidden in WebSearch)",
+    "items": [
+      {"question":"How does an online skincare consultation work?","source_type":"inferred_question","intent":"Commercial","funnel_stage":"MOFU","answered_on_site":true,"target_url":"https://www.dermatica.co.uk/how-it-works","serp_format":"Short step-by-step answer"},
+      {"question":"How much does Dermatica cost after the first month?","source_type":"inferred_question","intent":"Transactional","funnel_stage":"BOFU","answered_on_site":false,"target_url":"https://www.dermatica.co.uk/pricing","serp_format":"Pricing table and billing FAQ"},
+      {"question":"How long does a personalised treatment take to work?","source_type":"inferred_question","intent":"Informational","funnel_stage":"MOFU","answered_on_site":true,"target_url":"https://www.dermatica.co.uk/treatments","serp_format":"Condition-specific timeline answer"},
+      {"question":"Is tretinoin safe during pregnancy or breastfeeding?","source_type":"inferred_question","intent":"Informational","funnel_stage":"MOFU","answered_on_site":true,"target_url":"https://www.dermatica.co.uk/ingredients/tretinoin","serp_format":"Clinician-reviewed safety answer"},
+      {"question":"Can I pause, change or cancel my subscription?","source_type":"inferred_question","intent":"Transactional","funnel_stage":"BOFU","answered_on_site":true,"target_url":"https://www.dermatica.co.uk/pricing","serp_format":"Plain-language subscription FAQ"},
+      {"question":"Who reviews my photos and what happens if treatment is unsuitable?","source_type":"inferred_question","intent":"Commercial","funnel_stage":"MOFU","answered_on_site":true,"target_url":"https://www.dermatica.co.uk/how-it-works","serp_format":"Assessment process and eligibility answer"},
+      {"question":"What is the difference between Dermatica and Skin + Me?","source_type":"inferred_question","intent":"Commercial","funnel_stage":"BOFU","answered_on_site":false,"target_url":"https://www.dermatica.co.uk/skinlab/","serp_format":"Balanced comparison table"}
+    ]
+  },
+  "competitor_comparison": {
+    "selection_method": "WebSearch discovery for UK personalised-prescription skincare and comparison terms; directional snapshot, not a full SERP-overlap study.",
+    "competitors": ["skinandme.com", "klira.skin"],
+    "dimensions": [
+      {"dimension":"Search-visible service framing","your_site":"Personalised skincare with treatment, ingredients and consultation content","competitors":"Skin + Me presents dermatologist-designed personalised treatment; Klira presents a bespoke prescription formula and dermatology-led model","winner":"Not scored; each has different positioning"},
+      {"dimension":"First-party comparison content","your_site":"No first-party comparison page found in the sampled sitemap","competitors":"Third-party comparison pages surfaced for these brands","winner":"Competitor/third-party pages currently answer comparison intent"},
+      {"dimension":"Service and clinical authority","your_site":"About page and named practitioner profiles with credentials observed","competitors":"Search results expose dermatologist-led service descriptions; details not fully audited","winner":"Not scored"}
+    ]
+  },
+  "content_gaps": [
+    {"topic":"Dermatica vs Skin + Me / Klira","gap_type":"Missing comparison","funnel_stage":"BOFU","why_it_matters":"Third-party comparison pages surfaced for UK personalised prescription skincare searches; a fair first-party decision resource can meet high-intent evaluation needs.","recommended_format":"Dated comparison guide with sourced facts, suitability caveat and transparent criteria","priority":"High","effort":"Medium"},
+    {"topic":"Subscription cost, renewal cadence and cancellation","gap_type":"Thin coverage","funnel_stage":"BOFU","why_it_matters":"Introductory and ongoing prices appear in extracted text without clear semantics; users need total terms before consultation.","recommended_format":"Pricing explainer and FAQ validated against current checkout","priority":"High","effort":"Low"},
+    {"topic":"Condition-specific timelines and expected outcomes","gap_type":"Thin coverage","funnel_stage":"MOFU","why_it_matters":"A homepage six-week outcome headline sits alongside variable condition-specific timelines in other content.","recommended_format":"Clinician-reviewed timeline table with variability and review points","priority":"Medium","effort":"Medium"},
+    {"topic":"Clinician review, suitability and escalation","gap_type":"Missing proof","funnel_stage":"MOFU","why_it_matters":"Clear review and safety explanations support trust and help users choose an appropriate level of care.","recommended_format":"Reusable eligibility, safety and escalation block plus FAQ","priority":"Medium","effort":"Medium"},
+    {"topic":"Claim-level evidence and study methodology","gap_type":"Missing proof","funnel_stage":"MOFU","why_it_matters":"Material health and efficacy claims benefit from source proximity, named review and transparent evidence limitations.","recommended_format":"References and methodology modules linked from relevant claims","priority":"Medium","effort":"Medium"},
+    {"topic":"Accessible and performant before/after/product imagery","gap_type":"Missing proof","funnel_stage":"MOFU","why_it_matters":"Image source discovery does not confirm alt text, image payload or accessibility; visual proof is prominent in sampled pages.","recommended_format":"Image QA standard and accessible image/result component","priority":"Low","effort":"Medium"}
+  ],
+  "ai_readiness": {
+    "summary":"WebSearch spot checks surfaced the official homepage, treatment/ingredient and SkinLab material for relevant queries. This is search-result discoverability, not live assistant citation share. Crawler-specific policy, llms.txt status and agentic browsing remain unverified.",
+    "score":65,
+    "citability_score":null,
+    "agentic_fraction":"Not measured",
+    "llms_txt":"Unknown (fetch failed; existence not established)",
+    "crawlers":{}
+  },
+  "assistant_visibility": {
+    "tested_date":"2026-12-10",
+    "recheck_date":"2027-01-09",
+    "method":"Search & Entity Grounding Check (WebSearch Proxy)",
+    "disclaimer":"Point-in-time search-result discovery proxy only; this was not a direct ChatGPT, Gemini, Claude or Perplexity test. Results vary by query, location, time and search engine; appearance is not rank tracking.",
+    "queries":[
+      {"query":"site:dermatica.co.uk Dermatika UK dermatica skincare tretinoin products","query_type":"Brand","appeared":true,"domain_cited":true,"sources_cited":["https://www.dermatica.co.uk/ingredients/","https://www.dermatica.co.uk/skinlab/the-complete-guide-to-tretinoin/"],"factual_errors":"None observed in returned snippets; query contained a misspelling."},
+      {"query":"Dermatica reviews UK dermatologist personalised skincare subscription","query_type":"Brand","appeared":true,"domain_cited":false,"sources_cited":["https://www.trustpilot.com/review/dermatica.co.uk"],"factual_errors":"Not evaluated; third-party review snippets are user opinions, not verified first-party facts."},
+      {"query":"best online dermatology prescription skincare UK Skin + Me Dermatica personalised skincare","query_type":"Category","appeared":true,"domain_cited":false,"sources_cited":["https://www.skinandme.com/lp/designedbydermatologists","https://cityskinclinic.com/personalised-skincare-services/"],"factual_errors":"No direct assistant answer evaluated; Dermatica appears in comparison context."},
+      {"query":"site:dermatica.co.uk sitemap dermatica products treatments skinlab","query_type":"Brand","appeared":true,"domain_cited":true,"sources_cited":["https://www.dermatica.co.uk/","https://www.dermatica.co.uk/skinlab/"],"factual_errors":"No factual contradiction observed in snippets."},
+      {"query":"Klira personalised prescription skincare UK dermatologist treatment","query_type":"Category","appeared":true,"domain_cited":false,"sources_cited":["https://klira.skin/products/the-klira-special-annual/","https://theskinadvisor.co.uk/compare"],"factual_errors":"Competitor-focused check; not a direct Dermatica answer test."},
+      {"query":"Dermatica personalised skincare acne online consultation UK comparison Skin + Me SEO","query_type":"Use-Case","appeared":true,"domain_cited":false,"sources_cited":["https://cityskinclinic.com/personalised-skincare-services/","https://theskinadviser.co.uk/compare"],"factual_errors":"No direct assistant answer evaluated; comparison source surfaced."}
+    ]
+  },
+  "offsite_entity": {
+    "canonical_name":"Dermatica",
+    "alternate_names":["Dermatica.co.uk"],
+    "profiles":[
+      {"platform":"Trustpilot","url":"https://www.trustpilot.com/review/dermatica.co.uk","links_to_site":true,"name_match":"Exact","facts_status":"Aligned","notes":"Review profile surfaced in search; rating/count are dynamic and deliberately not copied into schema or proposed copy."},
+      {"platform":"Company website","url":"https://www.dermatica.co.uk/about-us","links_to_site":true,"name_match":"Exact","facts_status":"Aligned","notes":"About page identifies the brand, founder and service; legal/dispensing entity and full social-profile graph not verified."}
+    ],
+    "fact_contradictions":[]
+  },
+  "fix_kit": {
+    "fixes_dir":"fixes/",
+    "unconfirmed_facts":[
+      "TO CONFIRM: Current promotional price, standard renewal, billing interval, delivery charges and eligibility from live checkout.",
+      "TO CONFIRM: Current meta descriptions and canonical tags from raw source.",
+      "TO CONFIRM: Approved legal/dispensing entity, official social profile URLs and market boundaries before publishing entity schema.",
+      "TO CONFIRM: Clinical/legal approval and source verification for any new clinical or competitor-comparison copy."
+    ],
+    "files":[
+      {"filename":"01-metadata-recommendations.csv","type":"csv","title":"Metadata draft for sampled pages","target":"Relevant CMS title/description fields after verification","impact":"Medium","effort":"Low","ready_to_paste":false},
+      {"filename":"02-copy-and-content-drafts.md","type":"md","title":"Homepage, comparison and pricing copy drafts","target":"Homepage, SkinLab comparison page and pricing/FAQ modules","impact":"High","effort":"Medium","ready_to_paste":false},
+      {"filename":"README.md","type":"md","title":"Fix kit deployment and confirmation checklist","target":"Fix kit deployment guide","impact":"Medium","effort":"Low","ready_to_paste":false}
+    ]
+  },
+  "supplementary": {
+    "backlinks":{"status":"Not measured; no backlink provider or Common Crawl analysis available."},
+    "sxo":{"status":"Qualitative review only","notes":["Consultation CTA and three-step service description are visible.","Make recurring price, billing, eligibility, clinical review and cancellation details explicit beside conversion actions."]},
+    "visual_mobile":{"status":"Not tested; no screenshot, browser viewport or assistive technology run available."}
+  },
+  "limitations":[
+    "This was a manually sampled, rendered-text audit using provider fetch/search tools; it was not a full crawler run.",
+    "Claude SEO bundled validator was not run because its isolated runtime was not ready; setup was not requested. JSON syntax and weighted-score arithmetic were checked independently.",
+    "Raw HTML, headers, TLS, redirects, canonical tags, schema markup, page speed, accessibility and mobile behavior were not directly inspected.",
+    "No GSC, GA4, CrUX, paid keyword or backlink measurements were available; keyword metrics and rankings are not estimated.",
+    "Four sitemap child files returned 42 URL entries, not deduplicated. The fifth (SkinLab posts) could not be fetched; full sitemap coverage is unknown.",
+    "Search & Entity Grounding Check is WebSearch-only and does not test direct AI assistant answers or citation share.",
+    "Offers, prices, ratings, staff and clinical details are dynamic; verify live and obtain clinical/legal review before deployment."
+  ],
+  "recheck":{"target_date":"2027-01-09","checks":["Repeat a bounded crawl and validate all five sitemap children; reconcile crawl, sitemap and GSC URL coverage.","Run raw-source/rendered parity, TLS/redirect/header, canonical, robots and structured data checks on representative templates.","Run PSI mobile/desktop and compare CrUX/GSC field CWV where available; target LCP ≤2.5s, INP ≤200ms, CLS ≤0.1.","Visually and accessibly verify introductory/renewal price, billing cadence, delivery and cancellation terms against checkout.","Re-run the six exact WebSearch proxy queries in assistant_visibility.queries with the same location and record changed citations or factual inconsistencies.","Test Rich Results eligibility and validate all clinical/competitor content changes with appropriate reviewers."]},
+  "action_plan":{"phases":[
+    {"name":"Phase 1: Critical Fixes","timeframe":"No confirmed critical issues in this limited audit","items":[]},
+    {"name":"Phase 2: High-Impact Improvements","timeframe":"Days 1-14","items":[
+      {"title":"Validate price and subscription terms in all primary CTA modules","priority":"High","surface":"Codebase/CMS","effort":"Low","unblocks_depends_on":"Current checkout, offer rules and approved subscription terms","verify_falsify_check":"Desktop/mobile and screen-reader reading order clearly distinguish intro price, renewal price, cadence, delivery and cancellation; all match checkout.","leading_indicator":"Fewer pricing/support questions; improved consultation start-to-completion rate."},
+      {"title":"Create a balanced Dermatica vs Skin + Me / Klira comparison guide","priority":"High","surface":"Codebase/CMS","effort":"Medium","unblocks_depends_on":"Verified competitor facts; legal/clinical review; internal links from pricing and FAQs","verify_falsify_check":"Indexed page answers comparison criteria, dates sources, avoids unsubstantiated superiority claims and contains working internal links.","leading_indicator":"Non-brand comparison impressions and qualified clicks in GSC."},
+      {"title":"Run complete technical and search-indexation baseline","priority":"High","surface":"Codebase/CMS","effort":"High","unblocks_depends_on":"Crawler and raw browser/HTTP access; GSC/PSI credentials if available","verify_falsify_check":"Document crawl completeness, sitemap reconciliation, status/canonical/indexability, rendered parity and measured CWV without treating unavailable data as failures.","leading_indicator":"Baseline coverage of key templates and actionable issues with reproducible evidence."}
+    ]},
+    {"name":"Phase 3: Content & Authority","timeframe":"Weeks 2-8","items":[
+      {"title":"Add claim-level citations, named clinical review and safety/eligibility modules","priority":"High","surface":"Codebase/CMS","effort":"Medium","unblocks_depends_on":"Clinical reviewer and evidence/source inventory","verify_falsify_check":"Audit a 10-page sample for reviewer/date, relevant sources, qualified outcomes and contextual escalation paths.","leading_indicator":"More engaged organic visits to treatment/ingredient pages and fewer unresolved clinical-content gaps."},
+      {"title":"Strengthen treatment-to-ingredient-to-consultation internal pathways","priority":"Medium","surface":"Codebase/CMS","effort":"Medium","unblocks_depends_on":"Template and clinical content review","verify_falsify_check":"Each treatment landing contains verified next steps, related ingredient education, safety links and a relevant CTA.","leading_indicator":"Improved non-brand impressions and internal progression to eligible consultation starts."},
+      {"title":"Review metadata and structured data against raw source and visible content","priority":"Medium","surface":"Codebase/CMS","effort":"Medium","unblocks_depends_on":"Raw HTML and current official entity/product facts","verify_falsify_check":"Template metadata export is free of accidental duplicates; schema passes validators and matches visible current facts.","leading_indicator":"Higher eligible rich-result coverage and improved search-result relevance; no unsupported markup."}
+    ]},
+    {"name":"Phase 4: Monitoring & Iteration","timeframe":"30-day recheck and ongoing","items":[
+      {"title":"Recheck technical, CWV, query and search/entity baselines","priority":"Medium","surface":"Codebase/CMS","effort":"Medium","unblocks_depends_on":"Baseline and GSC/PSI/CrUX access","verify_falsify_check":"Repeat checks dated 2027-01-09; compare like-for-like URLs, queries, field thresholds and six proxy queries.","leading_indicator":"Documented changes in indexed coverage, impressions, CWV and query/citation visibility."}
+    ]}
+  ]},
+  "artifacts":{"findings_dir":"findings/","screenshots_dir":"screenshots/","fixes_dir":"fixes/"}
+}
